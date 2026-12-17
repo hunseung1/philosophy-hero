@@ -1,0 +1,2719 @@
+{
+ "id": "metaphysics",
+ "title": "SEP 형이상학 문서 목록 — 현대 분석철학을 중심으로",
+ "checked": "2026년 9월 28일",
+ "categories": [
+  {
+   "n": 1,
+   "title": "총론·메타형이상학·방법",
+   "desc": "형이상학의 대상과 방법, 존재론적 개입, 형이상학 논쟁의 실질성, 가능성에 관한 지식을 다룬다.",
+   "entries": [
+    {
+     "n": 1,
+     "ko": "형이상학",
+     "en": "Metaphysics",
+     "url": "https://plato.stanford.edu/entries/metaphysics/",
+     "q": "무엇이 존재하며 세계의 가장 기본적인 구조는 무엇인가?"
+    },
+    {
+     "n": 2,
+     "ko": "논리와 존재론",
+     "en": "Logic and Ontology",
+     "url": "https://plato.stanford.edu/entries/logic-ontology/",
+     "q": "언어와 논리의 형식화는 어떤 존재론적 가정을 포함하는가?"
+    },
+    {
+     "n": 3,
+     "ko": "존재론적 개입",
+     "en": "Ontological Commitment",
+     "url": "https://plato.stanford.edu/entries/ontological-commitment/",
+     "q": "어떤 이론을 받아들이면 무엇의 존재를 인정하게 되는가?"
+    },
+    {
+     "n": 4,
+     "ko": "형이상학에 관한 실재론과 반실재론",
+     "en": "Realism and Anti-Realism about Metaphysics",
+     "url": "https://plato.stanford.edu/entries/realism-about-metaphysics/",
+     "q": "형이상학적 논쟁에는 객관적인 정답이 있는가?"
+    },
+    {
+     "n": 5,
+     "ko": "실재론",
+     "en": "Realism",
+     "url": "https://plato.stanford.edu/entries/realism/",
+     "q": "언어·사고와 독립적인 실재를 인정한다는 것은 무엇인가?"
+    },
+    {
+     "n": 6,
+     "ko": "형이상학적 실재론에 대한 도전",
+     "en": "Challenges to Metaphysical Realism",
+     "url": "https://plato.stanford.edu/entries/realism-sem-challenge/",
+     "q": "언어의 사용·이해에 관한 논증은 실재론에 어떤 도전을 제기하는가?"
+    },
+    {
+     "n": 7,
+     "ko": "형이상학적 설명",
+     "en": "Metaphysical Explanation",
+     "url": "https://plato.stanford.edu/entries/metaphysical-explanation/",
+     "q": "어떤 사실이 다른 사실에 의해 성립한다는 설명은 무엇인가?"
+    },
+    {
+     "n": 8,
+     "ko": "자연주의",
+     "en": "Naturalism",
+     "url": "https://plato.stanford.edu/entries/naturalism/",
+     "q": "존재론과 형이상학은 자연과학과 어떤 관계를 가져야 하는가?"
+    },
+    {
+     "n": 9,
+     "ko": "단순성",
+     "en": "Simplicity",
+     "url": "https://plato.stanford.edu/entries/simplicity/",
+     "q": "단순한 존재론이나 이론을 선호할 근거는 무엇인가?"
+    },
+    {
+     "n": 10,
+     "ko": "무한퇴행 논증",
+     "en": "Infinite Regress Arguments",
+     "url": "https://plato.stanford.edu/entries/infinite-regress/",
+     "q": "설명이 끝없이 거슬러 올라가는 것은 언제 문제가 되는가?"
+    },
+    {
+     "n": 11,
+     "ko": "양상의 인식론",
+     "en": "The Epistemology of Modality",
+     "url": "https://plato.stanford.edu/entries/modality-epistemology/",
+     "q": "실제로 일어난 일이 아닌 가능성과 필연성을 어떻게 아는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 2,
+   "title": "존재·대상·범주·실체",
+   "desc": "무엇이 존재하며 무엇이 하나의 대상인지 묻는다. 일상적 사물뿐 아니라 추상적 대상·허구적 대상·구멍·경계도 포함한다.",
+   "entries": [
+    {
+     "n": 12,
+     "ko": "존재",
+     "en": "Existence",
+     "url": "https://plato.stanford.edu/entries/existence/",
+     "q": "존재는 대상의 속성인가, 양화로 표현되는 무엇인가?"
+    },
+    {
+     "n": 13,
+     "ko": "무",
+     "en": "Nothingness",
+     "url": "https://plato.stanford.edu/entries/nothingness/",
+     "q": "아무것도 존재하지 않을 수 있는가?"
+    },
+    {
+     "n": 14,
+     "ko": "대상",
+     "en": "Object",
+     "url": "https://plato.stanford.edu/entries/object/",
+     "q": "무엇이 하나의 대상이며 속성·사건과 어떻게 다른가?"
+    },
+    {
+     "n": 15,
+     "ko": "일상적 대상",
+     "en": "Ordinary Objects",
+     "url": "https://plato.stanford.edu/entries/ordinary-objects/",
+     "q": "탁자·돌·사람 같은 일상적 대상은 어떤 조건에서 존재하는가?"
+    },
+    {
+     "n": 16,
+     "ko": "추상적 대상",
+     "en": "Abstract Objects",
+     "url": "https://plato.stanford.edu/entries/abstract-objects/",
+     "q": "추상적 대상과 구체적 대상을 가르는 기준은 무엇인가?"
+    },
+    {
+     "n": 17,
+     "ko": "비존재 대상",
+     "en": "Nonexistent Objects",
+     "url": "https://plato.stanford.edu/entries/nonexistent-objects/",
+     "q": "존재하지 않는 것에 관해 의미 있게 말하고 생각할 수 있는가?"
+    },
+    {
+     "n": 18,
+     "ko": "허구적 대상",
+     "en": "Fictional Entities",
+     "url": "https://plato.stanford.edu/entries/fictional-entities/",
+     "q": "홈스 같은 허구적 대상은 존재하며 어떤 종류의 대상인가?"
+    },
+    {
+     "n": 19,
+     "ko": "범주",
+     "en": "Categories",
+     "url": "https://plato.stanford.edu/entries/categories/",
+     "q": "존재하는 것의 가장 일반적인 종류는 무엇인가?"
+    },
+    {
+     "n": 20,
+     "ko": "실체",
+     "en": "Substance",
+     "url": "https://plato.stanford.edu/entries/substance/",
+     "q": "다른 것에 의존하지 않고 속성을 갖는 실체란 무엇인가?"
+    },
+    {
+     "n": 21,
+     "ko": "구멍",
+     "en": "Holes",
+     "url": "https://plato.stanford.edu/entries/holes/",
+     "q": "구멍은 실제 대상인가, 물질의 결여를 말하는 방식인가?"
+    },
+    {
+     "n": 22,
+     "ko": "경계",
+     "en": "Boundary",
+     "url": "https://plato.stanford.edu/entries/boundary/",
+     "q": "대상의 경계는 독립적인 존재자인가, 사물이나 관습에 의존하는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 3,
+   "title": "속성·보편자·관계",
+   "desc": "대상들이 같은 성질을 갖거나 관계를 맺는다는 사실을 어떻게 설명할지 다룬다. 보편자·트로프·유명론과 속성의 분류를 함께 모았다.",
+   "entries": [
+    {
+     "n": 23,
+     "ko": "속성",
+     "en": "Properties",
+     "url": "https://plato.stanford.edu/entries/properties/",
+     "q": "서로 다른 대상이 같은 성질을 갖는다는 것은 어떻게 가능한가?"
+    },
+    {
+     "n": 24,
+     "ko": "트로프: 개별화된 속성",
+     "en": "Tropes",
+     "url": "https://plato.stanford.edu/entries/tropes/",
+     "q": "성질의 각 개별 사례를 인정하면 보편자 없이 유사성을 설명할 수 있는가?"
+    },
+    {
+     "n": 25,
+     "ko": "형이상학의 유명론",
+     "en": "Nominalism in Metaphysics",
+     "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+     "q": "보편자나 추상적 대상을 인정하지 않고 세계를 설명할 수 있는가?"
+    },
+    {
+     "n": 26,
+     "ko": "형이상학의 플라톤주의",
+     "en": "Platonism in Metaphysics",
+     "url": "https://plato.stanford.edu/entries/platonism/",
+     "q": "공간과 시간에 속하지 않는 추상적 대상이 존재하는가?"
+    },
+    {
+     "n": 27,
+     "ko": "관계",
+     "en": "Relations",
+     "url": "https://plato.stanford.edu/entries/relations/",
+     "q": "대상들 사이의 관계는 개별 대상의 속성으로 환원되는가?"
+    },
+    {
+     "n": 28,
+     "ko": "내재적·외재적 속성",
+     "en": "Intrinsic vs. Extrinsic Properties",
+     "url": "https://plato.stanford.edu/entries/intrinsic-extrinsic/",
+     "q": "대상이 자체로 갖는 속성과 다른 것과의 관계에서 갖는 속성을 어떻게 구별하는가?"
+    },
+    {
+     "n": 29,
+     "ko": "자연적 속성",
+     "en": "Natural Properties",
+     "url": "https://plato.stanford.edu/entries/natural-properties/",
+     "q": "일부 속성이 다른 속성보다 더 근본적이고 자연스럽다는 것은 무엇인가?"
+    },
+    {
+     "n": 30,
+     "ko": "한정가능자와 한정자",
+     "en": "Determinables and Determinates",
+     "url": "https://plato.stanford.edu/entries/determinate-determinables/",
+     "q": "‘빨강’과 ‘색’처럼 구체성의 정도가 다른 속성은 어떤 관계에 있는가?"
+    },
+    {
+     "n": 31,
+     "ko": "유형과 개별 사례",
+     "en": "Types and Tokens",
+     "url": "https://plato.stanford.edu/entries/types-tokens/",
+     "q": "같은 단어의 여러 발화는 어떤 의미에서 같은 표현인가?"
+    },
+    {
+     "n": 32,
+     "ko": "브래들리의 퇴행",
+     "en": "Bradley’s Regress",
+     "url": "https://plato.stanford.edu/entries/bradley-regress/",
+     "q": "사물과 속성을 연결하는 관계를 또 다른 관계가 연결해야 하는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 4,
+   "title": "본질·종류·동일성·개체성",
+   "desc": "대상이 바로 그 대상인 이유, 본질적 속성, 종류와 동일성의 기준, 가능세계에 걸친 개체의 동일성을 다룬다.",
+   "entries": [
+    {
+     "n": 33,
+     "ko": "본질적·우연적 속성",
+     "en": "Essential vs. Accidental Properties",
+     "url": "https://plato.stanford.edu/entries/essential-accidental/",
+     "q": "대상이 그 대상이기 위해 반드시 가져야 하는 속성은 무엇인가?"
+    },
+    {
+     "n": 34,
+     "ko": "자연종",
+     "en": "Natural Kinds",
+     "url": "https://plato.stanford.edu/entries/natural-kinds/",
+     "q": "‘물’, ‘금’ 같은 종류 용어는 무엇을 기준으로 대상을 묶는가?"
+    },
+    {
+     "n": 35,
+     "ko": "분류사",
+     "en": "Sortals",
+     "url": "https://plato.stanford.edu/entries/sortals/",
+     "q": "대상의 종류는 개체 수와 동일성의 기준을 어떻게 제공하는가?"
+    },
+    {
+     "n": 36,
+     "ko": "동일성",
+     "en": "Identity",
+     "url": "https://plato.stanford.edu/entries/identity/",
+     "q": "한 대상이 다른 대상과 동일하다는 것은 무엇인가?"
+    },
+    {
+     "n": 37,
+     "ko": "식별불가능자 동일성 원리",
+     "en": "The Identity of Indiscernibles",
+     "url": "https://plato.stanford.edu/entries/identity-indiscernible/",
+     "q": "모든 속성이 같은 두 대상은 반드시 하나의 대상인가?"
+    },
+    {
+     "n": 38,
+     "ko": "상대적 동일성",
+     "en": "Relative Identity",
+     "url": "https://plato.stanford.edu/entries/identity-relative/",
+     "q": "동일성은 ‘같은 사람’, ‘같은 물질’처럼 종류에 상대적인가?"
+    },
+    {
+     "n": 39,
+     "ko": "세계 간 동일성",
+     "en": "Transworld Identity",
+     "url": "https://plato.stanford.edu/entries/identity-transworld/",
+     "q": "서로 다른 가능세계에서 같은 대상을 말한다는 것은 무엇인가?"
+    },
+    {
+     "n": 40,
+     "ko": "이것임주의",
+     "en": "Haecceitism",
+     "url": "https://plato.stanford.edu/entries/haecceitism/",
+     "q": "질적으로 완전히 같은 세계도 어느 개체가 어디에 있는지에 따라 달라질 수 있는가?"
+    },
+    {
+     "n": 41,
+     "ko": "고정 지시어",
+     "en": "Rigid Designators",
+     "url": "https://plato.stanford.edu/entries/rigid-designators/",
+     "q": "가능세계가 달라져도 같은 대상을 가리킨다는 것은 무엇인가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 5,
+   "title": "부분·전체·구성·지속",
+   "desc": "부분이 전체를 이루는 조건, 물질적 구성, 대상의 지속과 시간적 부분, 인격 동일성을 다룬다.",
+   "entries": [
+    {
+     "n": 42,
+     "ko": "부분전체론",
+     "en": "Mereology",
+     "url": "https://plato.stanford.edu/entries/mereology/",
+     "q": "부분과 전체는 어떤 원리와 관계를 따르는가?"
+    },
+    {
+     "n": 43,
+     "ko": "물질적 구성",
+     "en": "Material Constitution",
+     "url": "https://plato.stanford.edu/entries/material-constitution/",
+     "q": "조각상과 그것을 이루는 점토는 같은 대상인가?"
+    },
+    {
+     "n": 44,
+     "ko": "위치와 부분전체론",
+     "en": "Location and Mereology",
+     "url": "https://plato.stanford.edu/entries/location-mereology/",
+     "q": "대상의 부분 구조와 공간적 위치의 관계는 무엇인가?"
+    },
+    {
+     "n": 45,
+     "ko": "다수의 문제",
+     "en": "The Problem of the Many",
+     "url": "https://plato.stanford.edu/entries/problem-of-many/",
+     "q": "경계가 불확정한 대상에 대한 단칭 지시는 어떻게 가능한가?"
+    },
+    {
+     "n": 46,
+     "ko": "시간에 걸친 동일성",
+     "en": "Identity Over Time",
+     "url": "https://plato.stanford.edu/entries/identity-time/",
+     "q": "변화하는 대상이 시간에 걸쳐 동일하게 지속하는 조건은 무엇인가?"
+    },
+    {
+     "n": 47,
+     "ko": "시간적 부분",
+     "en": "Temporal Parts",
+     "url": "https://plato.stanford.edu/entries/temporal-parts/",
+     "q": "지속하는 대상은 서로 다른 시간적 부분들로 이루어지는가?"
+    },
+    {
+     "n": 48,
+     "ko": "인격 동일성",
+     "en": "Personal Identity",
+     "url": "https://plato.stanford.edu/entries/identity-personal/",
+     "q": "시간이 흘러도 한 사람이 같은 사람으로 남는 조건은 무엇인가?"
+    },
+    {
+     "n": 49,
+     "ko": "물질 표현의 형이상학",
+     "en": "The Metaphysics of Mass Expressions",
+     "url": "https://plato.stanford.edu/entries/metaphysics-massexpress/",
+     "q": "물질을 가리키는 표현은 어떤 종류의 존재자를 전제하는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 6,
+   "title": "근거·의존·근본성·창발",
+   "desc": "존재론적 층위와 우선성, 근거·의존·수반·실현·환원·창발의 관계를 다룬다.",
+   "entries": [
+    {
+     "n": 50,
+     "ko": "형이상학적 근거",
+     "en": "Metaphysical Grounding",
+     "url": "https://plato.stanford.edu/entries/grounding/",
+     "q": "어떤 사실이 다른 사실 때문에 성립한다는 비인과적 의존은 무엇인가?"
+    },
+    {
+     "n": 51,
+     "ko": "존재론적 의존",
+     "en": "Ontological Dependence",
+     "url": "https://plato.stanford.edu/entries/dependence-ontological/",
+     "q": "어떤 존재자가 다른 존재자에 존재론적으로 의존한다는 것은 무엇인가?"
+    },
+    {
+     "n": 52,
+     "ko": "근본성",
+     "en": "Fundamentality",
+     "url": "https://plato.stanford.edu/entries/fundamentality/",
+     "q": "무엇이 더 기초적이며 가장 근본적인 존재자는 있는가?"
+    },
+    {
+     "n": 53,
+     "ko": "일원론",
+     "en": "Monism",
+     "url": "https://plato.stanford.edu/entries/monism/",
+     "q": "세계는 근본적으로 하나인가, 여러 독립적인 것들로 이루어지는가?"
+    },
+    {
+     "n": 54,
+     "ko": "수반",
+     "en": "Supervenience",
+     "url": "https://plato.stanford.edu/entries/supervenience/",
+     "q": "물리적 차이 없이 심적 차이가 있을 수 없다는 주장은 무엇을 설명하는가?"
+    },
+    {
+     "n": 55,
+     "ko": "창발적 속성",
+     "en": "Emergent Properties",
+     "url": "https://plato.stanford.edu/entries/properties-emergent/",
+     "q": "전체 체계의 심적 속성은 구성 부분의 속성에서 어떻게 생겨나는가?"
+    },
+    {
+     "n": 56,
+     "ko": "다중 실현 가능성",
+     "en": "Multiple Realizability",
+     "url": "https://plato.stanford.edu/entries/multiple-realizability/",
+     "q": "같은 상위 속성이 여러 다른 하위 상태에서 실현될 수 있는가?"
+    },
+    {
+     "n": 57,
+     "ko": "과학적 환원",
+     "en": "Scientific Reduction",
+     "url": "https://plato.stanford.edu/entries/scientific-reduction/",
+     "q": "한 수준의 대상·속성·이론을 다른 수준으로 환원한다는 것은 무엇인가?"
+    },
+    {
+     "n": 58,
+     "ko": "충족이유율",
+     "en": "Principle of Sufficient Reason",
+     "url": "https://plato.stanford.edu/entries/sufficient-reason/",
+     "q": "모든 사실에는 왜 그러한지에 대한 충분한 이유가 있어야 하는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 7,
+   "title": "양상·가능세계·가능적 대상",
+   "desc": "가능성과 필연성의 종류, 가능세계와 가능적 대상의 존재론, 반사실 조건문과 양상의 의미론을 모았다.",
+   "entries": [
+    {
+     "n": 59,
+     "ko": "양상의 종류",
+     "en": "Varieties of Modality",
+     "url": "https://plato.stanford.edu/entries/modality-varieties/",
+     "q": "형이상학적·논리적·자연법칙적 가능성과 필연성은 어떻게 다른가?"
+    },
+    {
+     "n": 60,
+     "ko": "가능세계",
+     "en": "Possible Worlds",
+     "url": "https://plato.stanford.edu/entries/possible-worlds/",
+     "q": "양상적 의미를 분석하는 가능세계는 무엇인가?"
+    },
+    {
+     "n": 61,
+     "ko": "가능적 대상",
+     "en": "Possible Objects",
+     "url": "https://plato.stanford.edu/entries/possible-objects/",
+     "q": "존재할 수 있었지만 실제로는 없는 대상들을 인정해야 하는가?"
+    },
+    {
+     "n": 62,
+     "ko": "가능주의와 현실주의",
+     "en": "The Possibilism-Actualism Debate",
+     "url": "https://plato.stanford.edu/entries/possibilism-actualism/",
+     "q": "모든 존재자는 실제적인가, 비현실적인 가능적 존재자도 있는가?"
+    },
+    {
+     "n": 63,
+     "ko": "불가능세계",
+     "en": "Impossible Worlds",
+     "url": "https://plato.stanford.edu/entries/impossible-worlds/",
+     "q": "불가능한 상황을 포함해야 의미 차이를 충분히 설명할 수 있는가?"
+    },
+    {
+     "n": 64,
+     "ko": "양상 허구주의",
+     "en": "Modal Fictionalism",
+     "url": "https://plato.stanford.edu/entries/fictionalism-modal/",
+     "q": "가능세계 담론을 허구로 이해하면서 양상 주장을 설명할 수 있는가?"
+    },
+    {
+     "n": 65,
+     "ko": "초내포성",
+     "en": "Hyperintensionality",
+     "url": "https://plato.stanford.edu/entries/hyperintensionality/",
+     "q": "필연적으로 동치인 내용도 의미상 구별해야 하는가?"
+    },
+    {
+     "n": 66,
+     "ko": "필요조건과 충분조건",
+     "en": "Necessary and Sufficient Conditions",
+     "url": "https://plato.stanford.edu/entries/necessary-sufficient/",
+     "q": "어떤 조건이 다른 조건에 필요하거나 충분하다는 것은 무엇인가?"
+    },
+    {
+     "n": 67,
+     "ko": "반사실 조건문",
+     "en": "Counterfactuals",
+     "url": "https://plato.stanford.edu/entries/counterfactuals/",
+     "q": "실제로 일어나지 않은 조건 아래 무엇이 일어났을지 어떻게 판단하는가?"
+    },
+    {
+     "n": 68,
+     "ko": "이차원 의미론",
+     "en": "Two-Dimensional Semantics",
+     "url": "https://plato.stanford.edu/entries/two-dimensional-semantics/",
+     "q": "내용이 맥락과 평가 상황에 의존하는 두 차원을 어떻게 구별하는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 8,
+   "title": "인과·사건·인과적 설명",
+   "desc": "인과가 무엇인지, 사건과 원인을 어떻게 개별화하는지, 인과적 설명이 어떤 구조를 갖는지 다룬다.",
+   "entries": [
+    {
+     "n": 69,
+     "ko": "인과의 형이상학",
+     "en": "The Metaphysics of Causation",
+     "url": "https://plato.stanford.edu/entries/causation-metaphysics/",
+     "q": "어떤 사건이나 속성이 다른 것의 원인이라는 것은 무엇인가?"
+    },
+    {
+     "n": 70,
+     "ko": "사건",
+     "en": "Events",
+     "url": "https://plato.stanford.edu/entries/events/",
+     "q": "사건은 사물·속성·사실과 어떻게 구별되고 개별화되는가?"
+    },
+    {
+     "n": 71,
+     "ko": "인과의 규칙성·추론 이론",
+     "en": "Regularity and Inferential Theories of Causation",
+     "url": "https://plato.stanford.edu/entries/causation-regularity/",
+     "q": "규칙적인 동반 발생과 추론 가능성으로 인과를 설명할 수 있는가?"
+    },
+    {
+     "n": 72,
+     "ko": "인과의 반사실 이론",
+     "en": "Counterfactual Theories of Causation",
+     "url": "https://plato.stanford.edu/entries/causation-counterfactual/",
+     "q": "원인이 없었더라면 결과가 없었을 것이라는 관계로 인과를 설명할 수 있는가?"
+    },
+    {
+     "n": 73,
+     "ko": "확률적 인과",
+     "en": "Probabilistic Causation",
+     "url": "https://plato.stanford.edu/entries/causation-probabilistic/",
+     "q": "결과의 확률을 높인다는 사실은 원인이 된다는 것을 설명하는가?"
+    },
+    {
+     "n": 74,
+     "ko": "인과와 조작 가능성",
+     "en": "Causation and Manipulability",
+     "url": "https://plato.stanford.edu/entries/causation-mani/",
+     "q": "개입과 조작을 통해 인과관계를 어떻게 이해하는가?"
+    },
+    {
+     "n": 75,
+     "ko": "역방향 인과",
+     "en": "Backward Causation",
+     "url": "https://plato.stanford.edu/entries/causation-backwards/",
+     "q": "나중의 사건이 이전의 사건을 일으킬 수 있는가?"
+    },
+    {
+     "n": 76,
+     "ko": "인과 모형",
+     "en": "Causal Models",
+     "url": "https://plato.stanford.edu/entries/causal-models/",
+     "q": "인과 구조를 형식 모형으로 어떻게 표현하고 추론하는가?"
+    },
+    {
+     "n": 77,
+     "ko": "물리학에서의 인과",
+     "en": "Causation in Physics",
+     "url": "https://plato.stanford.edu/entries/causation-physics/",
+     "q": "기초 물리학에서 인과관계는 어떤 지위를 갖는가?"
+    },
+    {
+     "n": 78,
+     "ko": "심적 인과",
+     "en": "Mental Causation",
+     "url": "https://plato.stanford.edu/entries/mental-causation/",
+     "q": "생각·욕구·의도는 어떻게 신체적 행동의 원인이 되는가?"
+    },
+    {
+     "n": 79,
+     "ko": "과학적 설명의 인과적 접근",
+     "en": "Causal Approaches to Scientific Explanation",
+     "url": "https://plato.stanford.edu/entries/causal-explanation-science/",
+     "q": "현상의 원인을 밝히는 것은 어떤 조건에서 설명이 되는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 9,
+   "title": "자연법칙·성향·결정론·우연",
+   "desc": "법칙과 단순한 규칙성, 성향과 능력, 객관적 확률, 결정론과 자유의지의 관계를 다룬다.",
+   "entries": [
+    {
+     "n": 80,
+     "ko": "자연법칙",
+     "en": "Laws of Nature",
+     "url": "https://plato.stanford.edu/entries/laws-of-nature/",
+     "q": "자연법칙은 단순한 규칙성과 무엇이 다른가?"
+    },
+    {
+     "n": 81,
+     "ko": "성향",
+     "en": "Dispositions",
+     "url": "https://plato.stanford.edu/entries/dispositions/",
+     "q": "성향은 실제 행동으로 드러나지 않아도 존재할 수 있는가?"
+    },
+    {
+     "n": 82,
+     "ko": "인과적 결정론",
+     "en": "Causal Determinism",
+     "url": "https://plato.stanford.edu/entries/determinism-causal/",
+     "q": "과거와 자연법칙이 이후의 모든 사건을 결정한다는 것은 무엇인가?"
+    },
+    {
+     "n": 83,
+     "ko": "객관적 우연과 무작위성",
+     "en": "Chance versus Randomness",
+     "url": "https://plato.stanford.edu/entries/chance-randomness/",
+     "q": "객관적 확률과 무작위적 패턴은 어떻게 구별되는가?"
+    },
+    {
+     "n": 84,
+     "ko": "확률의 해석",
+     "en": "Interpretations of Probability",
+     "url": "https://plato.stanford.edu/entries/probability-interpret/",
+     "q": "확률은 믿음의 정도인가, 빈도인가, 세계의 객관적 성질인가?"
+    },
+    {
+     "n": 85,
+     "ko": "숙명론",
+     "en": "Fatalism",
+     "url": "https://plato.stanford.edu/entries/fatalism/",
+     "q": "미래의 사건은 우리의 선택과 무관하게 이미 불가피한가?"
+    },
+    {
+     "n": 86,
+     "ko": "자유의지",
+     "en": "Free Will",
+     "url": "https://plato.stanford.edu/entries/freewill/",
+     "q": "자유롭게 행동하고 선택한다는 것은 무엇인가?"
+    },
+    {
+     "n": 87,
+     "ko": "양립론",
+     "en": "Compatibilism",
+     "url": "https://plato.stanford.edu/entries/compatibilism/",
+     "q": "인과적 결정론과 자유의지는 양립할 수 있는가?"
+    },
+    {
+     "n": 88,
+     "ko": "비양립론을 위한 논증",
+     "en": "Arguments for Incompatibilism",
+     "url": "https://plato.stanford.edu/entries/incompatibilism-arguments/",
+     "q": "결정론이 참이면 자유의지가 없다는 논증은 어떻게 구성되는가?"
+    },
+    {
+     "n": 89,
+     "ko": "비양립론적 자유의지 이론",
+     "en": "Incompatibilist (Nondeterministic) Theories of Free Will",
+     "url": "https://plato.stanford.edu/entries/incompatibilism-theories/",
+     "q": "자유의지를 확보하는 데 비결정성은 어떤 역할을 해야 하는가?"
+    },
+    {
+     "n": 90,
+     "ko": "대안 가능성의 원리",
+     "en": "Moral Responsibility and the Principle of Alternative Possibilities",
+     "url": "https://plato.stanford.edu/entries/alternative-possibilities/",
+     "q": "달리 행동할 수 없었어도 도덕적 책임이 성립하는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 10,
+   "title": "시간·변화·미래·시간여행",
+   "desc": "시간의 본성, 현재의 특별함, 미래의 열림, 변화와 지속, 시간여행과 무한 과정에 관한 문제를 모았다.",
+   "entries": [
+    {
+     "n": 91,
+     "ko": "시간",
+     "en": "Time",
+     "url": "https://plato.stanford.edu/entries/time/",
+     "q": "시간은 무엇이며 흐름과 현재의 특별함은 실재하는가?"
+    },
+    {
+     "n": 92,
+     "ko": "현재주의",
+     "en": "Presentism",
+     "url": "https://plato.stanford.edu/entries/presentism/",
+     "q": "오직 현재의 대상과 사건만 존재하는가?"
+    },
+    {
+     "n": 93,
+     "ko": "변화와 비일관성",
+     "en": "Change and Inconsistency",
+     "url": "https://plato.stanford.edu/entries/change/",
+     "q": "한 대상이 서로 다른 성질을 갖게 되는 변화를 어떻게 모순 없이 설명하는가?"
+    },
+    {
+     "n": 94,
+     "ko": "미래 우연명제",
+     "en": "Future Contingents",
+     "url": "https://plato.stanford.edu/entries/future-contingents/",
+     "q": "아직 결정되지 않은 미래에 대한 문장은 지금 참이거나 거짓인가?"
+    },
+    {
+     "n": 95,
+     "ko": "분기 시간",
+     "en": "Branching Time",
+     "url": "https://plato.stanford.edu/entries/branching-time/",
+     "q": "가능한 여러 미래를 분기하는 시간 구조로 어떻게 나타내는가?"
+    },
+    {
+     "n": 96,
+     "ko": "시간여행",
+     "en": "Time Travel",
+     "url": "https://plato.stanford.edu/entries/time-travel/",
+     "q": "과거나 미래로의 시간여행은 논리적·형이상학적으로 가능한가?"
+    },
+    {
+     "n": 97,
+     "ko": "시간기계",
+     "en": "Time Machines",
+     "url": "https://plato.stanford.edu/entries/time-machine/",
+     "q": "시간여행을 가능하게 하는 장치는 어떤 조건에서 성립할 수 있는가?"
+    },
+    {
+     "n": 98,
+     "ko": "시간적 의식",
+     "en": "Temporal Consciousness",
+     "url": "https://plato.stanford.edu/entries/consciousness-temporal/",
+     "q": "시간의 흐름과 변화는 의식 속에서 어떻게 경험되는가?"
+    },
+    {
+     "n": 99,
+     "ko": "제논의 역설",
+     "en": "Zeno’s Paradoxes",
+     "url": "https://plato.stanford.edu/entries/paradox-zeno/",
+     "q": "운동·다수성·연속성에 관한 제논의 논증은 어떤 문제를 제기하는가?"
+    },
+    {
+     "n": 100,
+     "ko": "초과제",
+     "en": "Supertasks",
+     "url": "https://plato.stanford.edu/entries/spacetime-supertasks/",
+     "q": "유한한 시간 동안 무한히 많은 작업을 완료할 수 있는가?"
+    },
+    {
+     "n": 101,
+     "ko": "과정철학",
+     "en": "Process Philosophy",
+     "url": "https://plato.stanford.edu/entries/process-philosophy/",
+     "q": "고정된 사물보다 과정과 생성이 더 근본적인가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 11,
+   "title": "공간·운동·시공간",
+   "desc": "공간·시간·운동의 실체론과 관계론, 상대성이론이 제기하는 존재론적 문제와 시간의 방향을 다룬다.",
+   "entries": [
+    {
+     "n": 102,
+     "ko": "절대적·관계적 공간과 운동: 고전 이론",
+     "en": "Absolute and Relational Space and Motion: Classical Theories",
+     "url": "https://plato.stanford.edu/entries/spacetime-theories-classical/",
+     "q": "공간과 운동은 물체들 사이의 관계를 넘어 독립적으로 존재하는가?"
+    },
+    {
+     "n": 103,
+     "ko": "절대적·관계적 공간과 운동: 뉴턴 이후",
+     "en": "Absolute and Relational Space and Motion: Post-Newtonian Theories",
+     "url": "https://plato.stanford.edu/entries/spacetime-theories/",
+     "q": "상대성이론 이후 절대적·관계적 시공간 논쟁은 어떻게 달라지는가?"
+    },
+    {
+     "n": 104,
+     "ko": "관성계",
+     "en": "Space and Time: Inertial Frames",
+     "url": "https://plato.stanford.edu/entries/spacetime-iframes/",
+     "q": "관성 운동과 기준계는 어떤 시공간 구조를 전제하는가?"
+    },
+    {
+     "n": 105,
+     "ko": "동시성의 관습성",
+     "en": "Conventionality of Simultaneity",
+     "url": "https://plato.stanford.edu/entries/spacetime-convensimul/",
+     "q": "멀리 떨어진 사건의 동시성은 물리적 사실인가, 관습인가?"
+    },
+    {
+     "n": 106,
+     "ko": "현대 물리학의 존재와 생성",
+     "en": "Being and Becoming in Modern Physics",
+     "url": "https://plato.stanford.edu/entries/spacetime-bebecome/",
+     "q": "현대 물리학은 시간의 흐름과 생성에 어떤 제약을 주는가?"
+    },
+    {
+     "n": 107,
+     "ko": "구멍 논증",
+     "en": "The Hole Argument",
+     "url": "https://plato.stanford.edu/entries/spacetime-holearg/",
+     "q": "시공간 점의 독립적인 동일성을 인정하면 어떤 문제가 생기는가?"
+    },
+    {
+     "n": 108,
+     "ko": "시간여행과 현대 물리학",
+     "en": "Time Travel and Modern Physics",
+     "url": "https://plato.stanford.edu/entries/time-travel-phys/",
+     "q": "현대 물리 이론은 어떤 시간여행 경로를 허용하거나 제약하는가?"
+    },
+    {
+     "n": 109,
+     "ko": "시간의 열역학적 비대칭성",
+     "en": "Thermodynamic Asymmetry in Time",
+     "url": "https://plato.stanford.edu/entries/time-thermo/",
+     "q": "과거와 미래의 비대칭성을 열역학으로 어떻게 설명하는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 12,
+   "title": "사실·사태·진리·불확정성",
+   "desc": "사실·사태·명제·진리제조자를 구별하고, 모호성과 불확정성을 존재론적으로 어떻게 이해할지 묻는다.",
+   "entries": [
+    {
+     "n": 110,
+     "ko": "사실",
+     "en": "Facts",
+     "url": "https://plato.stanford.edu/entries/facts/",
+     "q": "명제를 참으로 만드는 사실은 어떤 종류의 존재자인가?"
+    },
+    {
+     "n": 111,
+     "ko": "사태",
+     "en": "States of Affairs",
+     "url": "https://plato.stanford.edu/entries/states-of-affairs/",
+     "q": "대상과 속성의 결합으로서 사태는 무엇이며 사실과 어떻게 다른가?"
+    },
+    {
+     "n": 112,
+     "ko": "진리제조자",
+     "en": "Truthmakers",
+     "url": "https://plato.stanford.edu/entries/truthmakers/",
+     "q": "참인 문장을 참으로 만드는 세계의 요소는 무엇인가?"
+    },
+    {
+     "n": 113,
+     "ko": "진리",
+     "en": "Truth",
+     "url": "https://plato.stanford.edu/entries/truth/",
+     "q": "참이라는 것은 무엇이며 의미·믿음과 어떻게 연결되는가?"
+    },
+    {
+     "n": 114,
+     "ko": "진리 대응론",
+     "en": "The Correspondence Theory of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-correspondence/",
+     "q": "참은 명제와 세계 사이의 대응인가?"
+    },
+    {
+     "n": 115,
+     "ko": "진리 동일론",
+     "en": "The Identity Theory of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-identity/",
+     "q": "참인 사고의 내용과 사실은 동일한가?"
+    },
+    {
+     "n": 116,
+     "ko": "명제",
+     "en": "Propositions",
+     "url": "https://plato.stanford.edu/entries/propositions/",
+     "q": "문장이 표현하고 우리가 믿는 명제란 무엇인가?"
+    },
+    {
+     "n": 117,
+     "ko": "구조화된 명제",
+     "en": "Structured Propositions",
+     "url": "https://plato.stanford.edu/entries/propositions-structured/",
+     "q": "명제는 문장과 대응하는 내부 구조를 갖는가?"
+    },
+    {
+     "n": 118,
+     "ko": "모호성",
+     "en": "Vagueness",
+     "url": "https://plato.stanford.edu/entries/vagueness/",
+     "q": "‘키가 크다’처럼 경계가 흐린 표현의 참·거짓은 어떻게 정해지는가?"
+    },
+    {
+     "n": 119,
+     "ko": "소리테스 역설",
+     "en": "Sorites Paradox",
+     "url": "https://plato.stanford.edu/entries/sorites-paradox/",
+     "q": "작은 차이를 계속 누적하면 왜 모순된 결론에 이르는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 13,
+   "title": "마음·의식의 존재론",
+   "desc": "심리철학 가운데 마음·의식의 존재론에 직접 연결되는 항목들이다. 심리철학 전체는 앞선 별도 목록에서 볼 수 있다.",
+   "entries": [
+    {
+     "n": 120,
+     "ko": "물리주의",
+     "en": "Physicalism",
+     "url": "https://plato.stanford.edu/entries/physicalism/",
+     "q": "마음의 모든 사실은 물리적 사실에 의해 결정되는가?"
+    },
+    {
+     "n": 121,
+     "ko": "이원론",
+     "en": "Dualism",
+     "url": "https://plato.stanford.edu/entries/dualism/",
+     "q": "마음과 물질은 서로 다른 종류의 실체나 속성인가?"
+    },
+    {
+     "n": 122,
+     "ko": "심뇌 동일론",
+     "en": "The Mind/Brain Identity Theory",
+     "url": "https://plato.stanford.edu/entries/mind-identity/",
+     "q": "심적 상태는 뇌의 상태와 동일한가?"
+    },
+    {
+     "n": 123,
+     "ko": "기능주의",
+     "en": "Functionalism",
+     "url": "https://plato.stanford.edu/entries/functionalism/",
+     "q": "심적 상태를 구성하는 것은 재료인가, 인과적·기능적 역할인가?"
+    },
+    {
+     "n": 124,
+     "ko": "제거적 유물론",
+     "en": "Eliminative Materialism",
+     "url": "https://plato.stanford.edu/entries/materialism-eliminative/",
+     "q": "믿음·욕구 같은 상식심리학적 개념을 과학이 대체할 것인가?"
+    },
+    {
+     "n": 125,
+     "ko": "무법칙적 일원론",
+     "en": "Anomalous Monism",
+     "url": "https://plato.stanford.edu/entries/anomalous-monism/",
+     "q": "심적 사건이 물리적 사건이면서도 엄격한 심리 법칙이 없을 수 있는가?"
+    },
+    {
+     "n": 126,
+     "ko": "부수현상론",
+     "en": "Epiphenomenalism",
+     "url": "https://plato.stanford.edu/entries/epiphenomenalism/",
+     "q": "심적 현상은 물리적 과정의 결과이지만 인과적 효력은 없는가?"
+    },
+    {
+     "n": 127,
+     "ko": "범심론",
+     "en": "Panpsychism",
+     "url": "https://plato.stanford.edu/entries/panpsychism/",
+     "q": "마음이나 경험의 근본적 형태는 자연 전반에 퍼져 있는가?"
+    },
+    {
+     "n": 128,
+     "ko": "중립적 일원론",
+     "en": "Neutral Monism",
+     "url": "https://plato.stanford.edu/entries/neutral-monism/",
+     "q": "심적인 것과 물리적인 것은 더 기초적인 중립적 실재에서 나오는가?"
+    },
+    {
+     "n": 129,
+     "ko": "러셀적 일원론",
+     "en": "Russellian Monism",
+     "url": "https://plato.stanford.edu/entries/russellian-monism/",
+     "q": "물리학이 설명하는 구조의 내재적 본성이 의식을 설명할 수 있는가?"
+    },
+    {
+     "n": 130,
+     "ko": "관념론",
+     "en": "Idealism",
+     "url": "https://plato.stanford.edu/entries/idealism/",
+     "q": "실재를 이해하는 데 마음·관념은 어떤 근본적 지위를 갖는가?"
+    },
+    {
+     "n": 131,
+     "ko": "의식",
+     "en": "Consciousness",
+     "url": "https://plato.stanford.edu/entries/consciousness/",
+     "q": "의식이란 무엇이며 주관적 경험은 어떻게 설명할 수 있는가?"
+    },
+    {
+     "n": 132,
+     "ko": "감각질",
+     "en": "Qualia",
+     "url": "https://plato.stanford.edu/entries/qualia/",
+     "q": "색을 보고 고통을 느낄 때의 질적 성격은 무엇인가?"
+    },
+    {
+     "n": 133,
+     "ko": "감각질과 지식 논증",
+     "en": "Qualia: The Knowledge Argument",
+     "url": "https://plato.stanford.edu/entries/qualia-knowledge/",
+     "q": "모든 물리적 사실을 알아도 경험에 관해 모르는 것이 남는가?"
+    },
+    {
+     "n": 134,
+     "ko": "철학적 좀비",
+     "en": "Zombies",
+     "url": "https://plato.stanford.edu/entries/zombies/",
+     "q": "우리와 물리적으로 동일하지만 의식이 없는 존재가 가능한가?"
+    },
+    {
+     "n": 135,
+     "ko": "지향성",
+     "en": "Intentionality",
+     "url": "https://plato.stanford.edu/entries/intentionality/",
+     "q": "사고와 언어가 무엇에 ‘관한’ 것이라는 사실은 어떻게 가능한가?"
+    },
+    {
+     "n": 136,
+     "ko": "색",
+     "en": "Color",
+     "url": "https://plato.stanford.edu/entries/color/",
+     "q": "색은 대상의 물리적 속성인가, 지각자에 상대적인 속성인가?"
+    },
+    {
+     "n": 137,
+     "ko": "감각자료",
+     "en": "Sense Data",
+     "url": "https://plato.stanford.edu/entries/sense-data/",
+     "q": "지각에서 직접 주어지는 것은 외부 대상인가, 감각자료인가?"
+    },
+    {
+     "n": 138,
+     "ko": "지각의 선언주의",
+     "en": "The Disjunctive Theory of Perception",
+     "url": "https://plato.stanford.edu/entries/perception-disjunctive/",
+     "q": "정상적 지각과 환각은 같은 기본 종류의 심적 상태인가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 14,
+   "title": "물리학·우주론의 존재론",
+   "desc": "물리학의 모든 분야가 아니라 양자 상태·입자·장·구조·시공간·우주의 실재에 관한 철학적 항목을 선별했다.",
+   "entries": [
+    {
+     "n": 139,
+     "ko": "양자이론의 철학적 쟁점",
+     "en": "Philosophical Issues in Quantum Theory",
+     "url": "https://plato.stanford.edu/entries/qt-issues/",
+     "q": "양자이론은 상태·측정·국소성·실재에 어떤 철학적 문제를 제기하는가?"
+    },
+    {
+     "n": 140,
+     "ko": "양자역학",
+     "en": "Quantum Mechanics",
+     "url": "https://plato.stanford.edu/entries/qm/",
+     "q": "양자 상태와 관측량은 물리적 세계를 어떻게 기술하는가?"
+    },
+    {
+     "n": 141,
+     "ko": "아인슈타인–포돌스키–로젠 논증",
+     "en": "The Einstein-Podolsky-Rosen Argument in Quantum Theory",
+     "url": "https://plato.stanford.edu/entries/qt-epr/",
+     "q": "양자역학은 물리적 실재를 완전하게 기술하는가?"
+    },
+    {
+     "n": 142,
+     "ko": "양자이론의 동일성과 개체성",
+     "en": "Identity and Individuality in Quantum Theory",
+     "url": "https://plato.stanford.edu/entries/qt-idind/",
+     "q": "양자 입자들은 어떤 의미에서 구별되거나 개체성을 갖는가?"
+    },
+    {
+     "n": 143,
+     "ko": "물리학의 전체론과 비분리성",
+     "en": "Holism and Nonseparability in Physics",
+     "url": "https://plato.stanford.edu/entries/physics-holism/",
+     "q": "전체의 상태는 부분들의 내재적 상태로 모두 결정되는가?"
+    },
+    {
+     "n": 144,
+     "ko": "양자 얽힘과 정보",
+     "en": "Quantum Entanglement and Information",
+     "url": "https://plato.stanford.edu/entries/qt-entangle/",
+     "q": "얽힘은 분리된 계의 관계와 정보에 무엇을 뜻하는가?"
+    },
+    {
+     "n": 145,
+     "ko": "보흠 역학",
+     "en": "Bohmian Mechanics",
+     "url": "https://plato.stanford.edu/entries/qm-bohm/",
+     "q": "입자의 궤적과 파동함수를 함께 인정하면 양자 현상을 어떻게 설명하는가?"
+    },
+    {
+     "n": 146,
+     "ko": "다세계 해석",
+     "en": "Many-Worlds Interpretation of Quantum Mechanics",
+     "url": "https://plato.stanford.edu/entries/qm-manyworlds/",
+     "q": "양자 측정의 여러 결과가 모두 실재한다는 해석은 무엇을 뜻하는가?"
+    },
+    {
+     "n": 147,
+     "ko": "양자역학의 양상 해석",
+     "en": "Modal Interpretations of Quantum Mechanics",
+     "url": "https://plato.stanford.edu/entries/qm-modal/",
+     "q": "측정과 무관하게 양자계가 갖는 확정적 속성은 어떻게 정해지는가?"
+    },
+    {
+     "n": 148,
+     "ko": "양자역학의 역인과",
+     "en": "Retrocausality in Quantum Mechanics",
+     "url": "https://plato.stanford.edu/entries/qm-retrocausality/",
+     "q": "미래의 조건이 과거의 양자적 상태와 사건에 영향을 줄 수 있는가?"
+    },
+    {
+     "n": 149,
+     "ko": "양자이론의 양자 베이지안·실용주의 관점",
+     "en": "Quantum-Bayesian and Pragmatist Views of Quantum Theory",
+     "url": "https://plato.stanford.edu/entries/quantum-bayesian/",
+     "q": "양자 상태는 세계의 객관적 상태인가, 행위자의 기대와 판단을 표현하는가?"
+    },
+    {
+     "n": 150,
+     "ko": "양자장론",
+     "en": "Quantum Field Theory",
+     "url": "https://plato.stanford.edu/entries/quantum-field-theory/",
+     "q": "양자장의 이론은 입자·장·진공을 어떻게 이해하게 하는가?"
+    },
+    {
+     "n": 151,
+     "ko": "양자중력",
+     "en": "Quantum Gravity",
+     "url": "https://plato.stanford.edu/entries/quantum-gravity/",
+     "q": "양자중력 이론에서 공간과 시간은 근본적인가, 파생적인가?"
+    },
+    {
+     "n": 152,
+     "ko": "게이지 이론",
+     "en": "Gauge Theories in Physics",
+     "url": "https://plato.stanford.edu/entries/gauge-theories/",
+     "q": "게이지 자유도와 대칭성 중 무엇이 물리적 실재를 나타내는가?"
+    },
+    {
+     "n": 153,
+     "ko": "대칭성과 대칭 깨짐",
+     "en": "Symmetry and Symmetry Breaking",
+     "url": "https://plato.stanford.edu/entries/symmetry-breaking/",
+     "q": "대칭성과 그 깨짐은 물리적 구조와 상태를 어떻게 설명하는가?"
+    },
+    {
+     "n": 154,
+     "ko": "물리학의 구조주의",
+     "en": "Structuralism in Physics",
+     "url": "https://plato.stanford.edu/entries/physics-structuralism/",
+     "q": "물리적 대상보다 구조와 관계가 더 근본적인가?"
+    },
+    {
+     "n": 155,
+     "ko": "질량과 에너지의 등가성",
+     "en": "The Equivalence of Mass and Energy",
+     "url": "https://plato.stanford.edu/entries/equivME/",
+     "q": "질량과 에너지의 등가성은 물질의 본성에 무엇을 뜻하는가?"
+    },
+    {
+     "n": 156,
+     "ko": "통계역학의 철학",
+     "en": "Philosophy of Statistical Mechanics",
+     "url": "https://plato.stanford.edu/entries/statphys-statmech/",
+     "q": "거시적 열 현상은 미시적 상태와 확률로 어떻게 설명되는가?"
+    },
+    {
+     "n": 157,
+     "ko": "우주론의 철학",
+     "en": "Philosophy of Cosmology",
+     "url": "https://plato.stanford.edu/entries/cosmology/",
+     "q": "우주 전체를 과학적으로 설명할 때 어떤 존재론적·방법론적 문제가 생기는가?"
+    },
+    {
+     "n": 158,
+     "ko": "시공간 특이점과 블랙홀",
+     "en": "Singularities and Black Holes",
+     "url": "https://plato.stanford.edu/entries/spacetime-singularities/",
+     "q": "시공간 특이점과 블랙홀은 물리적 실재와 이론의 한계에 무엇을 뜻하는가?"
+    },
+    {
+     "n": 159,
+     "ko": "물리 이론 사이의 관계",
+     "en": "Intertheory Relations in Physics",
+     "url": "https://plato.stanford.edu/entries/physics-interrelate/",
+     "q": "서로 다른 물리 이론의 존재자와 설명은 어떻게 연결되는가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 15,
+   "title": "수학적 대상·논리·구조",
+   "desc": "수학적 대상의 존재, 구조주의와 허구주의, 집합·무한·연속체, 존재론에 직접 연결되는 논리적 도구를 모았다.",
+   "entries": [
+    {
+     "n": 160,
+     "ko": "수학철학",
+     "en": "Philosophy of Mathematics",
+     "url": "https://plato.stanford.edu/entries/philosophy-mathematics/",
+     "q": "수학적 대상과 진리는 무엇이며 우리는 이를 어떻게 아는가?"
+    },
+    {
+     "n": 161,
+     "ko": "수학철학의 플라톤주의",
+     "en": "Platonism in the Philosophy of Mathematics",
+     "url": "https://plato.stanford.edu/entries/platonism-mathematics/",
+     "q": "수·집합 등의 수학적 대상은 인간의 사고와 독립적으로 존재하는가?"
+    },
+    {
+     "n": 162,
+     "ko": "수학철학의 유명론",
+     "en": "Nominalism in the Philosophy of Mathematics",
+     "url": "https://plato.stanford.edu/entries/nominalism-mathematics/",
+     "q": "추상적 대상을 인정하지 않고 수학을 해석할 수 있는가?"
+    },
+    {
+     "n": 163,
+     "ko": "수학철학의 구조주의",
+     "en": "Structuralism in the Philosophy of Mathematics",
+     "url": "https://plato.stanford.edu/entries/structuralism-mathematics/",
+     "q": "수학은 독립적인 대상보다 구조 속의 위치를 다루는가?"
+    },
+    {
+     "n": 164,
+     "ko": "수학철학의 허구주의",
+     "en": "Fictionalism in the Philosophy of Mathematics",
+     "url": "https://plato.stanford.edu/entries/fictionalism-mathematics/",
+     "q": "수학을 유용한 허구로 이해할 수 있는가?"
+    },
+    {
+     "n": 165,
+     "ko": "수학의 불가결성 논증",
+     "en": "Indispensability Arguments in the Philosophy of Mathematics",
+     "url": "https://plato.stanford.edu/entries/mathphil-indis/",
+     "q": "과학에서 수학이 불가결하다는 사실은 수학적 대상의 존재를 지지하는가?"
+    },
+    {
+     "n": 166,
+     "ko": "수학철학의 자연주의",
+     "en": "Naturalism in the Philosophy of Mathematics",
+     "url": "https://plato.stanford.edu/entries/naturalism-mathematics/",
+     "q": "수학적 실천과 과학을 기준으로 수학철학을 수행할 수 있는가?"
+    },
+    {
+     "n": 167,
+     "ko": "논리주의와 신논리주의",
+     "en": "Logicism and Neologicism",
+     "url": "https://plato.stanford.edu/entries/logicism/",
+     "q": "수학의 진리와 대상은 논리로 환원되는가?"
+    },
+    {
+     "n": 168,
+     "ko": "집합론",
+     "en": "Set Theory",
+     "url": "https://plato.stanford.edu/entries/set-theory/",
+     "q": "집합은 무엇이며 어떤 공리와 존재론을 따라야 하는가?"
+    },
+    {
+     "n": 169,
+     "ko": "범주론",
+     "en": "Category Theory",
+     "url": "https://plato.stanford.edu/entries/category-theory/",
+     "q": "대상보다 사상과 구조를 중심으로 수학을 어떻게 정식화하는가?"
+    },
+    {
+     "n": 170,
+     "ko": "무한",
+     "en": "Infinity",
+     "url": "https://plato.stanford.edu/entries/infinity/",
+     "q": "무한은 어떤 종류들이 있으며 실재적·수학적으로 어떻게 이해되는가?"
+    },
+    {
+     "n": 171,
+     "ko": "연속성과 무한소",
+     "en": "Continuity and Infinitesimals",
+     "url": "https://plato.stanford.edu/entries/continuity/",
+     "q": "연속체는 무엇이며 무한소를 어떻게 이해할 수 있는가?"
+    },
+    {
+     "n": 172,
+     "ko": "복수 양화",
+     "en": "Plural Quantification",
+     "url": "https://plato.stanford.edu/entries/plural-quant/",
+     "q": "여러 대상을 함께 지칭·양화하려면 집합을 가정해야 하는가?"
+    },
+    {
+     "n": 173,
+     "ko": "양화사와 양화",
+     "en": "Quantifiers and Quantification",
+     "url": "https://plato.stanford.edu/entries/quantification/",
+     "q": "‘모든’, ‘어떤’은 무엇에 대해 어떤 범위로 양화하는가?"
+    },
+    {
+     "n": 174,
+     "ko": "자유논리",
+     "en": "Free Logic",
+     "url": "https://plato.stanford.edu/entries/logic-free/",
+     "q": "이름이 지시 대상을 갖지 않을 수 있는 언어의 논리는 무엇인가?"
+    },
+    {
+     "n": 175,
+     "ko": "양상논리",
+     "en": "Modal Logic",
+     "url": "https://plato.stanford.edu/entries/logic-modal/",
+     "q": "가능성과 필연성을 포함하는 문장의 의미와 논리는 무엇인가?"
+    },
+    {
+     "n": 176,
+     "ko": "내포논리",
+     "en": "Intensional Logic",
+     "url": "https://plato.stanford.edu/entries/logic-intensional/",
+     "q": "필연성·믿음 등의 맥락에서 표현의 의미를 어떻게 형식화하는가?"
+    },
+    {
+     "n": 177,
+     "ko": "시간논리",
+     "en": "Temporal Logic",
+     "url": "https://plato.stanford.edu/entries/logic-temporal/",
+     "q": "시간에 관한 명제와 추론을 어떤 논리로 나타내는가?"
+    },
+    {
+     "n": 178,
+     "ko": "물질 표현의 논리",
+     "en": "The Logic of Mass Expressions",
+     "url": "https://plato.stanford.edu/entries/logic-massexpress/",
+     "q": "‘물’, ‘금’ 같은 물질 표현을 논리적으로 어떻게 다루는가?"
+    },
+    {
+     "n": 179,
+     "ko": "스콜렘의 역설",
+     "en": "Skolem’s Paradox",
+     "url": "https://plato.stanford.edu/entries/paradox-skolem/",
+     "q": "서로 다른 모형에서 같은 수학적 표현의 해석이 어떻게 달라질 수 있는가?"
+    },
+    {
+     "n": 180,
+     "ko": "러셀의 역설",
+     "en": "Russell’s Paradox",
+     "url": "https://plato.stanford.edu/entries/russell-paradox/",
+     "q": "제한 없는 집합·속성의 형성은 왜 모순을 낳는가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 16,
+   "title": "생명·종·인공물·예술",
+   "desc": "생명체와 종의 개체성, 물질과 기능, 인공물·예술작품의 동일성과 존재 방식을 다룬다.",
+   "entries": [
+    {
+     "n": 181,
+     "ko": "생명",
+     "en": "Life",
+     "url": "https://plato.stanford.edu/entries/life/",
+     "q": "생명은 어떤 종류의 현상이며 비생명과 구별하는 기준은 무엇인가?"
+    },
+    {
+     "n": 182,
+     "ko": "생물학적 개체",
+     "en": "Biological Individuals",
+     "url": "https://plato.stanford.edu/entries/biology-individual/",
+     "q": "생물학적 개체의 경계와 단일성은 무엇이 결정하는가?"
+    },
+    {
+     "n": 183,
+     "ko": "종",
+     "en": "Species",
+     "url": "https://plato.stanford.edu/entries/species/",
+     "q": "종은 자연적 종류인가, 개체인가, 분류상의 구성물인가?"
+    },
+    {
+     "n": 184,
+     "ko": "생물학의 목적론",
+     "en": "Teleological Notions in Biology",
+     "url": "https://plato.stanford.edu/entries/teleology-biology/",
+     "q": "생물학적 기능·목적은 자연주의적으로 어떻게 설명되는가?"
+    },
+    {
+     "n": 185,
+     "ko": "생물학의 환원",
+     "en": "Reductionism in Biology",
+     "url": "https://plato.stanford.edu/entries/reduction-biology/",
+     "q": "생물학의 여러 수준은 어떤 방식으로 환원되거나 자율성을 갖는가?"
+    },
+    {
+     "n": 186,
+     "ko": "생물학의 조직 수준",
+     "en": "Levels of Organization in Biology",
+     "url": "https://plato.stanford.edu/entries/levels-org-biology/",
+     "q": "세포·기관·개체 등 서로 다른 조직 수준의 설명은 어떻게 연결되는가?"
+    },
+    {
+     "n": 187,
+     "ko": "화학의 철학",
+     "en": "Philosophy of Chemistry",
+     "url": "https://plato.stanford.edu/entries/chemistry/",
+     "q": "화학적 물질·원소·결합은 어떤 존재론을 요구하는가?"
+    },
+    {
+     "n": 188,
+     "ko": "건강과 질병의 개념",
+     "en": "Concepts of Disease and Health",
+     "url": "https://plato.stanford.edu/entries/health-disease/",
+     "q": "건강과 질병은 객관적 기능으로 정의되는가, 가치 판단을 포함하는가?"
+    },
+    {
+     "n": 189,
+     "ko": "죽음의 정의",
+     "en": "The Definition of Death",
+     "url": "https://plato.stanford.edu/entries/death-definition/",
+     "q": "한 생명체가 죽었다는 것은 어떤 변화가 일어났다는 뜻인가?"
+    },
+    {
+     "n": 190,
+     "ko": "인공물",
+     "en": "Artifact",
+     "url": "https://plato.stanford.edu/entries/artifact/",
+     "q": "인공물의 종류와 동일성에 의도·기능·제작 과정은 어떤 역할을 하는가?"
+    },
+    {
+     "n": 191,
+     "ko": "예술 존재론의 역사",
+     "en": "History of the Ontology of Art",
+     "url": "https://plato.stanford.edu/entries/art-ontology-history/",
+     "q": "예술작품은 물체·유형·사건 등 무엇으로 이해되어 왔는가?"
+    },
+    {
+     "n": 192,
+     "ko": "허구",
+     "en": "Fiction",
+     "url": "https://plato.stanford.edu/entries/fiction/",
+     "q": "허구에 대한 발화의 진리와 해석은 어떻게 성립하는가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 17,
+   "title": "사회적 존재론·젠더·인종",
+   "desc": "사회적 제도·집단·규범·젠더·인종·돈 등이 어떤 의미에서 실재하며 무엇에 의존하는지 다룬다.",
+   "entries": [
+    {
+     "n": 193,
+     "ko": "사회적 존재론",
+     "en": "Social Ontology",
+     "url": "https://plato.stanford.edu/entries/social-ontology/",
+     "q": "언어·선언·공동 수용은 사회적 사실의 성립에 어떤 역할을 하는가?"
+    },
+    {
+     "n": 194,
+     "ko": "사회적 제도",
+     "en": "Social Institutions",
+     "url": "https://plato.stanford.edu/entries/social-institutions/",
+     "q": "제도는 개인의 행동·규칙·공동 수용에서 어떻게 성립하는가?"
+    },
+    {
+     "n": 195,
+     "ko": "집단적 지향성",
+     "en": "Collective Intentionality",
+     "url": "https://plato.stanford.edu/entries/collective-intentionality/",
+     "q": "‘우리’의 의도·믿음·수용은 개인의 태도와 어떻게 다른가?"
+    },
+    {
+     "n": 196,
+     "ko": "공동 행위자성",
+     "en": "Shared Agency",
+     "url": "https://plato.stanford.edu/entries/shared-agency/",
+     "q": "여러 사람이 함께 행동할 때 공유하는 의도와 통제는 무엇인가?"
+    },
+    {
+     "n": 197,
+     "ko": "사회규범",
+     "en": "Social Norms",
+     "url": "https://plato.stanford.edu/entries/social-norms/",
+     "q": "언어 사용을 포함한 사회적 행동의 규범은 어떻게 유지되는가?"
+    },
+    {
+     "n": 198,
+     "ko": "사회적 구성의 자연주의적 접근",
+     "en": "Naturalistic Approaches to Social Construction",
+     "url": "https://plato.stanford.edu/entries/social-construction-naturalistic/",
+     "q": "사회적으로 구성된 범주를 자연주의적으로 어떻게 설명하는가?"
+    },
+    {
+     "n": 199,
+     "ko": "방법론적 개인주의",
+     "en": "Methodological Individualism",
+     "url": "https://plato.stanford.edu/entries/methodological-individualism/",
+     "q": "사회적 현상은 개인과 그 관계로 설명되어야 하는가?"
+    },
+    {
+     "n": 200,
+     "ko": "페미니즘 형이상학",
+     "en": "Feminist Metaphysics",
+     "url": "https://plato.stanford.edu/entries/feminism-metaphysics/",
+     "q": "사회적 권력과 젠더는 존재론적 범주와 형이상학적 방법에 어떻게 연결되는가?"
+    },
+    {
+     "n": 201,
+     "ko": "성·젠더에 대한 페미니즘 관점",
+     "en": "Feminist Perspectives on Sex and Gender",
+     "url": "https://plato.stanford.edu/entries/feminism-gender/",
+     "q": "성·젠더 범주는 자연적 사실과 사회적 구성에 어떻게 의존하는가?"
+    },
+    {
+     "n": 202,
+     "ko": "인종",
+     "en": "Race",
+     "url": "https://plato.stanford.edu/entries/race/",
+     "q": "인종은 생물학적 종류인가, 사회적으로 실재하는 범주인가?"
+    },
+    {
+     "n": 203,
+     "ko": "인종에 대한 비판철학",
+     "en": "Critical Philosophy of Race",
+     "url": "https://plato.stanford.edu/entries/critical-phil-race/",
+     "q": "인종 개념과 인종화된 사회적 실재를 어떻게 비판적으로 분석하는가?"
+    },
+    {
+     "n": 204,
+     "ko": "돈과 금융의 철학",
+     "en": "Philosophy of Money and Finance",
+     "url": "https://plato.stanford.edu/entries/money-finance/",
+     "q": "돈과 금융적 대상의 존재와 가치는 무엇에 의해 성립하는가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 18,
+   "title": "가치·도덕의 형이상학",
+   "desc": "도덕적·규범적 사실과 가치의 실재성·자연성·의존 관계를 중심으로 선별했다.",
+   "entries": [
+    {
+     "n": 205,
+     "ko": "메타윤리학",
+     "en": "Metaethics",
+     "url": "https://plato.stanford.edu/entries/metaethics/",
+     "q": "도덕적 사실·판단·의미·지식의 본성은 무엇인가?"
+    },
+    {
+     "n": 206,
+     "ko": "도덕 실재론",
+     "en": "Moral Realism",
+     "url": "https://plato.stanford.edu/entries/moral-realism/",
+     "q": "도덕적 사실은 우리의 태도와 독립적으로 존재하는가?"
+    },
+    {
+     "n": 207,
+     "ko": "도덕 반실재론",
+     "en": "Moral Anti-Realism",
+     "url": "https://plato.stanford.edu/entries/moral-anti-realism/",
+     "q": "도덕적 실재를 부정하거나 제한하면 도덕 담론을 어떻게 설명하는가?"
+    },
+    {
+     "n": 208,
+     "ko": "도덕적 자연주의",
+     "en": "Moral Naturalism",
+     "url": "https://plato.stanford.edu/entries/naturalism-moral/",
+     "q": "도덕적 속성은 자연적 속성과 동일하거나 그에 의해 설명되는가?"
+    },
+    {
+     "n": 209,
+     "ko": "도덕적 비자연주의",
+     "en": "Moral Non-Naturalism",
+     "url": "https://plato.stanford.edu/entries/moral-non-naturalism/",
+     "q": "도덕적 속성은 자연적 속성과 구별되는 독자적 성격을 갖는가?"
+    },
+    {
+     "n": 210,
+     "ko": "윤리학에서의 수반",
+     "en": "Supervenience in Ethics",
+     "url": "https://plato.stanford.edu/entries/supervenience-ethics/",
+     "q": "자연적 사실이 같아도 도덕적 사실은 달라질 수 있는가?"
+    },
+    {
+     "n": 211,
+     "ko": "메타윤리학의 구성주의",
+     "en": "Constructivism in Metaethics",
+     "url": "https://plato.stanford.edu/entries/constructivism-metaethics/",
+     "q": "규범적 진리는 어떤 숙고나 구성 절차에 의해 성립하는가?"
+    },
+    {
+     "n": 212,
+     "ko": "가치 이론",
+     "en": "Value Theory",
+     "url": "https://plato.stanford.edu/entries/value-theory/",
+     "q": "가치는 어떤 종류의 성질이며 좋음의 여러 형태는 어떻게 연결되는가?"
+    },
+    {
+     "n": 213,
+     "ko": "내재적·외재적 가치",
+     "en": "Intrinsic vs. Extrinsic Value",
+     "url": "https://plato.stanford.edu/entries/value-intrinsic-extrinsic/",
+     "q": "어떤 것이 그 자체로 좋다는 것은 무엇인가?"
+    },
+    {
+     "n": 214,
+     "ko": "메타윤리학의 규범성",
+     "en": "Normativity in Metaethics",
+     "url": "https://plato.stanford.edu/entries/normativity-metaethics/",
+     "q": "규범적 사실은 어떤 존재론적·설명적 지위를 갖는가?"
+    },
+    {
+     "n": 215,
+     "ko": "인격 동일성과 윤리학",
+     "en": "Personal Identity and Ethics",
+     "url": "https://plato.stanford.edu/entries/identity-ethics/",
+     "q": "인격 동일성에 관한 이론은 책임과 미래의 자신에 대한 관심에 무엇을 뜻하는가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 19,
+   "title": "신·필연적 존재·창조",
+   "desc": "신과 궁극적 실재, 필연적 존재, 창조·보존·영원·사후생에 관한 형이상학적 문제를 모았다.",
+   "entries": [
+    {
+     "n": 216,
+     "ko": "신과 다른 필연적 존재",
+     "en": "God and Other Necessary Beings",
+     "url": "https://plato.stanford.edu/entries/god-necessary-being/",
+     "q": "신과 추상적 대상 같은 필연적 존재자들은 어떤 관계에 있는가?"
+    },
+    {
+     "n": 217,
+     "ko": "신과 궁극적 실재",
+     "en": "God and Other Ultimates",
+     "url": "https://plato.stanford.edu/entries/god-ultimates/",
+     "q": "궁극적 실재는 반드시 인격적인 신이어야 하는가?"
+    },
+    {
+     "n": 218,
+     "ko": "신적 단순성",
+     "en": "Divine Simplicity",
+     "url": "https://plato.stanford.edu/entries/divine-simplicity/",
+     "q": "신이 부분이나 구별되는 속성 없이 단순하다는 주장은 무엇을 뜻하는가?"
+    },
+    {
+     "n": 219,
+     "ko": "존재론적 논증",
+     "en": "Ontological Arguments",
+     "url": "https://plato.stanford.edu/entries/ontological-arguments/",
+     "q": "신의 개념이나 가능성에서 신의 존재를 도출할 수 있는가?"
+    },
+    {
+     "n": 220,
+     "ko": "우주론적 논증",
+     "en": "Cosmological Argument",
+     "url": "https://plato.stanford.edu/entries/cosmological-argument/",
+     "q": "세계의 존재와 의존성에서 궁극적 원인이나 근거를 추론할 수 있는가?"
+    },
+    {
+     "n": 221,
+     "ko": "창조와 보존",
+     "en": "Creation and Conservation",
+     "url": "https://plato.stanford.edu/entries/creation-conservation/",
+     "q": "세계의 창조와 지속적인 보존은 어떻게 연결되는가?"
+    },
+    {
+     "n": 222,
+     "ko": "기독교 사상의 영원",
+     "en": "Eternity in Christian Thought",
+     "url": "https://plato.stanford.edu/entries/eternity/",
+     "q": "영원한 존재는 시간 밖에 있는가, 끝없이 지속하는가?"
+    },
+    {
+     "n": 223,
+     "ko": "범신론",
+     "en": "Pantheism",
+     "url": "https://plato.stanford.edu/entries/pantheism/",
+     "q": "신과 세계가 동일하다는 견해는 무엇을 뜻하는가?"
+    },
+    {
+     "n": 224,
+     "ko": "만유재신론",
+     "en": "Panentheism",
+     "url": "https://plato.stanford.edu/entries/panentheism/",
+     "q": "세계가 신 안에 있지만 신은 세계를 넘어선다는 것은 무엇인가?"
+    },
+    {
+     "n": 225,
+     "ko": "과정 유신론",
+     "en": "Process Theism",
+     "url": "https://plato.stanford.edu/entries/process-theism/",
+     "q": "생성과 변화가 근본적이라면 신은 어떻게 이해되어야 하는가?"
+    },
+    {
+     "n": 226,
+     "ko": "기회원인론",
+     "en": "Occasionalism",
+     "url": "https://plato.stanford.edu/entries/occasionalism/",
+     "q": "피조물 사이의 인과를 부정하고 신의 작용으로 설명할 수 있는가?"
+    },
+    {
+     "n": 227,
+     "ko": "사후생",
+     "en": "Afterlife",
+     "url": "https://plato.stanford.edu/entries/afterlife/",
+     "q": "죽음 이후에도 동일한 인격이 존재할 수 있는가?"
+    },
+    {
+     "n": 228,
+     "ko": "삼위일체",
+     "en": "Trinity",
+     "url": "https://plato.stanford.edu/entries/trinity/",
+     "q": "하나의 신과 세 위격의 관계는 어떤 형이상학적 설명을 요구하는가?"
+    },
+    {
+     "n": 229,
+     "ko": "우주론과 신학",
+     "en": "Cosmology and Theology",
+     "url": "https://plato.stanford.edu/entries/cosmology-theology/",
+     "q": "우주의 기원과 구조에 관한 과학은 신학적 설명과 어떻게 연결되는가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 20,
+   "title": "언어·인식·과학적 실재론",
+   "desc": "언어가 어떤 존재론을 전제하는지, 과학적 이론을 통해 실재를 어떻게 알 수 있는지에 관한 접점이다.",
+   "entries": [
+    {
+     "n": 230,
+     "ko": "자연언어 존재론",
+     "en": "Natural Language Ontology",
+     "url": "https://plato.stanford.edu/entries/natural-language-ontology/",
+     "q": "자연언어의 문법과 의미는 어떤 존재론을 드러내는가?"
+    },
+    {
+     "n": 231,
+     "ko": "지시",
+     "en": "Reference",
+     "url": "https://plato.stanford.edu/entries/reference/",
+     "q": "언어 표현은 어떻게 세계의 대상을 가리키는가?"
+    },
+    {
+     "n": 232,
+     "ko": "이름",
+     "en": "Names",
+     "url": "https://plato.stanford.edu/entries/names/",
+     "q": "고유명은 대상을 가리키는 것 외에 의미를 갖는가?"
+    },
+    {
+     "n": 233,
+     "ko": "기술구",
+     "en": "Descriptions",
+     "url": "https://plato.stanford.edu/entries/descriptions/",
+     "q": "‘그러한 유일한 것’이라는 기술구는 지시 표현인가, 양화 표현인가?"
+    },
+    {
+     "n": 234,
+     "ko": "단칭 명제",
+     "en": "Singular Propositions",
+     "url": "https://plato.stanford.edu/entries/propositions-singular/",
+     "q": "특정 대상 자체가 명제의 구성요소가 될 수 있는가?"
+    },
+    {
+     "n": 235,
+     "ko": "분석적·종합적 구분",
+     "en": "The Analytic/Synthetic Distinction",
+     "url": "https://plato.stanford.edu/entries/analytic-synthetic/",
+     "q": "의미만으로 참인 문장을 사실에 의해 참인 문장과 구별할 수 있는가?"
+    },
+    {
+     "n": 236,
+     "ko": "허구주의",
+     "en": "Fictionalism",
+     "url": "https://plato.stanford.edu/entries/fictionalism/",
+     "q": "어떤 담론을 참으로 믿지 않으면서 유용하게 사용할 수 있는가?"
+    },
+    {
+     "n": 237,
+     "ko": "범주 오류",
+     "en": "Category Mistakes",
+     "url": "https://plato.stanford.edu/entries/category-mistakes/",
+     "q": "문법적으로 온전하지만 범주를 어긴 문장은 왜 이상한가?"
+    },
+    {
+     "n": 238,
+     "ko": "과학적 실재론",
+     "en": "Scientific Realism",
+     "url": "https://plato.stanford.edu/entries/scientific-realism/",
+     "q": "과학이 말하는 관찰 불가능한 존재자와 구조는 실재하는가?"
+    },
+    {
+     "n": 239,
+     "ko": "구조적 실재론",
+     "en": "Structural Realism",
+     "url": "https://plato.stanford.edu/entries/structural-realism/",
+     "q": "과학적 지식이나 실재의 핵심은 대상보다 구조인가?"
+    },
+    {
+     "n": 240,
+     "ko": "이론 변화와 실재론",
+     "en": "Realism and Theory Change in Science",
+     "url": "https://plato.stanford.edu/entries/realism-theory-change/",
+     "q": "과학 이론이 바뀌어도 어떤 존재론적·구조적 연속성이 유지되는가?"
+    },
+    {
+     "n": 241,
+     "ko": "과학의 이론적 용어",
+     "en": "Theoretical Terms in Science",
+     "url": "https://plato.stanford.edu/entries/theoretical-terms-science/",
+     "q": "직접 관찰할 수 없는 것을 가리키는 과학 용어는 어떻게 의미를 갖는가?"
+    },
+    {
+     "n": 242,
+     "ko": "과학 이론의 증거에 의한 미결정성",
+     "en": "Underdetermination of Scientific Theory",
+     "url": "https://plato.stanford.edu/entries/scientific-underdetermination/",
+     "q": "같은 증거와 양립하는 여러 이론 사이에서 실재에 관한 판단을 할 수 있는가?"
+    },
+    {
+     "n": 243,
+     "ko": "과학의 기제",
+     "en": "Mechanisms in Science",
+     "url": "https://plato.stanford.edu/entries/science-mechanisms/",
+     "q": "현상을 구성 요소와 조직된 작동 방식으로 설명한다는 것은 무엇인가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 21,
+   "title": "고대·중세의 핵심 배경",
+   "desc": "현대 형이상학의 선행 논의인 고대·중세의 존재·실체·보편자·본질·양상·인과 논의를 선별했다.",
+   "entries": [
+    {
+     "n": 244,
+     "ko": "파르메니데스",
+     "en": "Parmenides",
+     "url": "https://plato.stanford.edu/entries/parmenides/",
+     "q": "존재·비존재·변화에 대한 파르메니데스의 논증은 무엇인가?"
+    },
+    {
+     "n": 245,
+     "ko": "고대 원자론",
+     "en": "Ancient Atomism",
+     "url": "https://plato.stanford.edu/entries/atomism-ancient/",
+     "q": "원자와 빈 공간으로 세계의 다수성과 변화를 설명할 수 있는가?"
+    },
+    {
+     "n": 246,
+     "ko": "플라톤 중기 형이상학과 인식론",
+     "en": "Plato’s Middle Period Metaphysics and Epistemology",
+     "url": "https://plato.stanford.edu/entries/plato-metaphysics/",
+     "q": "감각적 사물과 이데아의 관계는 무엇이며 이데아를 어떻게 아는가?"
+    },
+    {
+     "n": 247,
+     "ko": "플라톤의 『파르메니데스』",
+     "en": "Plato’s Parmenides",
+     "url": "https://plato.stanford.edu/entries/plato-parmenides/",
+     "q": "하나와 여럿, 이데아와 참여의 관계는 어떤 난점을 갖는가?"
+    },
+    {
+     "n": 248,
+     "ko": "플라톤의 『소피스트』·『정치가』의 방법과 형이상학",
+     "en": "Method and Metaphysics in Plato’s Sophist and Statesman",
+     "url": "https://plato.stanford.edu/entries/plato-sophstate/",
+     "q": "존재·비존재·동일·차이를 플라톤은 어떻게 분석하는가?"
+    },
+    {
+     "n": 249,
+     "ko": "아리스토텔레스의 형이상학",
+     "en": "Aristotle’s Metaphysics",
+     "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/",
+     "q": "존재 자체·실체·형상·질료·가능태와 현실태는 어떻게 연결되는가?"
+    },
+    {
+     "n": 250,
+     "ko": "아리스토텔레스의 범주론",
+     "en": "Aristotle’s Categories",
+     "url": "https://plato.stanford.edu/entries/aristotle-categories/",
+     "q": "실체와 여러 종류의 술어·존재 범주는 어떻게 구별되는가?"
+    },
+    {
+     "n": 251,
+     "ko": "아리스토텔레스의 인과론",
+     "en": "Aristotle on Causality",
+     "url": "https://plato.stanford.edu/entries/aristotle-causality/",
+     "q": "질료·형상·작용·목적이라는 원인의 구분은 무엇을 설명하는가?"
+    },
+    {
+     "n": 252,
+     "ko": "토마스 아퀴나스",
+     "en": "Thomas Aquinas",
+     "url": "https://plato.stanford.edu/entries/aquinas/",
+     "q": "존재와 본질, 형상과 질료, 신과 피조물의 관계는 무엇인가?"
+    },
+    {
+     "n": 253,
+     "ko": "둔스 스코투스",
+     "en": "John Duns Scotus",
+     "url": "https://plato.stanford.edu/entries/duns-scotus/",
+     "q": "공통 본성과 이것임, 존재의 일의성은 어떻게 이해해야 하는가?"
+    },
+    {
+     "n": 254,
+     "ko": "윌리엄 오컴",
+     "en": "William of Ockham",
+     "url": "https://plato.stanford.edu/entries/ockham/",
+     "q": "보편자를 배제하는 간결한 존재론은 무엇을 인정하는가?"
+    },
+    {
+     "n": 255,
+     "ko": "프란시스코 수아레스",
+     "en": "Francisco Suárez",
+     "url": "https://plato.stanford.edu/entries/suarez/",
+     "q": "존재·실체·본질·인과를 수아레스는 어떻게 체계화했는가?"
+    },
+    {
+     "n": 256,
+     "ko": "중세의 보편자 문제",
+     "en": "The Medieval Problem of Universals",
+     "url": "https://plato.stanford.edu/entries/universals-medieval/",
+     "q": "보편자는 사물 안에, 마음 안에, 혹은 별도로 존재하는가?"
+    },
+    {
+     "n": 257,
+     "ko": "중세 범주 이론",
+     "en": "Medieval Theories of the Categories",
+     "url": "https://plato.stanford.edu/entries/medieval-categories/",
+     "q": "중세 철학은 존재의 범주와 술어의 분류를 어떻게 이해했는가?"
+    },
+    {
+     "n": 258,
+     "ko": "중세 관계 이론",
+     "en": "Medieval Theories of Relations",
+     "url": "https://plato.stanford.edu/entries/relations-medieval/",
+     "q": "관계는 실재하는가, 비교하는 마음에 의존하는가?"
+    },
+    {
+     "n": 259,
+     "ko": "중세 부분전체론",
+     "en": "Medieval Mereology",
+     "url": "https://plato.stanford.edu/entries/mereology-medieval/",
+     "q": "중세 철학에서 부분·전체·분할은 어떤 관계를 갖는가?"
+    },
+    {
+     "n": 260,
+     "ko": "중세의 이것임 이론",
+     "en": "Medieval Theories of Haecceity",
+     "url": "https://plato.stanford.edu/entries/medieval-haecceity/",
+     "q": "한 개체를 바로 그 개체로 만드는 것은 무엇인가?"
+    },
+    {
+     "n": 261,
+     "ko": "중세 양상 이론",
+     "en": "Medieval Theories of Modality",
+     "url": "https://plato.stanford.edu/entries/modality-medieval/",
+     "q": "중세 철학은 가능성·필연성·우연성을 어떻게 구별했는가?"
+    },
+    {
+     "n": 262,
+     "ko": "중세 인과 이론",
+     "en": "Medieval Theories of Causation",
+     "url": "https://plato.stanford.edu/entries/causation-medieval/",
+     "q": "중세 철학에서 자연적 원인과 신적 인과는 어떻게 연결되는가?"
+    },
+    {
+     "n": 263,
+     "ko": "중세의 미래 우연명제 이론",
+     "en": "Medieval Theories of Future Contingents",
+     "url": "https://plato.stanford.edu/entries/medieval-futcont/",
+     "q": "미래의 우연적 사건에 관한 진리와 신의 앎은 어떻게 양립하는가?"
+    }
+   ],
+   "tier": "철학사·비교"
+  },
+  {
+   "n": 22,
+   "title": "근대 형이상학·관념론",
+   "desc": "근대의 실체·본질·필연성·공간·시간과 형이상학의 가능성을 둘러싼 논쟁, 주요 관념론을 다룬다.",
+   "entries": [
+    {
+     "n": 264,
+     "ko": "데카르트의 양상 형이상학",
+     "en": "Descartes’ Modal Metaphysics",
+     "url": "https://plato.stanford.edu/entries/descartes-modal/",
+     "q": "데카르트는 실체의 본질과 가능성·필연성을 어떻게 설명하는가?"
+    },
+    {
+     "n": 265,
+     "ko": "로크의 실재적 본질",
+     "en": "Locke on Real Essence",
+     "url": "https://plato.stanford.edu/entries/real-essence/",
+     "q": "종류를 구성하는 실재적 본질과 분류에 사용하는 명목적 본질은 어떻게 다른가?"
+    },
+    {
+     "n": 266,
+     "ko": "라이프니츠의 양상 형이상학",
+     "en": "Leibniz’s Modal Metaphysics",
+     "url": "https://plato.stanford.edu/entries/leibniz-modal/",
+     "q": "가능세계·개체 개념·필연성과 우연성은 라이프니츠에게 어떻게 연결되는가?"
+    },
+    {
+     "n": 267,
+     "ko": "라이프니츠의 인과론",
+     "en": "Leibniz on Causation",
+     "url": "https://plato.stanford.edu/entries/leibniz-causation/",
+     "q": "실체 사이의 인과와 예정조화는 어떻게 이해해야 하는가?"
+    },
+    {
+     "n": 268,
+     "ko": "스피노자의 양상 형이상학",
+     "en": "Spinoza’s Modal Metaphysics",
+     "url": "https://plato.stanford.edu/entries/spinoza-modal/",
+     "q": "스피노자의 세계에서 무엇이 필연적이며 가능성은 어떤 지위를 갖는가?"
+    },
+    {
+     "n": 269,
+     "ko": "스피노자의 속성 이론",
+     "en": "Spinoza’s Theory of Attributes",
+     "url": "https://plato.stanford.edu/entries/spinoza-attributes/",
+     "q": "하나의 실체와 여러 속성의 관계는 무엇인가?"
+    },
+    {
+     "n": 270,
+     "ko": "조지 버클리",
+     "en": "George Berkeley",
+     "url": "https://plato.stanford.edu/entries/berkeley/",
+     "q": "물질적 실체 없이 정신과 관념으로 세계를 설명할 수 있는가?"
+    },
+    {
+     "n": 271,
+     "ko": "데이비드 흄",
+     "en": "David Hume",
+     "url": "https://plato.stanford.edu/entries/hume/",
+     "q": "인과·동일성·실체에 대한 흄의 비판은 어떤 존재론적 함의를 갖는가?"
+    },
+    {
+     "n": 272,
+     "ko": "칸트의 형이상학 비판",
+     "en": "Kant’s Critique of Metaphysics",
+     "url": "https://plato.stanford.edu/entries/kant-metaphysics/",
+     "q": "이성은 형이상학적 지식을 어디까지 얻을 수 있는가?"
+    },
+    {
+     "n": 273,
+     "ko": "칸트의 초월적 관념론",
+     "en": "Kant’s Transcendental Idealism",
+     "url": "https://plato.stanford.edu/entries/kant-transcendental-idealism/",
+     "q": "현상과 물자체의 구별은 세계의 존재와 인식에 무엇을 뜻하는가?"
+    },
+    {
+     "n": 274,
+     "ko": "칸트의 공간과 시간",
+     "en": "Kant’s Views on Space and Time",
+     "url": "https://plato.stanford.edu/entries/kant-spacetime/",
+     "q": "공간과 시간은 사물 자체의 성질인가, 인식의 형식인가?"
+    },
+    {
+     "n": 275,
+     "ko": "뉴턴의 공간·시간·운동",
+     "en": "Newton’s Views on Space, Time, and Motion",
+     "url": "https://plato.stanford.edu/entries/newton-stm/",
+     "q": "절대 공간·시간·운동은 무엇이며 어떤 근거로 도입되는가?"
+    },
+    {
+     "n": 276,
+     "ko": "근대 원자론",
+     "en": "Atomism from the 17th to the 20th Century",
+     "url": "https://plato.stanford.edu/entries/atomism-modern/",
+     "q": "근대 이후 원자론은 물질의 구성과 성질을 어떻게 설명했는가?"
+    },
+    {
+     "n": 277,
+     "ko": "G. W. F. 헤겔",
+     "en": "Georg Wilhelm Friedrich Hegel",
+     "url": "https://plato.stanford.edu/entries/hegel/",
+     "q": "존재·본질·개념의 관계는 헤겔의 논리학과 형이상학에서 어떻게 전개되는가?"
+    },
+    {
+     "n": 278,
+     "ko": "아르투어 쇼펜하우어",
+     "en": "Arthur Schopenhauer",
+     "url": "https://plato.stanford.edu/entries/schopenhauer/",
+     "q": "세계가 표상이자 의지라는 주장은 무엇을 뜻하는가?"
+    },
+    {
+     "n": 279,
+     "ko": "F. H. 브래들리",
+     "en": "Francis Herbert Bradley",
+     "url": "https://plato.stanford.edu/entries/bradley/",
+     "q": "관계와 다수성의 난점은 절대적 실재의 관념론을 어떻게 뒷받침하는가?"
+    },
+    {
+     "n": 280,
+     "ko": "J. M. E. 맥태거트",
+     "en": "John M. E. McTaggart",
+     "url": "https://plato.stanford.edu/entries/mctaggart/",
+     "q": "시간의 비실재성과 실체의 구조에 관한 맥태거트의 견해는 무엇인가?"
+    }
+   ],
+   "tier": "철학사·비교"
+  },
+  {
+   "n": 23,
+   "title": "현대 형이상학의 주요 사상가·전통",
+   "desc": "현대 분석형이상학의 주요 사상가·전통과 과정철학·존재론의 교차 전통이다. 모든 인물을 분석철학자로 분류한 것은 아니다.",
+   "entries": [
+    {
+     "n": 281,
+     "ko": "베르나르트 볼차노",
+     "en": "Bernard Bolzano",
+     "url": "https://plato.stanford.edu/entries/bolzano/",
+     "q": "명제·진리·대상의 객관적 지위를 볼차노는 어떻게 설명하는가?"
+    },
+    {
+     "n": 282,
+     "ko": "알렉시우스 마이농",
+     "en": "Alexius Meinong",
+     "url": "https://plato.stanford.edu/entries/meinong/",
+     "q": "존재하지 않는 대상도 생각과 판단의 대상이 될 수 있는가?"
+    },
+    {
+     "n": 283,
+     "ko": "고틀로프 프레게",
+     "en": "Gottlob Frege",
+     "url": "https://plato.stanford.edu/entries/frege/",
+     "q": "대상·개념·사고의 구별은 어떤 존재론을 요구하는가?"
+    },
+    {
+     "n": 284,
+     "ko": "버트런드 러셀",
+     "en": "Bertrand Russell",
+     "url": "https://plato.stanford.edu/entries/russell/",
+     "q": "논리적 분석과 직접지는 어떤 종류의 존재자를 요구하는가?"
+    },
+    {
+     "n": 285,
+     "ko": "러셀의 논리적 원자론",
+     "en": "Russell’s Logical Atomism",
+     "url": "https://plato.stanford.edu/entries/logical-atomism/",
+     "q": "복잡한 사실과 명제는 원자적 사실과 명제로 분석되는가?"
+    },
+    {
+     "n": 286,
+     "ko": "논리적 구성",
+     "en": "Logical Constructions",
+     "url": "https://plato.stanford.edu/entries/logical-construction/",
+     "q": "어떤 존재자를 더 기초적인 존재자들의 구성으로 분석할 수 있는가?"
+    },
+    {
+     "n": 287,
+     "ko": "비트겐슈타인의 논리적 원자론",
+     "en": "Wittgenstein’s Logical Atomism",
+     "url": "https://plato.stanford.edu/entries/wittgenstein-atomism/",
+     "q": "세계의 사실과 명제의 구조는 어떻게 대응하는가?"
+    },
+    {
+     "n": 288,
+     "ko": "루돌프 카르나프",
+     "en": "Rudolf Carnap",
+     "url": "https://plato.stanford.edu/entries/carnap/",
+     "q": "언어적 틀 내부의 존재 물음과 틀 자체의 선택은 어떻게 다른가?"
+    },
+    {
+     "n": 289,
+     "ko": "W. V. O. 콰인",
+     "en": "Willard Van Orman Quine",
+     "url": "https://plato.stanford.edu/entries/quine/",
+     "q": "양화·번역·이론 선택은 우리가 인정하는 존재자를 어떻게 결정하는가?"
+    },
+    {
+     "n": 290,
+     "ko": "P. F. 스트로슨",
+     "en": "Peter Frederick Strawson",
+     "url": "https://plato.stanford.edu/entries/strawson/",
+     "q": "일상적 개념 체계의 기본 존재자와 동일성 조건은 무엇인가?"
+    },
+    {
+     "n": 291,
+     "ko": "데이비드 루이스",
+     "en": "David Lewis",
+     "url": "https://plato.stanford.edu/entries/david-lewis/",
+     "q": "양상·인과·속성·법칙을 하나의 형이상학적 체계로 어떻게 설명하는가?"
+    },
+    {
+     "n": 292,
+     "ko": "루이스의 형이상학",
+     "en": "David Lewis’s Metaphysics",
+     "url": "https://plato.stanford.edu/entries/lewis-metaphysics/",
+     "q": "가능세계·속성·자연법칙·인과는 루이스의 체계에서 어떻게 연결되는가?"
+    },
+    {
+     "n": 293,
+     "ko": "루스 바르칸 마커스",
+     "en": "Ruth Barcan Marcus",
+     "url": "https://plato.stanford.edu/entries/ruth-barcan-marcus/",
+     "q": "양화와 양상의 관계는 어떤 존재론적 전제를 갖는가?"
+    },
+    {
+     "n": 294,
+     "ko": "아서 프라이어",
+     "en": "Arthur Prior",
+     "url": "https://plato.stanford.edu/entries/prior/",
+     "q": "시제와 양상을 논리적으로 분석하면 시간의 존재론이 어떻게 달라지는가?"
+    },
+    {
+     "n": 295,
+     "ko": "앨프리드 노스 화이트헤드",
+     "en": "Alfred North Whitehead",
+     "url": "https://plato.stanford.edu/entries/whitehead/",
+     "q": "사건과 과정이 세계의 기초라는 화이트헤드의 철학은 무엇인가?"
+    },
+    {
+     "n": 296,
+     "ko": "앙리 베르그손",
+     "en": "Henri Bergson",
+     "url": "https://plato.stanford.edu/entries/bergson/",
+     "q": "지속과 생성은 고정된 사물·공간 중심의 존재론에 어떻게 도전하는가?"
+    },
+    {
+     "n": 297,
+     "ko": "마르틴 하이데거",
+     "en": "Martin Heidegger",
+     "url": "https://plato.stanford.edu/entries/heidegger/",
+     "q": "존재자에 관한 탐구와 존재의 의미에 관한 물음은 어떻게 다른가?"
+    }
+   ],
+   "tier": "철학사·비교"
+  },
+  {
+   "n": 24,
+   "title": "비서구·비교 형이상학",
+   "desc": "비서구 전통의 형이상학을 비교해서 읽기 위한 선별 목록이다. 아랍·이슬람·중국·인도 철학 전체를 망라하지 않는다.",
+   "entries": [
+    {
+     "n": 298,
+     "ko": "아랍·이슬람 철학의 형이상학",
+     "en": "Arabic and Islamic Metaphysics",
+     "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/",
+     "q": "아랍·이슬람 전통에서 존재·본질·인과·신은 어떻게 체계화되는가?"
+    },
+    {
+     "n": 299,
+     "ko": "아랍·이슬람 철학의 본질과 존재",
+     "en": "Essence and Existence in Arabic and Islamic Philosophy",
+     "url": "https://plato.stanford.edu/entries/arabic-islamic-essence/",
+     "q": "본질과 존재는 구별되는가, 어떤 관계에 있는가?"
+    },
+    {
+     "n": 300,
+     "ko": "이븐 시나의 형이상학",
+     "en": "Ibn Sina’s Metaphysics",
+     "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+     "q": "필연적 존재와 가능한 존재의 구별로 실재를 어떻게 설명하는가?"
+    },
+    {
+     "n": 301,
+     "ko": "중국철학의 형이상학",
+     "en": "Metaphysics in Chinese Philosophy",
+     "url": "https://plato.stanford.edu/entries/chinese-metaphysics/",
+     "q": "중국철학은 세계의 생성·질서·관계·실재를 어떻게 이해하는가?"
+    },
+    {
+     "n": 302,
+     "ko": "중국철학의 변화",
+     "en": "Chinese Philosophy of Change (Yijing)",
+     "url": "https://plato.stanford.edu/entries/chinese-change/",
+     "q": "『역경』의 변화와 질서에 대한 사고는 어떤 형이상학을 제공하는가?"
+    },
+    {
+     "n": 303,
+     "ko": "중관학파",
+     "en": "Madhyamaka",
+     "url": "https://plato.stanford.edu/entries/madhyamaka/",
+     "q": "공성과 의존적 발생은 사물의 자성과 존재에 무엇을 뜻하는가?"
+    },
+    {
+     "n": 304,
+     "ko": "나가르주나",
+     "en": "Nāgārjuna",
+     "url": "https://plato.stanford.edu/entries/nagarjuna/",
+     "q": "나가르주나는 인과·운동·자성·공성을 어떻게 논증하는가?"
+    }
+   ],
+   "tier": "철학사·비교"
+  }
+ ],
+ "issues": [
+  {
+   "name": "단순한 말다툼인가?",
+   "url": "https://plato.stanford.edu/entries/realism-about-metaphysics/#MerVerDeb",
+   "q": "존재론적 논쟁은 실재의 차이를 다루는가, 단어를 쓰는 방식만 다른가?",
+   "loc": "Realism and Anti-Realism about Metaphysics, §2.2.1"
+  },
+  {
+   "name": "존재론적 특권",
+   "url": "https://plato.stanford.edu/entries/realism-about-metaphysics/#ObjMetPri",
+   "q": "어떤 언어와 분류 방식이 세계의 구조를 더 잘 반영하는가?",
+   "loc": "Realism and Anti-Realism about Metaphysics, §3.1"
+  },
+  {
+   "name": "근거의 무한퇴행",
+   "url": "https://plato.stanford.edu/entries/fundamentality/#MetaInfi",
+   "q": "모든 사실이 더 기초적인 사실에 의존하면서도 설명이 성립할 수 있는가?",
+   "loc": "Fundamentality, §4"
+  },
+  {
+   "name": "근거의 비대칭성과 추이성",
+   "url": "https://plato.stanford.edu/entries/grounding/#StriOrde",
+   "q": "근거 관계는 자기 자신이나 순환을 허용하며 추이적인가?",
+   "loc": "Metaphysical Grounding, §2.3"
+  },
+  {
+   "name": "근거와 본질",
+   "url": "https://plato.stanford.edu/entries/grounding/#Esse",
+   "q": "어떤 것의 본질이 무엇이 무엇을 근거 짓는지를 결정하는가?",
+   "loc": "Metaphysical Grounding, §4.2"
+  },
+  {
+   "name": "근거와 필연성",
+   "url": "https://plato.stanford.edu/entries/grounding/#Nece",
+   "q": "어떤 사실을 근거 짓는 것은 그 사실을 필연적으로 보장하는가?",
+   "loc": "Metaphysical Grounding, §4.1"
+  },
+  {
+   "name": "근본적인 것의 기준",
+   "url": "https://plato.stanford.edu/entries/fundamentality/#VariFund",
+   "q": "독립성·최소 기초·원시적 성격 중 무엇이 근본성을 결정하는가?",
+   "loc": "Fundamentality, §1"
+  },
+  {
+   "name": "우선성 일원론",
+   "url": "https://plato.stanford.edu/entries/monism/#PrioMoni",
+   "q": "여러 사물이 존재하더라도 세계 전체가 부분들보다 더 근본적일 수 있는가?",
+   "loc": "Monism, §3"
+  },
+  {
+   "name": "보편자와 트로프",
+   "url": "https://plato.stanford.edu/entries/properties/#UnivVersTrop",
+   "q": "여러 빨간 사물은 하나의 속성을 공유하는가, 각자의 개별적 빨강을 갖는가?",
+   "loc": "Properties, §1.6"
+  },
+  {
+   "name": "희소한 속성과 풍부한 속성",
+   "url": "https://plato.stanford.edu/entries/properties/#SparAbunConc",
+   "q": "모든 술어에 대응하는 속성이 있는가, 자연을 가르는 일부 속성만 있는가?",
+   "loc": "Properties, §3.2"
+  },
+  {
+   "name": "속성의 동일성",
+   "url": "https://plato.stanford.edu/entries/properties/#ExteHype",
+   "q": "같은 대상들에 적용되거나 필연적으로 동치인 속성은 동일한가?",
+   "loc": "Properties, §3.1"
+  },
+  {
+   "name": "브래들리의 관계 퇴행",
+   "url": "https://plato.stanford.edu/entries/properties/#BradRegr",
+   "q": "사물과 속성을 묶는 관계를 다시 묶어 줄 관계가 필요한가?",
+   "loc": "Properties, §2.3"
+  },
+  {
+   "name": "정언적 속성과 성향적 속성",
+   "url": "https://plato.stanford.edu/entries/properties/#EsseCateVsEsseDispProp",
+   "q": "속성의 본성은 무엇을 하는 능력인가, 그 능력과 구별되는 질적인 성격인가?",
+   "loc": "Properties, §5.2"
+  },
+  {
+   "name": "기원 본질주의",
+   "url": "https://plato.stanford.edu/entries/essential-accidental/#SomePromModaEsseClai",
+   "q": "한 대상은 실제와 전혀 다른 재료나 부모에게서 생겨날 수 있었는가?",
+   "loc": "Essential vs. Accidental Properties, §1.4"
+  },
+  {
+   "name": "본질과 필연성의 차이",
+   "url": "https://plato.stanford.edu/entries/essential-accidental/#WhatEsseCoexModaEsse",
+   "q": "필연적으로 갖는 모든 속성이 그 대상의 본질에 속하는가?",
+   "loc": "Essential vs. Accidental Properties, §3"
+  },
+  {
+   "name": "특수 구성 문제",
+   "url": "https://plato.stanford.edu/entries/mereology/#ComPri",
+   "q": "어떤 것들이 모였을 때 하나의 전체가 존재하는가?",
+   "loc": "Mereology, §4"
+  },
+  {
+   "name": "무제한 구성",
+   "url": "https://plato.stanford.edu/entries/mereology/#UnrCom",
+   "q": "어떤 대상들을 골라도 그것들의 합인 하나의 전체가 존재하는가?",
+   "loc": "Mereology, §4.4"
+  },
+  {
+   "name": "원자와 무한 분할",
+   "url": "https://plato.stanford.edu/entries/mereology/#AtoOthOpt",
+   "q": "모든 대상은 더 나눌 수 없는 부분을 갖는가, 끝없이 부분을 갖는가?",
+   "loc": "Mereology, §3.4"
+  },
+  {
+   "name": "건크와 정크",
+   "url": "https://plato.stanford.edu/entries/ordinary-objects/#ArgGun",
+   "q": "최소 부분이 없는 세계나 최대 전체가 없는 세계는 가능한가?",
+   "loc": "Ordinary Objects, §3.5"
+  },
+  {
+   "name": "조각상과 점토",
+   "url": "https://plato.stanford.edu/entries/material-constitution/#Puz",
+   "q": "같은 장소의 조각상과 점토 덩어리가 서로 다른 대상일 수 있는가?",
+   "loc": "Material Constitution, §1"
+  },
+  {
+   "name": "테세우스의 배",
+   "url": "https://plato.stanford.edu/entries/identity-time/#DiaIdePuz",
+   "q": "부품을 모두 교체한 배와 원래 부품으로 재조립한 배 중 무엇이 원래 배인가?",
+   "loc": "Identity Over Time, §4"
+  },
+  {
+   "name": "일시적 내재 속성",
+   "url": "https://plato.stanford.edu/entries/identity-time/#LeiLawPosChaProTemInt",
+   "q": "같은 대상이 한때 굽어 있고 다른 때 곧다는 것을 어떻게 설명하는가?",
+   "loc": "Identity Over Time, §2.3"
+  },
+  {
+   "name": "지속과 시간적 부분",
+   "url": "https://plato.stanford.edu/entries/time/#ThreDimeFourDime",
+   "q": "대상은 매 순간 온전히 존재하는가, 여러 시간적 부분으로 이루어지는가?",
+   "loc": "Time, §7"
+  },
+  {
+   "name": "중첩하는 대상",
+   "url": "https://plato.stanford.edu/entries/material-constitution/#CoiObj",
+   "q": "서로 다른 물질적 대상들이 같은 시간에 같은 장소를 차지할 수 있는가?",
+   "loc": "Material Constitution, §2"
+  },
+  {
+   "name": "불확정한 부분 관계",
+   "url": "https://plato.stanford.edu/entries/mereology/#IndFuz",
+   "q": "무엇이 어느 전체의 부분인지 불확정할 수 있는가?",
+   "loc": "Mereology, §5"
+  },
+  {
+   "name": "구체적 가능세계",
+   "url": "https://plato.stanford.edu/entries/possible-worlds/#Concretism",
+   "q": "가능세계는 실제 세계처럼 구체적으로 존재하는가?",
+   "loc": "Possible Worlds, §2.1"
+  },
+  {
+   "name": "현실성의 지표적 분석",
+   "url": "https://plato.stanford.edu/entries/possible-worlds/#Actuality",
+   "q": "‘실제적’이라는 것은 ‘여기’처럼 세계에 상대적인 표현인가?",
+   "loc": "Possible Worlds, §2.1.2"
+  },
+  {
+   "name": "추상적 가능세계",
+   "url": "https://plato.stanford.edu/entries/possible-worlds/#Abstractionism",
+   "q": "가능세계는 명제·사태 같은 추상적 존재자로 이해할 수 있는가?",
+   "loc": "Possible Worlds, §2.2"
+  },
+  {
+   "name": "조합주의",
+   "url": "https://plato.stanford.edu/entries/possible-worlds/#Combinatorialism",
+   "q": "현실의 요소들을 재조합해 모든 가능성을 설명할 수 있는가?",
+   "loc": "Possible Worlds, §2.3"
+  },
+  {
+   "name": "대응자 이론",
+   "url": "https://plato.stanford.edu/entries/identity-transworld/#TraIdeCouThe",
+   "q": "다른 세계에서 내가 달리 행동한다는 것은 나와 닮은 대응자에 관한 말인가?",
+   "loc": "Transworld Identity, §6.1"
+  },
+  {
+   "name": "치좀의 역설",
+   "url": "https://plato.stanford.edu/entries/identity-transworld/#ChiParBarIde",
+   "q": "조금씩 다른 가능세계들을 따라가면 두 개체의 역할이 뒤바뀔 수 있는가?",
+   "loc": "Transworld Identity, §4.1"
+  },
+  {
+   "name": "네 세계의 역설",
+   "url": "https://plato.stanford.edu/entries/identity-transworld/#FouWorPar",
+   "q": "세계 간 동일성과 본질·추이성의 가정은 어떤 충돌을 일으키는가?",
+   "loc": "Transworld Identity, §5.3"
+  },
+  {
+   "name": "인과적 선점",
+   "url": "https://plato.stanford.edu/entries/causation-counterfactual/#Pre",
+   "q": "대체 원인이 대기하고 있어도 실제로 결과를 낳은 원인을 어떻게 구별하는가?",
+   "loc": "Counterfactual Theories of Causation, §2.3"
+  },
+  {
+   "name": "인과의 추이성",
+   "url": "https://plato.stanford.edu/entries/causation-counterfactual/#Tra",
+   "q": "A가 B를, B가 C를 일으키면 A는 항상 C를 일으키는가?",
+   "loc": "Counterfactual Theories of Causation, §2.2"
+  },
+  {
+   "name": "인과의 시간적 비대칭성",
+   "url": "https://plato.stanford.edu/entries/causation-counterfactual/#TemAsy",
+   "q": "왜 원인은 보통 결과보다 앞서며 반사실적 의존은 비대칭적인가?",
+   "loc": "Counterfactual Theories of Causation, §2.1"
+  },
+  {
+   "name": "구조방정식과 실제 인과",
+   "url": "https://plato.stanford.edu/entries/causation-counterfactual/#StrEquFra",
+   "q": "변수 사이의 구조방정식으로 특정 결과의 실제 원인을 어떻게 판정하는가?",
+   "loc": "Counterfactual Theories of Causation, §5"
+  },
+  {
+   "name": "성향의 핑크·차폐 반례",
+   "url": "https://plato.stanford.edu/entries/dispositions/#SimConAnaCou",
+   "q": "조건이 갖춰져도 발현되지 않거나 검사 때 성향이 사라지는 사례를 어떻게 설명하는가?",
+   "loc": "Dispositions, §1.2"
+  },
+  {
+   "name": "기초 없는 성향",
+   "url": "https://plato.stanford.edu/entries/dispositions/#PosBarDis",
+   "q": "성향은 반드시 비성향적 속성에 의해 뒷받침되어야 하는가?",
+   "loc": "Dispositions, §4.1"
+  },
+  {
+   "name": "최선 체계의 자연법칙",
+   "url": "https://plato.stanford.edu/entries/laws-of-nature/#Sys",
+   "q": "단순성과 설명력을 가장 잘 조화시키는 체계의 명제가 법칙인가?",
+   "loc": "Laws of Nature, §2"
+  },
+  {
+   "name": "흄적 수반",
+   "url": "https://plato.stanford.edu/entries/laws-of-nature/#HumSup",
+   "q": "법칙과 인과를 포함한 모든 사실은 국소적 사실들의 분포로 결정되는가?",
+   "loc": "Laws of Nature, §4"
+  },
+  {
+   "name": "법칙의 필연성",
+   "url": "https://plato.stanford.edu/entries/laws-of-nature/#Nec",
+   "q": "자연법칙은 실제로 성립하는 일반화인가, 다른 가능성에도 제약을 주는가?",
+   "loc": "Laws of Nature, §8"
+  },
+  {
+   "name": "시간의 A이론과 B이론",
+   "url": "https://plato.stanford.edu/entries/time/#TheoBTheo",
+   "q": "과거·현재·미래의 구별이 근본적인가, 이전·이후 관계로 충분한가?",
+   "loc": "Time, §5"
+  },
+  {
+   "name": "맥태거트의 시간 논증",
+   "url": "https://plato.stanford.edu/entries/time/#McTaArgu",
+   "q": "과거·현재·미래에 관한 설명은 모순에 빠지며 시간이 비실재적임을 보여 주는가?",
+   "loc": "Time, §4"
+  },
+  {
+   "name": "현재주의·영원주의·성장 블록",
+   "url": "https://plato.stanford.edu/entries/time/#PresEterGrowBlocTheo",
+   "q": "현재만, 모든 시간, 혹은 과거와 현재만 존재하는가?",
+   "loc": "Time, §6"
+  },
+  {
+   "name": "움직이는 스포트라이트",
+   "url": "https://plato.stanford.edu/entries/time/#MoviSpotTheo",
+   "q": "모든 시간이 존재해도 객관적인 현재가 이동할 수 있는가?",
+   "loc": "Time, §9"
+  },
+  {
+   "name": "할아버지 역설",
+   "url": "https://plato.stanford.edu/entries/time-travel/#GraPar",
+   "q": "과거로 가서 자신의 출생을 막을 수 있다는 가정은 모순을 낳는가?",
+   "loc": "Time Travel, §2"
+  },
+  {
+   "name": "인과적 고리",
+   "url": "https://plato.stanford.edu/entries/time-travel/#CauLoo",
+   "q": "어떤 사건이나 정보가 인과적 순환 속에 놓여도 설명될 수 있는가?",
+   "loc": "Time Travel, §3.2"
+  },
+  {
+   "name": "과거의 변경",
+   "url": "https://plato.stanford.edu/entries/time-travel/#ChaPas",
+   "q": "과거를 방문하는 것과 이미 일어난 과거를 바꾸는 것은 어떻게 다른가?",
+   "loc": "Time Travel, §1.2"
+  },
+  {
+   "name": "부정적 진리의 진리제조자",
+   "url": "https://plato.stanford.edu/entries/truthmakers/#TruMakForNegTru",
+   "q": "‘유니콘은 없다’ 같은 참을 참으로 만드는 것은 무엇인가?",
+   "loc": "Truthmakers, §2.2"
+  },
+  {
+   "name": "일반적 진리의 진리제조자",
+   "url": "https://plato.stanford.edu/entries/truthmakers/#TruForGenTru",
+   "q": "‘모든 까마귀는 검다’ 같은 일반적 참은 무엇에 의해 참이 되는가?",
+   "loc": "Truthmakers, §2.3"
+  },
+  {
+   "name": "양자 측정 문제",
+   "url": "https://plato.stanford.edu/entries/qt-issues/#MeasProbForm",
+   "q": "양자 중첩과 단일한 측정 결과는 어떻게 양립하는가?",
+   "loc": "Philosophical Issues in Quantum Theory, §4.1"
+  },
+  {
+   "name": "양자 상태의 실재성",
+   "url": "https://plato.stanford.edu/entries/qt-issues/#QuesQuanStatReal",
+   "q": "파동함수나 양자 상태는 물리적 실재를 나타내는가?",
+   "loc": "Philosophical Issues in Quantum Theory, §5.1"
+  },
+  {
+   "name": "얽힘·비국소성·비분리성",
+   "url": "https://plato.stanford.edu/entries/qt-issues/#EntaNonlNons",
+   "q": "멀리 떨어진 계들의 상태는 어떤 의미에서 독립적이지 않은가?",
+   "loc": "Philosophical Issues in Quantum Theory, §3"
+  },
+  {
+   "name": "확장된 위그너의 친구 시나리오",
+   "url": "https://plato.stanford.edu/entries/qt-issues/#ExtWigFrnd",
+   "q": "서로 다른 관측자의 양자적 기술을 일관된 하나의 사실 체계로 결합할 수 있는가?",
+   "loc": "Philosophical Issues in Quantum Theory, §4.3"
+  },
+  {
+   "name": "구멍 논증과 시공간 실체론",
+   "url": "https://plato.stanford.edu/entries/spacetime-holearg/#HoleArguBrie",
+   "q": "물리적으로 동등한 시공간 기술에 서로 다른 점의 동일성을 부여해야 하는가?",
+   "loc": "The Hole Argument, §7"
+  },
+  {
+   "name": "추상적 대상에 대한 인식적 접근",
+   "url": "https://plato.stanford.edu/entries/platonism-mathematics/#EpisAcce",
+   "q": "인과적으로 작용하지 않는 수학적 대상을 우리는 어떻게 알 수 있는가?",
+   "loc": "Platonism in the Philosophy of Mathematics, §3.1"
+  },
+  {
+   "name": "베나세라프의 수 동일화 문제",
+   "url": "https://plato.stanford.edu/entries/platonism-mathematics/#MetaObje",
+   "q": "자연수 3을 여러 집합론적 구성 중 어느 것과 동일시해야 하는가?",
+   "loc": "Platonism in the Philosophy of Mathematics, §3.2"
+  },
+  {
+   "name": "다수의 문제",
+   "url": "https://plato.stanford.edu/entries/ordinary-objects/#ProMan",
+   "q": "구름을 이루는 후보 입자 집합이 여럿이라면 구름도 여럿인가?",
+   "loc": "Ordinary Objects, §2.8"
+  },
+  {
+   "name": "임의의 미분리 부분",
+   "url": "https://plato.stanford.edu/entries/identity-time/#ArbUndPar",
+   "q": "고양이에서 꼬리만 제외한 부분처럼 경계 지어진 모든 부분도 독립적인 대상인가?",
+   "loc": "Identity Over Time, §4.4"
+  },
+  {
+   "name": "특수과학의 법칙",
+   "url": "https://plato.stanford.edu/entries/laws-of-nature/#CouTheAnySpeSciLaw",
+   "q": "예외가 있는 생물학·심리학의 일반화도 진정한 자연법칙일 수 있는가?",
+   "loc": "Laws of Nature, §10.2"
+  }
+ ],
+ "paths": [
+  {
+   "name": "존재론의 기본",
+   "route": "형이상학 → 존재 → 대상·실체 → 속성·관계 → 존재론적 개입."
+  },
+  {
+   "name": "사물의 동일성과 구성",
+   "route": "동일성 → 물질적 구성 → 부분전체론 → 시간에 걸친 동일성 → 시간적 부분."
+  },
+  {
+   "name": "설명과 세계의 층위",
+   "route": "형이상학적 설명 → 근거 → 존재론적 의존 → 근본성 → 수반·창발·환원."
+  },
+  {
+   "name": "가능성과 필연성",
+   "route": "양상의 종류 → 본질적·우연적 속성 → 가능세계 → 가능주의·현실주의 → 세계 간 동일성."
+  },
+  {
+   "name": "인과와 법칙",
+   "route": "인과의 형이상학 → 인과의 반사실 이론 → 성향 → 자연법칙 → 결정론·자유의지."
+  },
+  {
+   "name": "시간과 공간",
+   "route": "시간 → 현재주의 → 시간여행 → 절대적·관계적 시공간 → 구멍 논증."
+  },
+  {
+   "name": "학문별 존재론",
+   "route": "마음·물리학·수학·생물·사회·도덕 가운데 관심 분야를 골라 범주 13–20에서 시작."
+  }
+ ]
+}

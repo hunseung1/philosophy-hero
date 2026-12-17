@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import { render } from 'astro:content';
+import { R } from '../../data/regions.js';
+import { getPosts, fmt, url, ro } from '../../data/posts.js';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => {
+    const same = posts.filter((p) => p.region === post.region);
+    const i = same.indexOf(post);
+    return { params: { slug: post.id }, props: { post, newer: same[i - 1], older: same[i + 1] } };
+  });
+}
+const { post, newer, older } = Astro.props;
+const r = R[post.region];
+const { Content } = await render(post);
+const meta = [fmt(post.data.date), post.data.kind, ...post.data.tags.map((t) => '#' + t)].filter(Boolean).join('  ·  ');
+---
+<Base title={`${post.data.title} · 철학 용사의 모험 일지`} description={post.data.summary}>
+  <section class="band">
+    <div class="in">
+      <a class="back" href={url('#' + r.id)}>◀ {ro(r.place)} 돌아가기</a>
+      <article class="win book">
+        <p class="where"><i class="pip" style={`background:${r.color}`}></i>{r.name} · {r.place}</p>
+        <h1>{post.data.title}</h1>
+        <p class="meta">{meta}</p>
+        <div class="prose"><Content /></div>
+      </article>
+      {(older || newer) && (
+        <nav class="postnav" aria-label="같은 지역의 다른 글">
+          {older && <a class="win" href={older.href}><small>◀ 이전 기록</small>{older.data.title}</a>}
+          {newer && <a class="win" href={newer.href}><small>다음 기록 ▶</small>{newer.data.title}</a>}
+        </nav>
+      )}
+    </div>
+  </section>
+</Base>

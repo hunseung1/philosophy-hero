@@ -1,0 +1,1657 @@
+{
+ "id": "epistemology",
+ "title": "SEP 영미·분석 인식론 문서 목록",
+ "checked": "2026년 9월 12일",
+ "categories": [
+  {
+   "n": 1,
+   "title": "개관·방법·주요 접근",
+   "desc": "인식론의 전체 지형, 인식론 자체의 지위와 방법, 자연주의·진화론·덕 이론 및 실험적 접근.",
+   "entries": [
+    {
+     "n": 1,
+     "ko": "인식론",
+     "en": "Epistemology",
+     "url": "https://plato.stanford.edu/entries/epistemology/",
+     "q": "지식과 정당화된 믿음이란 무엇이며, 우리는 무엇을 어떻게 알 수 있는가?"
+    },
+    {
+     "n": 2,
+     "ko": "메타인식론",
+     "en": "Metaepistemology",
+     "url": "https://plato.stanford.edu/entries/metaepistemology/",
+     "q": "인식론의 논쟁들은 지식·정당화·인식적 규범에 대해 어떤 전제를 깔고 있는가?"
+    },
+    {
+     "n": 3,
+     "ko": "자연주의 인식론",
+     "en": "Naturalism in Epistemology",
+     "url": "https://plato.stanford.edu/entries/epistemology-naturalized/",
+     "q": "인식론은 경험과학의 방법과 결과에 기대야 하는가, 독립된 규범적 탐구인가?"
+    },
+    {
+     "n": 4,
+     "ko": "진화인식론",
+     "en": "Evolutionary Epistemology",
+     "url": "https://plato.stanford.edu/entries/epistemology-evolutionary/",
+     "q": "자연선택은 우리 인지능력의 신뢰성과 지식의 성장을 어떻게 설명하는가?"
+    },
+    {
+     "n": 5,
+     "ko": "덕 인식론",
+     "en": "Virtue Epistemology",
+     "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
+     "q": "지식과 정당화는 지적 덕과 인지적 능력을 지닌 행위자의 성취로 이해될 수 있는가?"
+    },
+    {
+     "n": 6,
+     "ko": "실험철학",
+     "en": "Experimental Philosophy",
+     "url": "https://plato.stanford.edu/entries/experimental-philosophy/",
+     "q": "경험적 방법으로 사람들의 직관을 조사하는 일은 철학적 질문에 어떤 도움을 주는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 2,
+   "title": "지식·믿음·이해·가치",
+   "desc": "무엇이 지식인지, 지식과 믿음·이해·지혜가 어떻게 다른지, 어떤 인식 상태가 가치 있는지를 살펴보는 항목.",
+   "entries": [
+    {
+     "n": 7,
+     "ko": "지식의 분석",
+     "en": "The Analysis of Knowledge",
+     "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
+     "q": "참인 믿음이 지식이 되려면 무엇이 더 필요한가?"
+    },
+    {
+     "n": 8,
+     "ko": "지식의 가치",
+     "en": "The Value of Knowledge",
+     "url": "https://plato.stanford.edu/entries/knowledge-value/",
+     "q": "지식은 왜 단순한 참인 믿음보다 더 가치 있는가?"
+    },
+    {
+     "n": 9,
+     "ko": "방법적 지식",
+     "en": "Knowledge How",
+     "url": "https://plato.stanford.edu/entries/knowledge-how/",
+     "q": "자전거 타는 법을 아는 것은 어떤 명제를 아는 것과 같은 종류의 지식인가?"
+    },
+    {
+     "n": 10,
+     "ko": "면식에 의한 지식과 기술에 의한 지식",
+     "en": "Knowledge by Acquaintance vs. Description",
+     "url": "https://plato.stanford.edu/entries/knowledge-acquaindescrip/",
+     "q": "대상과 직접 대면해서 아는 것과 기술을 통해 아는 것은 어떻게 다르며 지식의 토대가 되는가?"
+    },
+    {
+     "n": 11,
+     "ko": "믿음",
+     "en": "Belief",
+     "url": "https://plato.stanford.edu/entries/belief/",
+     "q": "무언가를 참이라고 여기는 태도로서의 믿음은 어떤 심적 상태인가?"
+    },
+    {
+     "n": 12,
+     "ko": "이해",
+     "en": "Understanding",
+     "url": "https://plato.stanford.edu/entries/understanding/",
+     "q": "이해는 지식과 어떻게 다르며, 왜 그토록 가치 있는 인식적 성취인가?"
+    },
+    {
+     "n": 13,
+     "ko": "현대 분석철학에서의 지혜",
+     "en": "Wisdom in Contemporary Analytic Philosophy",
+     "url": "https://plato.stanford.edu/entries/wisdom-analytic/",
+     "q": "지혜란 무엇이며, 지식이나 이해와 어떻게 구별되는 최고의 인식적 선인가?"
+    },
+    {
+     "n": 14,
+     "ko": "확실성",
+     "en": "Certainty",
+     "url": "https://plato.stanford.edu/entries/certainty/",
+     "q": "확실성이란 무엇이며, 우리가 확실하게 아는 것이 있기는 한가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 3,
+   "title": "정당화·증거·신빙성",
+   "desc": "믿음의 정당화 구조, 믿음을 지지하는 증거, 인식적 신뢰성, 정당화의 전달 및 자신의 판단에 대한 평가.",
+   "entries": [
+    {
+     "n": 15,
+     "ko": "정당화의 토대론",
+     "en": "Foundationalist Theories of Epistemic Justification",
+     "url": "https://plato.stanford.edu/entries/justep-foundational/",
+     "q": "모든 정당화는 다른 믿음에 기대지 않는 기초적 믿음 위에 서 있는가?"
+    },
+    {
+     "n": 16,
+     "ko": "정당화의 정합론",
+     "en": "Coherentist Theories of Epistemic Justification",
+     "url": "https://plato.stanford.edu/entries/justep-coherence/",
+     "q": "믿음은 다른 믿음들과 정합적으로 맞물림으로써 정당화될 수 있는가?"
+    },
+    {
+     "n": 17,
+     "ko": "정당화의 내재주의와 외재주의",
+     "en": "Internalist vs. Externalist Conceptions of Epistemic Justification",
+     "url": "https://plato.stanford.edu/entries/justep-intext/",
+     "q": "믿음을 정당화하는 요인은 믿는 사람이 반성으로 접근할 수 있는 것이어야 하는가?"
+    },
+    {
+     "n": 18,
+     "ko": "신뢰주의·신빙론적 인식론",
+     "en": "Reliabilist Epistemology",
+     "url": "https://plato.stanford.edu/entries/reliabilism/",
+     "q": "믿음은 신뢰할 만한 과정을 통해 형성되었기 때문에 정당화되는가?"
+    },
+    {
+     "n": 19,
+     "ko": "증거",
+     "en": "Evidence",
+     "url": "https://plato.stanford.edu/entries/evidence/",
+     "q": "증거란 무엇이며, 증거는 무엇을 믿는 것이 합리적인지를 어떻게 결정하는가?"
+    },
+    {
+     "n": 20,
+     "ko": "인식적 근거 관계",
+     "en": "The Epistemic Basing Relation",
+     "url": "https://plato.stanford.edu/entries/basing-epistemic/",
+     "q": "어떤 이유가 단지 있는 것이 아니라 그 이유 때문에 믿는다는 것은 무엇인가?"
+    },
+    {
+     "n": 21,
+     "ko": "정당화와 보증의 전달",
+     "en": "Transmission of Justification and Warrant",
+     "url": "https://plato.stanford.edu/entries/transmission-justification-warrant/",
+     "q": "전제에 대한 정당화는 타당한 추론을 거쳐 결론에까지 언제나 전달되는가?"
+    },
+    {
+     "n": 22,
+     "ko": "고차 증거",
+     "en": "Higher-Order Evidence",
+     "url": "https://plato.stanford.edu/entries/higher-order-evidence/",
+     "q": "내 판단 능력이나 증거 상황에 관한 증거는 일차적 믿음의 합리성에 어떻게 영향을 주는가?"
+    },
+    {
+     "n": 23,
+     "ko": "인식적 자기 의심",
+     "en": "Epistemic Self-Doubt",
+     "url": "https://plato.stanford.edu/entries/epistemic-self-doubt/",
+     "q": "자신의 판단력을 의심할 이유가 생길 때 우리는 무엇을 믿어야 하는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 4,
+   "title": "회의주의·맥락·지식의 한계",
+   "desc": "회의주의 논증, 지식 귀속의 맥락, 연역적 추론 아래에서의 지식 보존, 외부세계 지식의 가능성.",
+   "entries": [
+    {
+     "n": 24,
+     "ko": "회의주의",
+     "en": "Skepticism",
+     "url": "https://plato.stanford.edu/entries/skepticism/",
+     "q": "회의주의 논증이 옳다면 우리는 외부세계에 대해 아무것도 모르는가?"
+    },
+    {
+     "n": 25,
+     "ko": "인식적 맥락주의",
+     "en": "Epistemic Contextualism",
+     "url": "https://plato.stanford.edu/entries/contextualism-epistemology/",
+     "q": "\"안다\"는 말의 참·거짓은 그 말을 하는 사람의 맥락에 따라 달라지는가?"
+    },
+    {
+     "n": 26,
+     "ko": "인식적 폐쇄성",
+     "en": "Epistemic Closure",
+     "url": "https://plato.stanford.edu/entries/closure-epistemic/",
+     "q": "p를 알고 p가 q를 함축함을 안다면, 우리는 q도 아는가?"
+    },
+    {
+     "n": 27,
+     "ko": "회의주의와 내용 외재주의",
+     "en": "Content Externalism and Skepticism",
+     "url": "https://plato.stanford.edu/entries/skepticism-content-externalism/",
+     "q": "생각의 내용이 환경에 의해 정해진다는 외재주의는 회의주의를 반박할 수 있는가?"
+    },
+    {
+     "n": 28,
+     "ko": "초월론적 논증",
+     "en": "Transcendental Arguments",
+     "url": "https://plato.stanford.edu/entries/transcendental-arguments/",
+     "q": "경험이나 사고가 가능하기 위한 필요조건을 밝힘으로써 회의주의를 물리칠 수 있는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 5,
+   "title": "지각·기억·자기지식",
+   "desc": "지각·기억·내성에서 얻는 지식과 정당화, 자기 마음과 다른 사람의 마음을 아는 문제. 일부 항목은 심리철학과 겹친다.",
+   "entries": [
+    {
+     "n": 29,
+     "ko": "지각의 인식론적 문제",
+     "en": "Epistemological Problems of Perception",
+     "url": "https://plato.stanford.edu/entries/perception-episprob/",
+     "q": "지각은 어떻게 우리 바깥의 세계에 대한 지식이나 정당화된 믿음을 줄 수 있는가?"
+    },
+    {
+     "n": 30,
+     "ko": "지각 경험과 지각적 정당화",
+     "en": "Perceptual Experience and Perceptual Justification",
+     "url": "https://plato.stanford.edu/entries/perception-justification/",
+     "q": "지각 경험은 무엇을 근거로, 얼마나 우리의 믿음을 정당화하는가?"
+    },
+    {
+     "n": 31,
+     "ko": "지각의 문제",
+     "en": "The Problem of Perception",
+     "url": "https://plato.stanford.edu/entries/perception-problem/",
+     "q": "착각과 환각의 가능성은 우리가 세계를 직접 지각한다는 상식을 무너뜨리는가?"
+    },
+    {
+     "n": 32,
+     "ko": "지각의 선언론",
+     "en": "The Disjunctive Theory of Perception",
+     "url": "https://plato.stanford.edu/entries/perception-disjunctive/",
+     "q": "참된 지각과 환각은 공통된 종류의 경험을 공유하는가, 근본적으로 다른가?"
+    },
+    {
+     "n": 33,
+     "ko": "지각의 내용",
+     "en": "The Contents of Perception",
+     "url": "https://plato.stanford.edu/entries/perception-contents/",
+     "q": "지각 경험은 어떤 내용을 지니며, 그 내용은 믿음의 내용과 같은 종류인가?"
+    },
+    {
+     "n": 34,
+     "ko": "감각자료",
+     "en": "Sense Data",
+     "url": "https://plato.stanford.edu/entries/sense-data/",
+     "q": "지각할 때 우리가 직접 의식하는 것은 대상 자체인가, 감각에 주어진 자료인가?"
+    },
+    {
+     "n": 35,
+     "ko": "기억의 인식론적 문제",
+     "en": "Epistemological Problems of Memory",
+     "url": "https://plato.stanford.edu/entries/memory-episprob/",
+     "q": "기억은 어떻게 과거에 대한 지식과 정당화를 줄 수 있는가?"
+    },
+    {
+     "n": 36,
+     "ko": "기억",
+     "en": "Memory",
+     "url": "https://plato.stanford.edu/entries/memory/",
+     "q": "기억이란 무엇이며, 과거를 기억한다는 것은 어떻게 이루어지는가?"
+    },
+    {
+     "n": 37,
+     "ko": "내성",
+     "en": "Introspection",
+     "url": "https://plato.stanford.edu/entries/introspection/",
+     "q": "자신의 현재 마음 상태를 안으로 들여다보는 일은 어떤 방식이며 얼마나 믿을 만한가?"
+    },
+    {
+     "n": 38,
+     "ko": "자기지식",
+     "en": "Self-Knowledge",
+     "url": "https://plato.stanford.edu/entries/self-knowledge/",
+     "q": "자기 마음 상태에 대한 지식은 왜 특별한 권위나 직접성을 갖는 것처럼 보이는가?"
+    },
+    {
+     "n": 39,
+     "ko": "외재주의와 자기지식",
+     "en": "Externalism and Self-Knowledge",
+     "url": "https://plato.stanford.edu/entries/self-knowledge-externalism/",
+     "q": "생각의 내용이 환경에 의해 정해진다면, 우리는 어떻게 자기 생각을 선험적으로 아는가?"
+    },
+    {
+     "n": 40,
+     "ko": "타인의 마음",
+     "en": "Other Minds",
+     "url": "https://plato.stanford.edu/entries/other-minds/",
+     "q": "우리는 다른 사람에게도 마음이 있다는 것을 어떻게 아는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 6,
+   "title": "선험적 지식·직관·철학적 방법",
+   "desc": "경험에 의존하지 않는 지식, 직관과 사고실험, 가능성과 필연성에 대한 지식, 철학적 이론을 평가하는 방법.",
+   "entries": [
+    {
+     "n": 41,
+     "ko": "선험적 정당화와 지식",
+     "en": "A Priori Justification and Knowledge",
+     "url": "https://plato.stanford.edu/entries/apriori/",
+     "q": "경험에 의존하지 않는 정당화와 지식은 가능하며, 무엇이 그것을 가능하게 하는가?"
+    },
+    {
+     "n": 42,
+     "ko": "합리론과 경험론",
+     "en": "Rationalism vs. Empiricism",
+     "url": "https://plato.stanford.edu/entries/rationalism-empiricism/",
+     "q": "외부세계에 대한 지식은 경험에 얼마나 의존하고 이성만으로는 얼마나 얻을 수 있는가?"
+    },
+    {
+     "n": 43,
+     "ko": "분석·종합 구별",
+     "en": "The Analytic/Synthetic Distinction",
+     "url": "https://plato.stanford.edu/entries/analytic-synthetic/",
+     "q": "단어의 의미만으로 참이 되는 문장과 사실 때문에 참이 되는 문장은 분명히 구별되는가?"
+    },
+    {
+     "n": 44,
+     "ko": "직관",
+     "en": "Intuition",
+     "url": "https://plato.stanford.edu/entries/intuition/",
+     "q": "직관이란 무엇이며, 철학적 탐구에서 증거로 쓰일 자격이 있는가?"
+    },
+    {
+     "n": 45,
+     "ko": "양상 인식론",
+     "en": "The Epistemology of Modality",
+     "url": "https://plato.stanford.edu/entries/modality-epistemology/",
+     "q": "우리는 무엇이 가능하고 필연적인지를 어떻게 알 수 있는가?"
+    },
+    {
+     "n": 46,
+     "ko": "사고실험",
+     "en": "Thought Experiments",
+     "url": "https://plato.stanford.edu/entries/thought-experiment/",
+     "q": "실험 없이 상상만으로 하는 사고실험은 어떻게 세계에 대한 지식을 줄 수 있는가?"
+    },
+    {
+     "n": 47,
+     "ko": "반성적 평형",
+     "en": "Reflective Equilibrium",
+     "url": "https://plato.stanford.edu/entries/reflective-equilibrium/",
+     "q": "개별 판단과 일반 원리를 서로 조정해 균형에 이르는 방법은 믿음을 정당화하는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 7,
+   "title": "믿음의 규범·합리성",
+   "desc": "무엇을 믿어야 하는지, 믿음을 의지로 통제할 수 있는지, 믿음과 단언·행동을 어떤 합리성 기준으로 평가할지에 관한 접점.",
+   "entries": [
+    {
+     "n": 48,
+     "ko": "믿음의 윤리",
+     "en": "The Ethics of Belief",
+     "url": "https://plato.stanford.edu/entries/ethics-belief/",
+     "q": "무엇을 믿어야 하는지를 규정하는 규범이 있다면, 그것은 인식적·도덕적·실용적 규범 중 무엇인가?"
+    },
+    {
+     "n": 49,
+     "ko": "믿음에 관한 의지주의",
+     "en": "Doxastic Voluntarism",
+     "url": "https://plato.stanford.edu/entries/doxastic-voluntarism/",
+     "q": "우리는 원하기만 하면 무언가를 믿거나 믿지 않기로 선택할 수 있는가?"
+    },
+    {
+     "n": 50,
+     "ko": "단언",
+     "en": "Assertion",
+     "url": "https://plato.stanford.edu/entries/assertion/",
+     "q": "어떤 것을 주장한다는 것은 무엇이며, 주장을 지배하는 규범은 무엇인가?"
+    },
+    {
+     "n": 51,
+     "ko": "구조적 합리성",
+     "en": "Structural Rationality",
+     "url": "https://plato.stanford.edu/entries/rationality-structural/",
+     "q": "믿음과 의도가 서로 일관되어야 한다는 합리성 요구는 어디서 오며 얼마나 구속력이 있는가?"
+    },
+    {
+     "n": 52,
+     "ko": "도구적 합리성",
+     "en": "Instrumental Rationality",
+     "url": "https://plato.stanford.edu/entries/rationality-instrumental/",
+     "q": "목적을 위해 알맞은 수단을 택하라는 요구는 어떤 근거로 합리성의 요구가 되는가?"
+    },
+    {
+     "n": 53,
+     "ko": "제한된 합리성",
+     "en": "Bounded Rationality",
+     "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+     "q": "시간·정보·계산 능력이 제한된 존재에게 합리성은 무엇을 요구하는가?"
+    },
+    {
+     "n": 54,
+     "ko": "이유의 형량",
+     "en": "Weighing Reasons",
+     "url": "https://plato.stanford.edu/entries/weighing-reasons/",
+     "q": "서로 다른 이유들이 맞설 때, 무엇을 할지나 믿을지는 이유들을 어떻게 저울질해 정하는가?"
+    },
+    {
+     "n": 55,
+     "ko": "자기기만",
+     "en": "Self-Deception",
+     "url": "https://plato.stanford.edu/entries/self-deception/",
+     "q": "자기 자신을 속인다는 것은 어떻게 가능하며, 그 역설은 어떻게 풀리는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 8,
+   "title": "사회인식론·증언·불일치",
+   "desc": "다른 사람의 증언과 의견, 집단과 제도, 성별과 사회적 위치가 지식의 생산·전달·평가에 관여하는 문제.",
+   "entries": [
+    {
+     "n": 56,
+     "ko": "사회인식론",
+     "en": "Social Epistemology",
+     "url": "https://plato.stanford.edu/entries/epistemology-social/",
+     "q": "지식의 추구는 다른 사람·집단·제도와의 관계 속에서 어떻게 이루어지고 평가되는가?"
+    },
+    {
+     "n": 57,
+     "ko": "증언의 인식론적 문제",
+     "en": "Epistemological Problems of Testimony",
+     "url": "https://plato.stanford.edu/entries/testimony-episprob/",
+     "q": "다른 사람의 말을 믿는 것은 어떻게 지식과 정당화를 줄 수 있는가?"
+    },
+    {
+     "n": 58,
+     "ko": "불일치",
+     "en": "Disagreement",
+     "url": "https://plato.stanford.edu/entries/disagreement/",
+     "q": "똑같이 유능한 동료가 나와 다르게 판단한다는 사실을 알 때 나는 믿음을 바꿔야 하는가?"
+    },
+    {
+     "n": 59,
+     "ko": "페미니스트 인식론과 과학철학",
+     "en": "Feminist Epistemology and Philosophy of Science",
+     "url": "https://plato.stanford.edu/entries/feminism-epistemology/",
+     "q": "성별은 지식·아는 사람·탐구 관행에 대한 우리의 이해에 어떻게 영향을 주며 주어야 하는가?"
+    },
+    {
+     "n": 60,
+     "ko": "페미니스트 사회인식론",
+     "en": "Feminist Social Epistemology",
+     "url": "https://plato.stanford.edu/entries/feminist-social-epistemology/",
+     "q": "성별과 사회적 정체성은 앎의 실천과 인식적 신뢰의 분배에 어떤 역할을 하는가?"
+    },
+    {
+     "n": 61,
+     "ko": "신뢰",
+     "en": "Trust",
+     "url": "https://plato.stanford.edu/entries/trust/",
+     "q": "남을 신뢰한다는 것은 무엇이며, 언제 신뢰하는 것이 정당한가?"
+    },
+    {
+     "n": 62,
+     "ko": "과학적 지식의 사회적 차원",
+     "en": "The Social Dimensions of Scientific Knowledge",
+     "url": "https://plato.stanford.edu/entries/scientific-knowledge-social/",
+     "q": "과학적 지식은 사회적 관계·가치·공동체 구조와 어떻게 얽혀 있는가?"
+    },
+    {
+     "n": 63,
+     "ko": "공통지식",
+     "en": "Common Knowledge",
+     "url": "https://plato.stanford.edu/entries/common-knowledge/",
+     "q": "모두가 안다는 것과, 모두가 안다는 것을 모두가 안다는 것은 어떻게 다르며 왜 중요한가?"
+    },
+    {
+     "n": 64,
+     "ko": "믿음 병합과 판단 집계",
+     "en": "Belief Merging and Judgment Aggregation",
+     "url": "https://plato.stanford.edu/entries/belief-merging/",
+     "q": "여러 사람의 믿음이나 판단을 일관된 집단 판단으로 합칠 수 있는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 9,
+   "title": "형식·베이즈 인식론·확률·추론",
+   "desc": "믿음의 정도와 갱신을 확률·논리·학습이론으로 연구하는 항목 및 귀납·가추·확증의 기초.",
+   "entries": [
+    {
+     "n": 65,
+     "ko": "형식인식론",
+     "en": "Formal Epistemology",
+     "url": "https://plato.stanford.edu/entries/formal-epistemology/",
+     "q": "확률론과 논리 같은 형식적 도구는 지식과 추론에 대해 무엇을 보여 줄 수 있는가?"
+    },
+    {
+     "n": 66,
+     "ko": "베이즈 인식론",
+     "en": "Bayesian Epistemology",
+     "url": "https://plato.stanford.edu/entries/epistemology-bayesian/",
+     "q": "믿음의 정도는 확률의 법칙을 따라야 하며, 새 증거에 따라 어떻게 갱신되어야 하는가?"
+    },
+    {
+     "n": 67,
+     "ko": "믿음의 형식적 표현",
+     "en": "Formal Representations of Belief",
+     "url": "https://plato.stanford.edu/entries/formal-belief/",
+     "q": "믿음의 구조와 변화를 형식적으로 나타내는 여러 방식은 무엇을 포착하고 무엇을 놓치는가?"
+    },
+    {
+     "n": 68,
+     "ko": "베이즈 정리",
+     "en": "Bayes’ Theorem",
+     "url": "https://plato.stanford.edu/entries/bayes-theorem/",
+     "q": "베이즈 정리는 증거가 가설의 확률을 어떻게 바꾸는지에 대해 무엇을 알려 주는가?"
+    },
+    {
+     "n": 69,
+     "ko": "인식적 규범에 대한 인식적 효용 논증",
+     "en": "Epistemic Utility Arguments for Epistemic Norms",
+     "url": "https://plato.stanford.edu/entries/epistemic-utility/",
+     "q": "정확성을 인식적 목표로 삼으면 확률을 따르는 믿음이 합리적이라는 것을 증명할 수 있는가?"
+    },
+    {
+     "n": 70,
+     "ko": "더치 북 논증",
+     "en": "Dutch Book Arguments",
+     "url": "https://plato.stanford.edu/entries/dutch-book/",
+     "q": "확률 법칙을 어기는 믿음의 정도는 확실히 손해 보는 내기를 받아들이게 하므로 불합리한가?"
+    },
+    {
+     "n": 71,
+     "ko": "확률의 해석",
+     "en": "Interpretations of Probability",
+     "url": "https://plato.stanford.edu/entries/probability-interpret/",
+     "q": "확률이란 무엇인가: 빈도인가, 믿음의 정도인가, 물리적 성향인가?"
+    },
+    {
+     "n": 72,
+     "ko": "비정밀 확률",
+     "en": "Imprecise Probabilities",
+     "url": "https://plato.stanford.edu/entries/imprecise-probabilities/",
+     "q": "정확한 수치 대신 확률의 범위나 집합으로 믿음을 표현해야 할 때가 있는가?"
+    },
+    {
+     "n": 73,
+     "ko": "확증",
+     "en": "Confirmation",
+     "url": "https://plato.stanford.edu/entries/confirmation/",
+     "q": "증거가 가설을 확증한다는 것은 무엇이며, 그 정도는 어떻게 측정하는가?"
+    },
+    {
+     "n": 74,
+     "ko": "귀납의 문제",
+     "en": "The Problem of Induction",
+     "url": "https://plato.stanford.edu/entries/induction-problem/",
+     "q": "관찰한 사례로부터 아직 관찰하지 않은 것을 추론하는 일은 어떻게 정당화되는가?"
+    },
+    {
+     "n": 75,
+     "ko": "가추",
+     "en": "Abduction",
+     "url": "https://plato.stanford.edu/entries/abduction/",
+     "q": "가장 좋은 설명을 주는 가설을 받아들이는 추론은 언제 믿을 만한가?"
+    },
+    {
+     "n": 76,
+     "ko": "취소 가능한 추론",
+     "en": "Defeasible Reasoning",
+     "url": "https://plato.stanford.edu/entries/reasoning-defeasible/",
+     "q": "새 정보가 오면 철회될 수 있는 추론은 어떤 구조를 가지며 언제 합리적인가?"
+    },
+    {
+     "n": 77,
+     "ko": "유추와 유추적 추론",
+     "en": "Analogy and Analogical Reasoning",
+     "url": "https://plato.stanford.edu/entries/reasoning-analogy/",
+     "q": "두 대상이 몇 가지 점에서 닮았다는 것은 다른 점에서도 닮았다고 추론할 근거가 되는가?"
+    },
+    {
+     "n": 78,
+     "ko": "형식적 학습이론",
+     "en": "Formal Learning Theory",
+     "url": "https://plato.stanford.edu/entries/learning-formal/",
+     "q": "관찰을 거듭할 때 어떤 탐구 방법이 결국 옳은 답에 도달함을 보장하는가?"
+    },
+    {
+     "n": 79,
+     "ko": "귀납논리",
+     "en": "Inductive Logic",
+     "url": "https://plato.stanford.edu/entries/logic-inductive/",
+     "q": "증거가 가설을 얼마나 지지하는지를 평가하는 귀납의 논리를 세울 수 있는가?"
+    },
+    {
+     "n": 80,
+     "ko": "인식적 역설",
+     "en": "Epistemic Paradoxes",
+     "url": "https://plato.stanford.edu/entries/epistemic-paradoxes/",
+     "q": "지식 개념을 둘러싼 역설들은 지식에 대해 무엇을 드러내는가?"
+    },
+    {
+     "n": 81,
+     "ko": "피치의 인식가능성 역설",
+     "en": "Fitch’s Paradox of Knowability",
+     "url": "https://plato.stanford.edu/entries/fitch-paradox/",
+     "q": "모든 참이 알려질 수 있다면 모든 참이 이미 알려져 있다는 결론이 나오는가?"
+    },
+    {
+     "n": 82,
+     "ko": "자기 위치 믿음",
+     "en": "Self-Locating Beliefs",
+     "url": "https://plato.stanford.edu/entries/self-locating-beliefs/",
+     "q": "내가 지금 어디에, 언제, 누구로 있는지에 대한 믿음은 세계에 대한 믿음과 어떻게 다른가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 10,
+   "title": "인식논리·의사결정·정보",
+   "desc": "형식인식론에서 활용하거나 맞닿는 논리, 게임·의사결정이론 및 정보 개념. 이 범주의 모든 항목이 인식론 전용 문서는 아니다.",
+   "entries": [
+    {
+     "n": 83,
+     "ko": "인식논리",
+     "en": "Epistemic Logic",
+     "url": "https://plato.stanford.edu/entries/logic-epistemic/",
+     "q": "지식과 믿음을 논리적으로 다룰 때 어떤 원리가 성립하는가?"
+    },
+    {
+     "n": 84,
+     "ko": "동적 인식논리",
+     "en": "Dynamic Epistemic Logic",
+     "url": "https://plato.stanford.edu/entries/dynamic-epistemic/",
+     "q": "정보를 주고받으며 지식과 믿음이 바뀌는 과정을 논리로 어떻게 모형화하는가?"
+    },
+    {
+     "n": 85,
+     "ko": "믿음 수정의 논리",
+     "en": "Logic of Belief Revision",
+     "url": "https://plato.stanford.edu/entries/logic-belief-revision/",
+     "q": "새 믿음을 받아들이거나 기존 믿음을 버릴 때 믿음 체계는 어떻게 합리적으로 바뀌어야 하는가?"
+    },
+    {
+     "n": 86,
+     "ko": "정당화 논리",
+     "en": "Justification Logic",
+     "url": "https://plato.stanford.edu/entries/logic-justification/",
+     "q": "무엇을 아는지뿐 아니라 왜 아는지, 곧 정당화 자체를 논리에 담을 수 있는가?"
+    },
+    {
+     "n": 87,
+     "ko": "비단조논리",
+     "en": "Non-monotonic Logic",
+     "url": "https://plato.stanford.edu/entries/logic-nonmonotonic/",
+     "q": "새 정보가 오면 결론을 철회하는 추론을 위한 논리는 어떻게 만들 수 있는가?"
+    },
+    {
+     "n": 88,
+     "ko": "논리와 확률",
+     "en": "Logic and Probability",
+     "url": "https://plato.stanford.edu/entries/logic-probability/",
+     "q": "논리와 확률론은 추론을 다루는 도구로서 어떻게 서로 결합되는가?"
+    },
+    {
+     "n": 89,
+     "ko": "논리와 정보",
+     "en": "Logic and Information",
+     "url": "https://plato.stanford.edu/entries/logic-information/",
+     "q": "논리적 추론은 정보를 어떻게 다루며, 연역은 새 정보를 주는가?"
+    },
+    {
+     "n": 90,
+     "ko": "게임이론의 인식적 기초",
+     "en": "Epistemic Foundations of Game Theory",
+     "url": "https://plato.stanford.edu/entries/epistemic-game/",
+     "q": "게임에서 합리적인 선택은 상대의 합리성과 지식에 대한 믿음에 어떻게 의존하는가?"
+    },
+    {
+     "n": 91,
+     "ko": "사회적 절차의 형식적 접근",
+     "en": "Formal Approaches to Social Procedures",
+     "url": "https://plato.stanford.edu/entries/social-procedures/",
+     "q": "투표·분배·경매 같은 사회적 절차를 형식적으로 분석하고 더 낫게 설계할 수 있는가?"
+    },
+    {
+     "n": 92,
+     "ko": "의사결정이론",
+     "en": "Decision Theory",
+     "url": "https://plato.stanford.edu/entries/decision-theory/",
+     "q": "불확실한 상황에서 합리적인 선택은 무엇이며 어떻게 정해지는가?"
+    },
+    {
+     "n": 93,
+     "ko": "인과적 의사결정이론",
+     "en": "Causal Decision Theory",
+     "url": "https://plato.stanford.edu/entries/decision-causal/",
+     "q": "합리적 선택은 행위가 결과를 일으키는 인과적 영향에 따라 평가되어야 하는가?"
+    },
+    {
+     "n": 94,
+     "ko": "규범적 의사결정이론의 기대효용",
+     "en": "Normative Theories of Rational Choice: Expected Utility",
+     "url": "https://plato.stanford.edu/entries/rationality-normative-utility/",
+     "q": "불확실한 상황에서 기대효용이 가장 큰 행위를 고르는 것은 합리성의 올바른 기준인가?"
+    },
+    {
+     "n": 95,
+     "ko": "위험",
+     "en": "Risk",
+     "url": "https://plato.stanford.edu/entries/risk/",
+     "q": "위험이란 무엇이며, 불확실한 결과를 인식적·윤리적으로 어떻게 평가해야 하는가?"
+    },
+    {
+     "n": 96,
+     "ko": "변형적 경험",
+     "en": "Transformative Experience",
+     "url": "https://plato.stanford.edu/entries/transformative-experience/",
+     "q": "겪어 보기 전에는 무엇인지 알 수 없는 경험을 두고 어떻게 합리적으로 선택할 수 있는가?"
+    },
+    {
+     "n": 97,
+     "ko": "정보",
+     "en": "Information",
+     "url": "https://plato.stanford.edu/entries/information/",
+     "q": "정보란 무엇이며, 정보 개념은 지식과 실재에 대한 철학적 이해를 어떻게 바꾸는가?"
+    },
+    {
+     "n": 98,
+     "ko": "정보의 의미론적 개념",
+     "en": "Semantic Conceptions of Information",
+     "url": "https://plato.stanford.edu/entries/information-semantic/",
+     "q": "정보는 참이어야 하는가, 그리고 의미를 지닌 정보는 지식과 어떻게 연결되는가?"
+    }
+   ],
+   "tier": "확장"
+  },
+  {
+   "n": 11,
+   "title": "과학적 지식·방법·실재론",
+   "desc": "과학적 증거와 방법, 관찰과 이론의 관계, 설명·실재론·객관성과 연구 공동체의 지식 생산에 관한 확장 읽기.",
+   "entries": [
+    {
+     "n": 99,
+     "ko": "과학적 방법",
+     "en": "Scientific Method",
+     "url": "https://plato.stanford.edu/entries/scientific-method/",
+     "q": "과학의 성공을 가능하게 하는 고유한 탐구 방법이 있는가?"
+    },
+    {
+     "n": 100,
+     "ko": "과학에서 이론과 관찰",
+     "en": "Theory and Observation in Science",
+     "url": "https://plato.stanford.edu/entries/science-theory-observation/",
+     "q": "관찰은 이론에서 독립적인가, 그리고 경험적 결과는 이론을 어떻게 시험하는가?"
+    },
+    {
+     "n": 101,
+     "ko": "과학이론의 미결정성",
+     "en": "Underdetermination of Scientific Theory",
+     "url": "https://plato.stanford.edu/entries/scientific-underdetermination/",
+     "q": "주어진 증거가 어떤 이론을 믿어야 할지를 결정하기에 충분하지 않다면 어떻게 되는가?"
+    },
+    {
+     "n": 102,
+     "ko": "과학적 실재론",
+     "en": "Scientific Realism",
+     "url": "https://plato.stanford.edu/entries/scientific-realism/",
+     "q": "성공적인 과학 이론이 관찰할 수 없는 대상에 대해 말하는 것도 참이라고 믿어야 하는가?"
+    },
+    {
+     "n": 103,
+     "ko": "구성적 경험론",
+     "en": "Constructive Empiricism",
+     "url": "https://plato.stanford.edu/entries/constructive-empiricism/",
+     "q": "과학은 참된 이론이 아니라 관찰 가능한 현상에 들어맞는 이론만 목표로 하는가?"
+    },
+    {
+     "n": 104,
+     "ko": "구조적 실재론",
+     "en": "Structural Realism",
+     "url": "https://plato.stanford.edu/entries/structural-realism/",
+     "q": "과학 이론이 바뀌어도 살아남는 것이 수학적 구조라면, 우리가 믿어야 할 것은 구조뿐인가?"
+    },
+    {
+     "n": 105,
+     "ko": "실재론과 과학의 이론 변화",
+     "en": "Realism and Theory Change in Science",
+     "url": "https://plato.stanford.edu/entries/realism-theory-change/",
+     "q": "과거의 성공한 이론들이 폐기되었다면, 현재 이론도 거짓일 것이라고 보아야 하는가?"
+    },
+    {
+     "n": 106,
+     "ko": "과학적 설명의 20세기 이론들",
+     "en": "20th Century Theories of Scientific Explanation",
+     "url": "https://plato.stanford.edu/entries/scientific-explanation-20th/",
+     "q": "연역-법칙적 모형 이후 과학적 설명이란 무엇인지에 대해 어떤 이론들이 제시되었는가?"
+    },
+    {
+     "n": 107,
+     "ko": "과학적 설명의 인과적 접근",
+     "en": "Causal Approaches to Scientific Explanation",
+     "url": "https://plato.stanford.edu/entries/causal-explanation-science/",
+     "q": "과학적 설명은 원인을 밝히는 일이며, 원인이란 개입에 의해 결과를 바꾸는 것인가?"
+    },
+    {
+     "n": 108,
+     "ko": "과학적 객관성",
+     "en": "Scientific Objectivity",
+     "url": "https://plato.stanford.edu/entries/scientific-objectivity/",
+     "q": "과학이 특정 관점·가치·이해관계에 휘둘리지 않는다는 것은 무엇이며 가능한가?"
+    },
+    {
+     "n": 109,
+     "ko": "과학적 진보",
+     "en": "Scientific Progress",
+     "url": "https://plato.stanford.edu/entries/scientific-progress/",
+     "q": "과학이 진보한다는 것은 무엇이 늘어난다는 뜻인가: 진리, 지식, 문제 해결 능력?"
+    },
+    {
+     "n": 110,
+     "ko": "과학적 발견",
+     "en": "Scientific Discovery",
+     "url": "https://plato.stanford.edu/entries/scientific-discovery/",
+     "q": "과학적 발견은 합리적으로 분석할 수 있는 과정인가, 설명할 수 없는 영감의 산물인가?"
+    },
+    {
+     "n": 111,
+     "ko": "과학혁명",
+     "en": "Scientific Revolutions",
+     "url": "https://plato.stanford.edu/entries/scientific-revolutions/",
+     "q": "과학혁명은 어떻게 일어나며, 패러다임이 바뀌는 과정은 합리적인가?"
+    },
+    {
+     "n": 112,
+     "ko": "과학이론의 공약불가능성",
+     "en": "The Incommensurability of Scientific Theories",
+     "url": "https://plato.stanford.edu/entries/incommensurability/",
+     "q": "서로 다른 패러다임의 이론들은 공통의 척도 없이 비교될 수 있는가?"
+    },
+    {
+     "n": 113,
+     "ko": "과학적 재현가능성",
+     "en": "Reproducibility of Scientific Results",
+     "url": "https://plato.stanford.edu/entries/scientific-reproducibility/",
+     "q": "연구 결과가 재현되지 않는다는 사실은 과학적 지식의 신뢰성에 대해 무엇을 말해 주는가?"
+    },
+    {
+     "n": 114,
+     "ko": "과학연구와 빅데이터",
+     "en": "Scientific Research and Big Data",
+     "url": "https://plato.stanford.edu/entries/science-big-data/",
+     "q": "거대한 데이터는 가설 없이도 지식을 낳는가, 과학적 추론의 방식을 어떻게 바꾸는가?"
+    },
+    {
+     "n": 115,
+     "ko": "과학과 사이비과학",
+     "en": "Science and Pseudo-Science",
+     "url": "https://plato.stanford.edu/entries/pseudo-science/",
+     "q": "과학과 사이비과학을 가르는 기준은 무엇인가?"
+    },
+    {
+     "n": 116,
+     "ko": "통계철학",
+     "en": "Philosophy of Statistics",
+     "url": "https://plato.stanford.edu/entries/statistics/",
+     "q": "통계적 방법은 경험적 자료에 비추어 가설을 어떻게 평가하며, 그 근거는 무엇인가?"
+    },
+    {
+     "n": 117,
+     "ko": "단순성",
+     "en": "Simplicity",
+     "url": "https://plato.stanford.edu/entries/simplicity/",
+     "q": "다른 조건이 같다면 더 단순한 이론이 참일 가능성이 높다고 믿을 이유가 있는가?"
+    },
+    {
+     "n": 118,
+     "ko": "과학의 모형",
+     "en": "Models in Science",
+     "url": "https://plato.stanford.edu/entries/models-science/",
+     "q": "과학 모형은 세계를 어떻게 표상하며, 이상화된 모형에서 어떻게 지식을 얻는가?"
+    },
+    {
+     "n": 119,
+     "ko": "과학의 시뮬레이션",
+     "en": "Computer Simulations in Science",
+     "url": "https://plato.stanford.edu/entries/simulations-science/",
+     "q": "컴퓨터 시뮬레이션은 실험이나 이론과 비교해 어떤 인식적 지위를 갖는가?"
+    },
+    {
+     "n": 120,
+     "ko": "과학의 측정",
+     "en": "Measurement in Science",
+     "url": "https://plato.stanford.edu/entries/measurement-science/",
+     "q": "측정이란 무엇이며, 측정 결과는 왜 특별히 신뢰할 만한 지식으로 여겨지는가?"
+    },
+    {
+     "n": 121,
+     "ko": "인과모형",
+     "en": "Causal Models",
+     "url": "https://plato.stanford.edu/entries/causal-models/",
+     "q": "통계 자료로부터 인과관계를 추론하는 수학적 모형은 무엇을 가르쳐 주는가?"
+    },
+    {
+     "n": 122,
+     "ko": "과학철학의 행위자 기반 모형화",
+     "en": "Agent-Based Modeling in the Philosophy of Science",
+     "url": "https://plato.stanford.edu/entries/agent-modeling-philscience/",
+     "q": "개별 행위자를 시뮬레이션하는 모형은 과학 공동체의 지식 생산에 대해 무엇을 보여 주는가?"
+    },
+    {
+     "n": 123,
+     "ko": "과학에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on Science",
+     "url": "https://plato.stanford.edu/entries/feminist-science/",
+     "q": "성별은 과학의 참여·내용·방법에 어떻게 영향을 미쳐 왔으며, 과학은 어떻게 달라져야 하는가?"
+    }
+   ],
+   "tier": "확장"
+  },
+  {
+   "n": 12,
+   "title": "도덕·법·미학·종교·수학",
+   "desc": "일반 인식론의 문제가 도덕·법·미학·종교·수학에서 나타나는 방식. 개별 분야 전체를 망라하는 목록은 아니다.",
+   "entries": [
+    {
+     "n": 124,
+     "ko": "도덕인식론",
+     "en": "Moral Epistemology",
+     "url": "https://plato.stanford.edu/entries/moral-epistemology/",
+     "q": "도덕적 지식은 어떻게 가능하며, 도덕 판단은 무엇에 의해 정당화되는가?"
+    },
+    {
+     "n": 125,
+     "ko": "도덕인식론의 선험주의",
+     "en": "A Priorism in Moral Epistemology",
+     "url": "https://plato.stanford.edu/entries/moral-epistemology-a-priori/",
+     "q": "적어도 일부 도덕 판단은 감각 경험과 독립적으로 정당화될 수 있는가?"
+    },
+    {
+     "n": 126,
+     "ko": "도덕적 회의주의",
+     "en": "Moral Skepticism",
+     "url": "https://plato.stanford.edu/entries/skepticism-moral/",
+     "q": "우리는 도덕적 지식이나 정당화된 도덕적 믿음을 가질 수 있는가?"
+    },
+    {
+     "n": 127,
+     "ko": "도덕적 불일치",
+     "en": "Moral Disagreement",
+     "url": "https://plato.stanford.edu/entries/disagreement-moral/",
+     "q": "도덕적 불일치가 깊고 끈질기다는 사실은 도덕적 실재론과 도덕적 지식을 위협하는가?"
+    },
+    {
+     "n": 128,
+     "ko": "도덕적 직관주의",
+     "en": "Intuitionism in Ethics",
+     "url": "https://plato.stanford.edu/entries/intuitionism-ethics/",
+     "q": "도덕적 직관은 추론 없이도 도덕적 믿음을 정당화할 수 있는가?"
+    },
+    {
+     "n": 129,
+     "ko": "도덕적 책임의 인식적 조건",
+     "en": "The Epistemic Condition for Moral Responsibility",
+     "url": "https://plato.stanford.edu/entries/moral-responsibility-epistemic/",
+     "q": "행위의 도덕적 의미를 몰랐다면 그 행위에 대해 도덕적 책임을 질 수 있는가?"
+    },
+    {
+     "n": 130,
+     "ko": "불확실성 아래의 도덕적 의사결정",
+     "en": "Moral Decision-Making Under Uncertainty",
+     "url": "https://plato.stanford.edu/entries/moral-decision-uncertainty/",
+     "q": "행위의 결과나 도덕적 사실을 확실히 모를 때 우리는 어떻게 행동해야 하는가?"
+    },
+    {
+     "n": 131,
+     "ko": "법적 증거 개념",
+     "en": "The Legal Concept of Evidence",
+     "url": "https://plato.stanford.edu/entries/evidence-legal/",
+     "q": "법정에서 증거란 무엇이며, 법적 증거 개념은 일반 인식론의 증거와 어떻게 다른가?"
+    },
+    {
+     "n": 132,
+     "ko": "법적 확률주의",
+     "en": "Legal Probabilism",
+     "url": "https://plato.stanford.edu/entries/legal-probabilism/",
+     "q": "재판에서 증거 평가와 판결을 확률론으로 분석하고 개선할 수 있는가?"
+    },
+    {
+     "n": 133,
+     "ko": "미적 증언",
+     "en": "Aesthetic Testimony",
+     "url": "https://plato.stanford.edu/entries/aesthetic-testimony/",
+     "q": "작품을 직접 경험하지 않고 남의 말만 듣고 그것이 아름답다는 미적 지식을 얻을 수 있는가?"
+    },
+    {
+     "n": 134,
+     "ko": "종교인식론",
+     "en": "The Epistemology of Religion",
+     "url": "https://plato.stanford.edu/entries/religion-epistemology/",
+     "q": "종교적 믿음은 충분한 증거를 요구하며, 종교적 불일치 앞에서 어떻게 정당화되는가?"
+    },
+    {
+     "n": 135,
+     "ko": "신앙",
+     "en": "Faith",
+     "url": "https://plato.stanford.edu/entries/faith/",
+     "q": "신앙이란 무엇이며, 증거를 넘어서는 신앙은 합리적일 수 있는가?"
+    },
+    {
+     "n": 136,
+     "ko": "종교적 경험",
+     "en": "Religious Experience",
+     "url": "https://plato.stanford.edu/entries/religious-experience/",
+     "q": "신이나 초월적 실재를 경험했다는 느낌은 종교적 믿음을 정당화하는가?"
+    },
+    {
+     "n": 137,
+     "ko": "종교적 헌신과 이성",
+     "en": "Reason and Religious Commitment",
+     "url": "https://plato.stanford.edu/entries/religious-commitment-reason/",
+     "q": "이성과 종교적 헌신은 어떻게 조화될 수 있는가?"
+    },
+    {
+     "n": 138,
+     "ko": "종교적 다양성",
+     "en": "Religious Diversity (Pluralism)",
+     "url": "https://plato.stanford.edu/entries/religious-pluralism/",
+     "q": "똑같이 진지한 사람들이 서로 다른 종교를 믿는다는 사실은 자기 신앙의 정당성에 어떤 도전이 되는가?"
+    },
+    {
+     "n": 139,
+     "ko": "신에 대한 믿음의 실용적 논증",
+     "en": "Pragmatic Arguments and Belief in God",
+     "url": "https://plato.stanford.edu/entries/pragmatic-belief-god/",
+     "q": "신이 존재한다는 증거와 별개로, 신을 믿는 것이 이롭기 때문에 합리적일 수 있는가?"
+    },
+    {
+     "n": 140,
+     "ko": "회의적 유신론",
+     "en": "Skeptical Theism",
+     "url": "https://plato.stanford.edu/entries/skeptical-theism/",
+     "q": "신의 이유를 우리가 헤아릴 수 없다면, 세상의 악은 신의 존재에 반하는 증거가 되지 못하는가?"
+    },
+    {
+     "n": 141,
+     "ko": "기하학의 인식론",
+     "en": "Epistemology of Geometry",
+     "url": "https://plato.stanford.edu/entries/epistemology-geometry/",
+     "q": "기하학적 지식은 선험적인가 경험적인가, 그리고 공간에 대해 무엇을 알려 주는가?"
+    },
+    {
+     "n": 142,
+     "ko": "수학에서 시각적 사고의 인식론",
+     "en": "The Epistemology of Visual Thinking in Mathematics",
+     "url": "https://plato.stanford.edu/entries/epistemology-visual-thinking/",
+     "q": "그림과 시각적 사고는 수학에서 증명이나 발견의 정당한 수단이 될 수 있는가?"
+    },
+    {
+     "n": 143,
+     "ko": "수학철학",
+     "en": "Philosophy of Mathematics",
+     "url": "https://plato.stanford.edu/entries/philosophy-mathematics/",
+     "q": "수학적 대상과 수학적 지식의 본성은 무엇이며, 우리는 수학을 어떻게 아는가?"
+    }
+   ],
+   "tier": "확장"
+  },
+  {
+   "n": 13,
+   "title": "심리·언어·진리와의 접점",
+   "desc": "인식론과 만나는 심리철학·언어철학·진리론의 확장 읽기. 각 분야 전체의 항목 목록은 아니다.",
+   "entries": [
+    {
+     "n": 144,
+     "ko": "암묵적 편향",
+     "en": "Implicit Bias",
+     "url": "https://plato.stanford.edu/entries/implicit-bias/",
+     "q": "의도하지 않은 편견이 판단과 행동에 영향을 준다면, 우리는 그것에 책임이 있는가?"
+    },
+    {
+     "n": 145,
+     "ko": "망상",
+     "en": "Delusion",
+     "url": "https://plato.stanford.edu/entries/delusion/",
+     "q": "망상은 믿음인가, 그리고 망상은 정상적인 믿음과 어떻게 다른가?"
+    },
+    {
+     "n": 146,
+     "ko": "상상",
+     "en": "Imagination",
+     "url": "https://plato.stanford.edu/entries/imagination/",
+     "q": "상상은 무엇이며, 가능성에 대한 지식과 믿음에 어떤 역할을 하는가?"
+    },
+    {
+     "n": 147,
+     "ko": "지각학습",
+     "en": "Perceptual Learning",
+     "url": "https://plato.stanford.edu/entries/perceptual-learning/",
+     "q": "연습과 경험으로 지각 자체가 바뀐다면, 그것은 지각적 지식에 무엇을 의미하는가?"
+    },
+    {
+     "n": 148,
+     "ko": "동물의 인지",
+     "en": "Animal Cognition",
+     "url": "https://plato.stanford.edu/entries/cognition-animal/",
+     "q": "동물도 생각하고, 믿고, 추론하며, 개념을 가질 수 있는가?"
+    },
+    {
+     "n": 149,
+     "ko": "마음에 관한 외재주의",
+     "en": "Externalism About the Mind",
+     "url": "https://plato.stanford.edu/entries/content-externalism/",
+     "q": "마음속에서 일어나는 일은 몸과 뇌 바깥의 환경에 의해서도 결정되는가?"
+    },
+    {
+     "n": 150,
+     "ko": "지식 논증",
+     "en": "Qualia: The Knowledge Argument",
+     "url": "https://plato.stanford.edu/entries/qualia-knowledge/",
+     "q": "물리적 사실을 모두 아는 사람도 색을 처음 볼 때 새로운 것을 배운다면, 의식은 물리적인가?"
+    },
+    {
+     "n": 151,
+     "ko": "질문",
+     "en": "Questions",
+     "url": "https://plato.stanford.edu/entries/questions/",
+     "q": "질문이란 무엇이며, 질문은 탐구와 지식에서 어떤 역할을 하는가?"
+    },
+    {
+     "n": 152,
+     "ko": "상대주의",
+     "en": "Relativism",
+     "url": "https://plato.stanford.edu/entries/relativism/",
+     "q": "진리·정당화·합리성의 기준은 문화나 평가 틀에 따라 상대적인가?"
+    },
+    {
+     "n": 153,
+     "ko": "진리",
+     "en": "Truth",
+     "url": "https://plato.stanford.edu/entries/truth/",
+     "q": "참이란 무엇이며, 진리의 본성은 지식·의미·실재와 어떻게 연결되는가?"
+    },
+    {
+     "n": 154,
+     "ko": "진리 정합론",
+     "en": "The Coherence Theory of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-coherence/",
+     "q": "어떤 명제가 참이라는 것은 다른 명제들의 체계와 정합한다는 것인가?"
+    },
+    {
+     "n": 155,
+     "ko": "진리 대응론",
+     "en": "The Correspondence Theory of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-correspondence/",
+     "q": "참이란 생각이나 문장이 사실과 대응한다는 것인가?"
+    },
+    {
+     "n": 156,
+     "ko": "진리 수축주의",
+     "en": "Deflationism About Truth",
+     "url": "https://plato.stanford.edu/entries/truth-deflationary/",
+     "q": "\"참이다\"라는 말은 실질적인 속성이 아니라 단지 표현을 위한 장치에 불과한가?"
+    },
+    {
+     "n": 157,
+     "ko": "실용주의 진리론",
+     "en": "The Pragmatic Theory of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-pragmatic/",
+     "q": "참인 믿음이란 탐구의 끝에서 받아들여질 믿음이나 실천적으로 유용한 믿음인가?"
+    },
+    {
+     "n": 158,
+     "ko": "진리 다원론",
+     "en": "Pluralist Theories of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-pluralist/",
+     "q": "도덕·수학·일상 사물처럼 영역에 따라 참이 되는 방식이 서로 다를 수 있는가?"
+    },
+    {
+     "n": 159,
+     "ko": "진리근접성",
+     "en": "Truthlikeness",
+     "url": "https://plato.stanford.edu/entries/truthlikeness/",
+     "q": "거짓인 이론도 다른 거짓 이론보다 진리에 더 가까울 수 있으며, 그것은 어떻게 측정하는가?"
+    },
+    {
+     "n": 160,
+     "ko": "논리적 진리",
+     "en": "Logical Truth",
+     "url": "https://plato.stanford.edu/entries/logical-truth/",
+     "q": "논리적 진리를 다른 진리와 구별하는 특징은 무엇인가?"
+    }
+   ],
+   "tier": "확장"
+  },
+  {
+   "n": 14,
+   "title": "영미 경험론·실용주의의 배경",
+   "desc": "현대 분석인식론의 배경이 되는 영미 경험론과 실용주의. 데카르트는 국적과 무관하게 역사적 문제 설정의 배경으로 포함했다.",
+   "entries": [
+    {
+     "n": 161,
+     "ko": "존 로크",
+     "en": "John Locke",
+     "url": "https://plato.stanford.edu/entries/locke/",
+     "q": "모든 관념이 경험에서 온다면, 인간의 지식은 어디까지 미치고 어떤 한계를 갖는가?"
+    },
+    {
+     "n": 162,
+     "ko": "로크의 과학철학",
+     "en": "Locke’s Philosophy of Science",
+     "url": "https://plato.stanford.edu/entries/locke-philosophy-science/",
+     "q": "로크는 당대 실험과학에 어떤 인식론적 토대를 주었으며, 과학적 지식의 확실성을 어떻게 보았는가?"
+    },
+    {
+     "n": 163,
+     "ko": "조지 버클리",
+     "en": "George Berkeley",
+     "url": "https://plato.stanford.edu/entries/berkeley/",
+     "q": "물질은 지각되는 관념의 모음에 불과하다는 비물질론은 회의주의를 어떻게 물리치려 하는가?"
+    },
+    {
+     "n": 164,
+     "ko": "데이비드 흄",
+     "en": "David Hume",
+     "url": "https://plato.stanford.edu/entries/hume/",
+     "q": "인과와 귀납에 대한 우리의 믿음은 이성이 아니라 습관에서 나오는가?"
+    },
+    {
+     "n": 165,
+     "ko": "토머스 리드",
+     "en": "Thomas Reid",
+     "url": "https://plato.stanford.edu/entries/reid/",
+     "q": "상식의 원리에 기댄 직접 실재론은 관념 이론과 회의주의를 어떻게 극복하려 하는가?"
+    },
+    {
+     "n": 166,
+     "ko": "리드의 기억과 인격동일성",
+     "en": "Reid on Memory and Personal Identity",
+     "url": "https://plato.stanford.edu/entries/reid-memory-identity/",
+     "q": "기억은 과거 사건을 직접 파악하는가, 그리고 기억이 인격동일성을 이룰 수 있는가?"
+    },
+    {
+     "n": 167,
+     "ko": "메리 셰퍼드",
+     "en": "Mary Shepherd",
+     "url": "https://plato.stanford.edu/entries/mary-shepherd/",
+     "q": "인과의 원리와 외부세계의 존재는 경험론의 틀 안에서도 추론으로 알 수 있는가?"
+    },
+    {
+     "n": 168,
+     "ko": "존 스튜어트 밀",
+     "en": "John Stuart Mill",
+     "url": "https://plato.stanford.edu/entries/mill/",
+     "q": "철저한 경험론과 자연주의를 받아들이면 논리·수학·도덕에 대한 지식은 어떻게 설명되는가?"
+    },
+    {
+     "n": 169,
+     "ko": "찰스 샌더스 퍼스",
+     "en": "Charles Sanders Peirce",
+     "url": "https://plato.stanford.edu/entries/peirce/",
+     "q": "탐구란 의심에서 믿음으로 가는 과정이며, 참은 탐구 공동체가 결국 도달할 의견인가?"
+    },
+    {
+     "n": 170,
+     "ko": "윌리엄 제임스",
+     "en": "William James",
+     "url": "https://plato.stanford.edu/entries/james/",
+     "q": "믿음의 참과 정당성은 그것이 경험과 삶에서 발휘하는 실천적 차이로 이해될 수 있는가?"
+    },
+    {
+     "n": 171,
+     "ko": "존 듀이",
+     "en": "John Dewey",
+     "url": "https://plato.stanford.edu/entries/dewey/",
+     "q": "지식은 문제 상황을 해결하는 탐구의 산물이며, 앎과 행함은 분리될 수 없는가?"
+    },
+    {
+     "n": 172,
+     "ko": "실용주의",
+     "en": "Pragmatism",
+     "url": "https://plato.stanford.edu/entries/pragmatism/",
+     "q": "세계를 안다는 것은 그 세계 속에서 행동하는 일과 떼어 놓을 수 없는가?"
+    },
+    {
+     "n": 173,
+     "ko": "데카르트의 인식론",
+     "en": "Descartes’ Epistemology",
+     "url": "https://plato.stanford.edu/entries/descartes-epistemology/",
+     "q": "방법적 회의를 거쳐 확실한 토대 위에 지식 전체를 세울 수 있는가?"
+    }
+   ],
+   "tier": "철학사"
+  },
+  {
+   "n": 15,
+   "title": "분석철학·인식론·과학철학의 사상가",
+   "desc": "분석인식론 및 그 과학철학적 배경을 이해하는 데 관련 있는 주요 사상가·학파의 항목. 사상가 문서 전체가 인식론만을 다루지는 않는다.",
+   "entries": [
+    {
+     "n": 174,
+     "ko": "버트런드 러셀",
+     "en": "Bertrand Russell",
+     "url": "https://plato.stanford.edu/entries/russell/",
+     "q": "직접 면식하는 것으로부터 논리적 구성을 통해 외부세계와 수학에 대한 지식을 세울 수 있는가?"
+    },
+    {
+     "n": 175,
+     "ko": "G. E. 무어",
+     "en": "George Edward Moore",
+     "url": "https://plato.stanford.edu/entries/moore/",
+     "q": "\"여기 손이 하나 있다\"는 상식적 확실성은 철학적 회의주의보다 더 믿을 만한가?"
+    },
+    {
+     "n": 176,
+     "ko": "루트비히 비트겐슈타인",
+     "en": "Ludwig Wittgenstein",
+     "url": "https://plato.stanford.edu/entries/wittgenstein/",
+     "q": "의심과 확실성은 언어게임과 삶의 형식 안에서만 의미를 갖는가?"
+    },
+    {
+     "n": 177,
+     "ko": "프랭크 램지",
+     "en": "Frank Ramsey",
+     "url": "https://plato.stanford.edu/entries/ramsey/",
+     "q": "믿음의 정도는 행동과 내기를 통해 측정되며, 진리와 지식은 실용적으로 이해될 수 있는가?"
+    },
+    {
+     "n": 178,
+     "ko": "C. I. 루이스",
+     "en": "Clarence Irving Lewis",
+     "url": "https://plato.stanford.edu/entries/lewis-ci/",
+     "q": "주어진 감각 경험과 개념적 해석은 어떻게 결합해 경험적 지식을 이루는가?"
+    },
+    {
+     "n": 179,
+     "ko": "A. J. 에이어",
+     "en": "Alfred Jules Ayer",
+     "url": "https://plato.stanford.edu/entries/ayer/",
+     "q": "경험으로 검증할 수 없는 진술은 의미가 없으며, 지식은 감각 경험에 근거해야 하는가?"
+    },
+    {
+     "n": 180,
+     "ko": "J. L. 오스틴",
+     "en": "John Langshaw Austin",
+     "url": "https://plato.stanford.edu/entries/austin-jl/",
+     "q": "일상 언어에서 \"안다\"와 \"지각한다\"를 어떻게 쓰는지 살피면 인식론의 문제가 풀리는가?"
+    },
+    {
+     "n": 181,
+     "ko": "C. D. 브로드",
+     "en": "Charlie Dunbar Broad",
+     "url": "https://plato.stanford.edu/entries/broad/",
+     "q": "지각·기억·귀납에 관한 문제를 신중하게 분석하면 무엇을 밝힐 수 있는가?"
+    },
+    {
+     "n": 182,
+     "ko": "H. H. 프라이스",
+     "en": "Henry Habberley Price",
+     "url": "https://plato.stanford.edu/entries/price/",
+     "q": "지각에서 주어진 것은 무엇이며, 믿음이란 어떤 성향이나 상태인가?"
+    },
+    {
+     "n": 183,
+     "ko": "존 쿡 윌슨",
+     "en": "John Cook Wilson",
+     "url": "https://plato.stanford.edu/entries/wilson/",
+     "q": "지식은 믿음보다 먼저이며 정의할 수 없는 근본적 상태인가?"
+    },
+    {
+     "n": 184,
+     "ko": "H. A. 프리처드",
+     "en": "Harold Arthur Prichard",
+     "url": "https://plato.stanford.edu/entries/prichard/",
+     "q": "지식은 반성을 통해 그 자체로 알려지는 상태이며, 의무에 대한 앎은 논증 없이 직관되는가?"
+    },
+    {
+     "n": 185,
+     "ko": "수전 스테빙",
+     "en": "Susan Stebbing",
+     "url": "https://plato.stanford.edu/entries/stebbing/",
+     "q": "분석·논리적 사고는 일상의 사고와 공적 담론을 어떻게 더 명료하게 할 수 있는가?"
+    },
+    {
+     "n": 186,
+     "ko": "로더릭 치좀",
+     "en": "Roderick Chisholm",
+     "url": "https://plato.stanford.edu/entries/chisholm/",
+     "q": "무엇이 명백하고 정당화되는지를 판단하는 인식적 원리는 무엇이며, 그 토대는 어디에 있는가?"
+    },
+    {
+     "n": 187,
+     "ko": "윌프리드 셀라스",
+     "en": "Wilfrid Sellars",
+     "url": "https://plato.stanford.edu/entries/sellars/",
+     "q": "경험에 \"주어진 것\"이 지식의 토대라는 생각은 왜 신화인가?"
+    },
+    {
+     "n": 188,
+     "ko": "W. V. O. 콰인",
+     "en": "Willard Van Orman Quine",
+     "url": "https://plato.stanford.edu/entries/quine/",
+     "q": "인식론은 자연과학의 일부가 되어야 하며, 분석적 진리와 경험적 진리의 구분은 무너지는가?"
+    },
+    {
+     "n": 189,
+     "ko": "넬슨 굿맨",
+     "en": "Nelson Goodman",
+     "url": "https://plato.stanford.edu/entries/goodman/",
+     "q": "\"초랑\"처럼 이상한 술어는 왜 귀납에 쓰이지 않으며, 우리는 어떤 술어를 투사해야 하는가?"
+    },
+    {
+     "n": 190,
+     "ko": "도널드 데이비드슨",
+     "en": "Donald Davidson",
+     "url": "https://plato.stanford.edu/entries/davidson/",
+     "q": "믿음은 본성상 대체로 참이며, 해석의 원리는 회의주의를 무너뜨리는가?"
+    },
+    {
+     "n": 191,
+     "ko": "데이비드 루이스",
+     "en": "David Lewis",
+     "url": "https://plato.stanford.edu/entries/david-lewis/",
+     "q": "지식은 오류 가능성을 무시해도 되는 맥락에서 모든 가능성을 제거하는 것인가?"
+    },
+    {
+     "n": 192,
+     "ko": "P. F. 스트로슨",
+     "en": "Peter Frederick Strawson",
+     "url": "https://plato.stanford.edu/entries/strawson/",
+     "q": "회의주의를 논박하려 하기보다 우리 사고의 기본 틀을 기술하는 것으로 충분한가?"
+    },
+    {
+     "n": 193,
+     "ko": "길버트 라일",
+     "en": "Gilbert Ryle",
+     "url": "https://plato.stanford.edu/entries/ryle/",
+     "q": "마음을 몸 안의 유령처럼 보는 그림은 왜 범주 착오이며, 앎은 할 줄 아는 능력과 어떻게 관련되는가?"
+    },
+    {
+     "n": 194,
+     "ko": "리처드 로티",
+     "en": "Richard Rorty",
+     "url": "https://plato.stanford.edu/entries/rorty/",
+     "q": "지식을 자연의 거울로 보는 그림을 버리면 인식론에는 무엇이 남는가?"
+    },
+    {
+     "n": 195,
+     "ko": "루돌프 카르나프",
+     "en": "Rudolf Carnap",
+     "url": "https://plato.stanford.edu/entries/carnap/",
+     "q": "과학 언어의 논리적 구성은 경험적 지식과 확증의 구조를 어떻게 밝힐 수 있는가?"
+    },
+    {
+     "n": 196,
+     "ko": "한스 라이헨바흐",
+     "en": "Hans Reichenbach",
+     "url": "https://plato.stanford.edu/entries/reichenbach/",
+     "q": "현대 물리학을 받아들인 경험론은 확률·귀납·공간과 시간에 대한 지식을 어떻게 설명하는가?"
+    },
+    {
+     "n": 197,
+     "ko": "칼 헴펠",
+     "en": "Carl Hempel",
+     "url": "https://plato.stanford.edu/entries/hempel/",
+     "q": "과학적 설명과 확증은 법칙과 논리적 형식으로 어떻게 분석될 수 있는가?"
+    },
+    {
+     "n": 198,
+     "ko": "칼 포퍼",
+     "en": "Karl Popper",
+     "url": "https://plato.stanford.edu/entries/popper/",
+     "q": "과학 이론은 검증될 수 없고 반증될 수 있을 뿐이며, 지식은 추측과 논박을 통해 자라는가?"
+    },
+    {
+     "n": 199,
+     "ko": "토머스 쿤",
+     "en": "Thomas Kuhn",
+     "url": "https://plato.stanford.edu/entries/thomas-kuhn/",
+     "q": "과학은 누적적으로 진보하는가, 아니면 공약 불가능한 패러다임 사이의 혁명을 거치는가?"
+    },
+    {
+     "n": 200,
+     "ko": "논리경험론",
+     "en": "Logical Empiricism",
+     "url": "https://plato.stanford.edu/entries/logical-empiricism/",
+     "q": "논리와 경험만으로 과학적 지식을 재구성하고 형이상학을 제거할 수 있는가?"
+    },
+    {
+     "n": 201,
+     "ko": "빈 학단",
+     "en": "Vienna Circle",
+     "url": "https://plato.stanford.edu/entries/vienna-circle/",
+     "q": "새로운 물리학과 논리학을 바탕으로 경험론을 재구성하고 형이상학을 무의미한 것으로 버릴 수 있는가?"
+    }
+   ],
+   "tier": "철학사"
+  }
+ ],
+ "issues": [
+  {
+   "name": "정당화된 참인 믿음(JTB)",
+   "url": "https://plato.stanford.edu/entries/knowledge-analysis/#KnowJustTrueBeli",
+   "q": "지식은 정당화된 참인 믿음이라는 전통적 분석은 무엇을 주장하는가?",
+   "loc": "지식의 분석 §1"
+  },
+  {
+   "name": "게티어 문제",
+   "url": "https://plato.stanford.edu/entries/knowledge-analysis/#CounTripAnal",
+   "q": "정당화된 참인 믿음인데도 지식이 아닌 사례가 있다면, 지식에는 무엇이 더 필요한가?",
+   "loc": "지식의 분석 §3"
+  },
+  {
+   "name": "민감성 조건",
+   "url": "https://plato.stanford.edu/entries/knowledge-analysis/#Sens",
+   "q": "p가 거짓이었다면 p를 믿지 않았으리라는 조건은 지식에 필요한가?",
+   "loc": "지식의 분석 §5.1"
+  },
+  {
+   "name": "안전성 조건",
+   "url": "https://plato.stanford.edu/entries/knowledge-analysis/#Safe",
+   "q": "쉽게 틀릴 수 없었던 믿음이어야 지식이 된다는 안전성 조건은 무엇을 요구하는가?",
+   "loc": "지식의 분석 §5.2"
+  },
+  {
+   "name": "관련 대안 이론",
+   "url": "https://plato.stanford.edu/entries/knowledge-analysis/#ReleAlte",
+   "q": "지식은 관련 있는 모든 대안 가능성을 배제할 수 있어야 성립하는가?",
+   "loc": "지식의 분석 §5.3"
+  },
+  {
+   "name": "지식의 인과론",
+   "url": "https://plato.stanford.edu/entries/knowledge-analysis/#CausTheoKnow",
+   "q": "믿음이 사실과 적절한 인과적 연결을 가지면 지식이 되는가?",
+   "loc": "지식의 분석 §6.2"
+  },
+  {
+   "name": "인식적 운",
+   "url": "https://plato.stanford.edu/entries/knowledge-analysis/#EpisLuck",
+   "q": "지식이 운과 양립할 수 없다면, 어떤 종류의 운이 지식을 가로막는가?",
+   "loc": "지식의 분석 §8"
+  },
+  {
+   "name": "가짜 헛간 사례",
+   "url": "https://plato.stanford.edu/entries/knowledge-analysis/#FakeBarnCase",
+   "q": "가짜 헛간이 가득한 마을에서 진짜 헛간을 보고 한 판단은 지식인가?",
+   "loc": "지식의 분석 §10.2"
+  },
+  {
+   "name": "지식 우선 인식론",
+   "url": "https://plato.stanford.edu/entries/knowledge-analysis/#KnowFirs",
+   "q": "지식은 다른 개념으로 분석될 수 없는 기본 개념이며, 인식론의 출발점이 되어야 하는가?",
+   "loc": "지식의 분석 §11"
+  },
+  {
+   "name": "실용적 침투",
+   "url": "https://plato.stanford.edu/entries/knowledge-analysis/#PragEncr",
+   "q": "틀렸을 때 잃을 것이 많은 실천적 상황은 지식에 필요한 조건을 바꾸는가?",
+   "loc": "지식의 분석 §12"
+  },
+  {
+   "name": "정당화의 무한퇴행·아그리파의 삼중난제",
+   "url": "https://plato.stanford.edu/entries/skepticism/#PyrrSkep",
+   "q": "정당화의 사슬이 무한히 이어지거나, 순환하거나, 근거 없이 멈춘다면 어떤 믿음도 정당화될 수 있는가?",
+   "loc": "회의주의 §6"
+  },
+  {
+   "name": "정당화의 무한주의",
+   "url": "https://plato.stanford.edu/entries/skepticism/#RejePrem5Infi",
+   "q": "끝없이 이어지는 이유의 사슬이 믿음에 정당화를 줄 수 있는가?",
+   "loc": "회의주의 §6.2"
+  },
+  {
+   "name": "증거주의",
+   "url": "https://plato.stanford.edu/entries/evidence/#EviWhiJusBel",
+   "q": "믿음의 정당화는 오직 그 사람이 가진 증거에 의해 결정되는가?",
+   "loc": "증거 §1"
+  },
+  {
+   "name": "고차 증거에 의한 정당화의 패배",
+   "url": "https://plato.stanford.edu/entries/higher-order-evidence/#HighOrdeDefeSelfUnde",
+   "q": "자기 판단이 틀렸을 수 있다는 고차 증거는 일차적 정당화를 무너뜨리며, 그 원리는 자기 자신도 무너뜨리는가?",
+   "loc": "고차 증거 §2.2"
+  },
+  {
+   "name": "집단적 믿음",
+   "url": "https://plato.stanford.edu/entries/epistemology-social/#EpisCollAgen",
+   "q": "집단이 무언가를 믿는다는 것은 구성원들의 믿음과 어떤 관계에 있는가?",
+   "loc": "사회인식론 §3.3"
+  },
+  {
+   "name": "집단적 정당화",
+   "url": "https://plato.stanford.edu/entries/epistemology-social/#GrouJust",
+   "q": "집단의 믿음은 어떤 조건에서 정당화되는가?",
+   "loc": "사회인식론 §3.5"
+  },
+  {
+   "name": "인식 공동체의 네트워크 모형",
+   "url": "https://plato.stanford.edu/entries/epistemology-social/#NetwEpisMode",
+   "q": "공동체 안에서 정보가 전달되는 연결 구조는 집단의 탐구 성공에 어떤 영향을 주는가?",
+   "loc": "사회인식론 §4.3"
+  },
+  {
+   "name": "민주주의의 사회인식론",
+   "url": "https://plato.stanford.edu/entries/epistemology-social/#TrutSeekPursDemo",
+   "q": "민주주의 제도는 진리를 찾는 데 인식적으로 유리한가?",
+   "loc": "사회인식론 §5.1"
+  },
+  {
+   "name": "온라인 허위·오도 정보",
+   "url": "https://plato.stanford.edu/entries/epistemology-social/#MisiInte",
+   "q": "인터넷에 퍼지는 허위·오도 정보는 공공의 지식과 신뢰를 어떻게 해치며 무엇이 대응책인가?",
+   "loc": "사회인식론 §5.2"
+  },
+  {
+   "name": "인식적 부정의·무지",
+   "url": "https://plato.stanford.edu/entries/epistemology-social/#MoraSociEpis",
+   "q": "사회적 앎의 관행이 특정 집단의 말과 경험을 체계적으로 깎아내릴 때 어떤 인식적 부정의가 생기는가?",
+   "loc": "사회인식론 §5.3"
+  }
+ ],
+ "paths": []
+}

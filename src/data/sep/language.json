@@ -1,0 +1,1968 @@
+{
+ "id": "language",
+ "title": "SEP 분석철학 전통의 언어철학: 문서와 문제 목록",
+ "checked": "2026년 9월 13일",
+ "categories": [
+  {
+   "n": 1,
+   "title": "의미의 본성·기초·방법",
+   "desc": "의미가 무엇인지, 무엇이 의미를 결정하는지, 의미를 철학적으로 분석하는 방법이 무엇인지 묻는다.",
+   "entries": [
+    {
+     "n": 1,
+     "ko": "의미 이론",
+     "en": "Theories of Meaning",
+     "url": "https://plato.stanford.edu/entries/meaning/",
+     "q": "표현의 의미는 무엇이며 무엇이 그 의미를 결정하는가?"
+    },
+    {
+     "n": 2,
+     "ko": "단어의 의미",
+     "en": "Word Meaning",
+     "url": "https://plato.stanford.edu/entries/word-meaning/",
+     "q": "단어를 안다는 것은 어떤 의미 지식을 갖는 것인가?"
+    },
+    {
+     "n": 3,
+     "ko": "의미 전체론",
+     "en": "Meaning Holism",
+     "url": "https://plato.stanford.edu/entries/meaning-holism/",
+     "q": "한 표현의 의미는 언어 전체의 의미에 의존하는가?"
+    },
+    {
+     "n": 4,
+     "ko": "의미와 내용의 규범성",
+     "en": "The Normativity of Meaning and Content",
+     "url": "https://plato.stanford.edu/entries/meaning-normativity/",
+     "q": "의미를 갖는다는 사실은 올바른 사용의 규범을 함축하는가?"
+    },
+    {
+     "n": 5,
+     "ko": "합성성",
+     "en": "Compositionality",
+     "url": "https://plato.stanford.edu/entries/compositionality/",
+     "q": "문장의 의미는 부분의 의미와 결합 방식으로 결정되는가?"
+    },
+    {
+     "n": 6,
+     "ko": "정의",
+     "en": "Definitions",
+     "url": "https://plato.stanford.edu/entries/definitions/",
+     "q": "정의는 의미를 보고하는가, 새로운 사용을 정하는가?"
+    },
+    {
+     "n": 7,
+     "ko": "분석적·종합적 구분",
+     "en": "The Analytic/Synthetic Distinction",
+     "url": "https://plato.stanford.edu/entries/analytic-synthetic/",
+     "q": "의미만으로 참인 문장을 사실에 의해 참인 문장과 구별할 수 있는가?"
+    },
+    {
+     "n": 8,
+     "ko": "관습",
+     "en": "Convention",
+     "url": "https://plato.stanford.edu/entries/convention/",
+     "q": "사회적 관습은 언어의 의미와 사용을 어떻게 성립시키는가?"
+    },
+    {
+     "n": 9,
+     "ko": "규칙 따르기와 지향성",
+     "en": "Rule-Following and Intentionality",
+     "url": "https://plato.stanford.edu/entries/rule-following/",
+     "q": "유한한 사용 사례가 이후에 따라야 할 규칙을 결정할 수 있는가?"
+    },
+    {
+     "n": 10,
+     "ko": "사적 언어",
+     "en": "Private Language",
+     "url": "https://plato.stanford.edu/entries/private-language/",
+     "q": "오직 한 사람만 이해할 수 있는 언어가 가능한가?"
+    },
+    {
+     "n": 11,
+     "ko": "분석",
+     "en": "Analysis",
+     "url": "https://plato.stanford.edu/entries/analysis/",
+     "q": "철학적 분석은 언어·개념·논리적 구조를 어떻게 드러내는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 2,
+   "title": "지시·이름·기술구·지표사",
+   "desc": "표현과 대상의 연결을 다룬다. 고유명·기술구·지표사·대명사·인용처럼 서로 다른 표현 유형을 구별해 읽을 수 있다.",
+   "entries": [
+    {
+     "n": 12,
+     "ko": "지시",
+     "en": "Reference",
+     "url": "https://plato.stanford.edu/entries/reference/",
+     "q": "언어 표현은 어떻게 세계의 대상을 가리키는가?"
+    },
+    {
+     "n": 13,
+     "ko": "이름",
+     "en": "Names",
+     "url": "https://plato.stanford.edu/entries/names/",
+     "q": "고유명은 대상을 가리키는 것 외에 의미를 갖는가?"
+    },
+    {
+     "n": 14,
+     "ko": "기술구",
+     "en": "Descriptions",
+     "url": "https://plato.stanford.edu/entries/descriptions/",
+     "q": "‘그러한 유일한 것’이라는 기술구는 지시 표현인가, 양화 표현인가?"
+    },
+    {
+     "n": 15,
+     "ko": "고정 지시어",
+     "en": "Rigid Designators",
+     "url": "https://plato.stanford.edu/entries/rigid-designators/",
+     "q": "가능세계가 달라져도 같은 대상을 가리킨다는 것은 무엇인가?"
+    },
+    {
+     "n": 16,
+     "ko": "지표사",
+     "en": "Indexicals",
+     "url": "https://plato.stanford.edu/entries/indexicals/",
+     "q": "‘나’, ‘여기’, ‘지금’의 내용은 발화 맥락에 의해 어떻게 정해지는가?"
+    },
+    {
+     "n": 17,
+     "ko": "조응",
+     "en": "Anaphora",
+     "url": "https://plato.stanford.edu/entries/anaphora/",
+     "q": "대명사는 앞선 표현이나 담화 속 대상과 어떻게 연결되는가?"
+    },
+    {
+     "n": 18,
+     "ko": "인용",
+     "en": "Quotation",
+     "url": "https://plato.stanford.edu/entries/quotation/",
+     "q": "표현을 사용하지 않고 그 표현 자체를 언급하는 것은 어떻게 가능한가?"
+    },
+    {
+     "n": 19,
+     "ko": "자연종",
+     "en": "Natural Kinds",
+     "url": "https://plato.stanford.edu/entries/natural-kinds/",
+     "q": "‘물’, ‘금’ 같은 종류 용어는 무엇을 기준으로 대상을 묶는가?"
+    },
+    {
+     "n": 20,
+     "ko": "분류사",
+     "en": "Sortals",
+     "url": "https://plato.stanford.edu/entries/sortals/",
+     "q": "‘사람’, ‘나무’ 같은 분류 표현은 대상의 동일성 기준을 제공하는가?"
+    },
+    {
+     "n": 21,
+     "ko": "유형과 개별 사례",
+     "en": "Types and Tokens",
+     "url": "https://plato.stanford.edu/entries/types-tokens/",
+     "q": "같은 단어의 여러 발화는 어떤 의미에서 같은 표현인가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 3,
+   "title": "명제·태도 보고·내포성",
+   "desc": "문장이 표현하는 내용과 믿음·욕구 등의 보고를 다룬다. 같은 대상을 말하거나 필연적으로 동치여도 내용이 달라지는 문제가 중심이다.",
+   "entries": [
+    {
+     "n": 22,
+     "ko": "명제",
+     "en": "Propositions",
+     "url": "https://plato.stanford.edu/entries/propositions/",
+     "q": "문장이 표현하고 우리가 믿는 명제란 무엇인가?"
+    },
+    {
+     "n": 23,
+     "ko": "단칭 명제",
+     "en": "Singular Propositions",
+     "url": "https://plato.stanford.edu/entries/propositions-singular/",
+     "q": "특정 대상 자체가 명제의 구성요소가 될 수 있는가?"
+    },
+    {
+     "n": 24,
+     "ko": "구조화된 명제",
+     "en": "Structured Propositions",
+     "url": "https://plato.stanford.edu/entries/propositions-structured/",
+     "q": "명제는 문장과 대응하는 내부 구조를 갖는가?"
+    },
+    {
+     "n": 25,
+     "ko": "명제 태도 보고",
+     "en": "Propositional Attitude Reports",
+     "url": "https://plato.stanford.edu/entries/prop-attitude-reports/",
+     "q": "동일 대상을 가리키는 이름을 바꾸면 왜 믿음 보고의 참·거짓이 달라지는가?"
+    },
+    {
+     "n": 26,
+     "ko": "내포적 타동사",
+     "en": "Intensional Transitive Verbs",
+     "url": "https://plato.stanford.edu/entries/intensional-trans-verbs/",
+     "q": "‘유니콘을 찾는다’는 말은 어떤 대상에 대한 관계를 표현하는가?"
+    },
+    {
+     "n": 27,
+     "ko": "초내포성",
+     "en": "Hyperintensionality",
+     "url": "https://plato.stanford.edu/entries/hyperintensionality/",
+     "q": "필연적으로 동치인 내용도 의미상 구별해야 하는가?"
+    },
+    {
+     "n": 28,
+     "ko": "자기 위치적 믿음",
+     "en": "Self-Locating Beliefs",
+     "url": "https://plato.stanford.edu/entries/self-locating-beliefs/",
+     "q": "‘누가 어디에 있는가’를 아는 것과 ‘내가 누구인가’를 아는 것은 어떻게 다른가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 4,
+   "title": "화용론·화행·대화",
+   "desc": "발화 맥락, 말하지 않은 뜻, 공유된 정보와 말로 수행하는 행위를 다룬다.",
+   "entries": [
+    {
+     "n": 29,
+     "ko": "화용론",
+     "en": "Pragmatics",
+     "url": "https://plato.stanford.edu/entries/pragmatics/",
+     "q": "문자적 의미와 맥락적 추론은 전달된 뜻에 각각 어떻게 기여하는가?"
+    },
+    {
+     "n": 30,
+     "ko": "화용론의 공통 기반",
+     "en": "Common Ground in Pragmatics",
+     "url": "https://plato.stanford.edu/entries/common-ground-pragmatics/",
+     "q": "대화 참여자들이 공유한다고 전제하는 정보는 어떻게 성립하는가?"
+    },
+    {
+     "n": 31,
+     "ko": "함축",
+     "en": "Implicature",
+     "url": "https://plato.stanford.edu/entries/implicature/",
+     "q": "직접 말하지 않은 뜻을 어떻게 전달하고 추론하는가?"
+    },
+    {
+     "n": 32,
+     "ko": "의미론과 화용론의 기본 해석",
+     "en": "Defaults in Semantics and Pragmatics",
+     "url": "https://plato.stanford.edu/entries/defaults-semantics-pragmatics/",
+     "q": "별도 설명 없이 자연스럽게 떠오르는 해석은 의미론에 속하는가?"
+    },
+    {
+     "n": 33,
+     "ko": "함축에 대한 최적성 이론·게임 이론 접근",
+     "en": "Optimality-Theoretic and Game-Theoretic Approaches to Implicature",
+     "url": "https://plato.stanford.edu/entries/implicature-optimality-games/",
+     "q": "화자와 청자의 선택을 모형화하면 함축을 설명할 수 있는가?"
+    },
+    {
+     "n": 34,
+     "ko": "전제",
+     "en": "Presupposition",
+     "url": "https://plato.stanford.edu/entries/presupposition/",
+     "q": "발화가 당연한 것으로 전제하는 내용은 무엇이며 어떻게 유지되는가?"
+    },
+    {
+     "n": 35,
+     "ko": "화행",
+     "en": "Speech Acts",
+     "url": "https://plato.stanford.edu/entries/speech-acts/",
+     "q": "말하는 행위는 어떻게 약속·명령·질문 등의 행위가 되는가?"
+    },
+    {
+     "n": 36,
+     "ko": "단언",
+     "en": "Assertion",
+     "url": "https://plato.stanford.edu/entries/assertion/",
+     "q": "어떤 발화가 단언이며, 단언하려면 무엇을 충족해야 하는가?"
+    },
+    {
+     "n": 37,
+     "ko": "질문",
+     "en": "Questions",
+     "url": "https://plato.stanford.edu/entries/questions/",
+     "q": "질문은 어떤 의미 내용을 갖고 무엇이 적절한 답을 결정하는가?"
+    },
+    {
+     "n": 38,
+     "ko": "은유",
+     "en": "Metaphor",
+     "url": "https://plato.stanford.edu/entries/metaphor/",
+     "q": "은유의 뜻은 문자적 뜻과 어떤 관계에 있는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 5,
+   "title": "자연언어의 논리적 구조",
+   "desc": "자연언어의 연결사·양화·시제·총칭·물질 표현을 분석한다. 자연언어 표현과 형식논리 기호를 언제 동일시할 수 있는지도 문제다.",
+   "entries": [
+    {
+     "n": 39,
+     "ko": "논리적 형식",
+     "en": "Logical Form",
+     "url": "https://plato.stanford.edu/entries/logical-form/",
+     "q": "문장의 겉모습 아래 어떤 논리적 구조가 있는가?"
+    },
+    {
+     "n": 40,
+     "ko": "부정",
+     "en": "Negation",
+     "url": "https://plato.stanford.edu/entries/negation/",
+     "q": "‘아니다’는 진리조건과 담화에서 어떻게 작동하는가?"
+    },
+    {
+     "n": 41,
+     "ko": "선언",
+     "en": "Disjunction",
+     "url": "https://plato.stanford.edu/entries/disjunction/",
+     "q": "자연언어의 ‘또는’은 포괄적인가, 배타적인가?"
+    },
+    {
+     "n": 42,
+     "ko": "형식논리의 문장 연결사",
+     "en": "Sentence Connectives in Formal Logic",
+     "url": "https://plato.stanford.edu/entries/connectives-logic/",
+     "q": "‘그리고’, ‘또는’, ‘이면’의 형식적 의미를 어떻게 표현하는가?"
+    },
+    {
+     "n": 43,
+     "ko": "양화사와 양화",
+     "en": "Quantifiers and Quantification",
+     "url": "https://plato.stanford.edu/entries/quantification/",
+     "q": "‘모든’, ‘어떤’은 무엇에 대해 어떤 범위로 양화하는가?"
+    },
+    {
+     "n": 44,
+     "ko": "일반화 양화사",
+     "en": "Generalized Quantifiers",
+     "url": "https://plato.stanford.edu/entries/generalized-quantifiers/",
+     "q": "‘대부분’, ‘많은’, ‘정확히 세’ 같은 표현을 어떻게 분석하는가?"
+    },
+    {
+     "n": 45,
+     "ko": "복수 양화",
+     "en": "Plural Quantification",
+     "url": "https://plato.stanford.edu/entries/plural-quant/",
+     "q": "여러 대상을 함께 지칭·양화하려면 집합을 가정해야 하는가?"
+    },
+    {
+     "n": 46,
+     "ko": "물질 표현의 논리",
+     "en": "The Logic of Mass Expressions",
+     "url": "https://plato.stanford.edu/entries/logic-massexpress/",
+     "q": "‘물’, ‘금’ 같은 물질 표현을 논리적으로 어떻게 다루는가?"
+    },
+    {
+     "n": 47,
+     "ko": "시제와 상",
+     "en": "Tense and Aspect",
+     "url": "https://plato.stanford.edu/entries/tense-aspect/",
+     "q": "문장은 사건의 시간과 진행·완료 상태를 어떻게 표현하는가?"
+    },
+    {
+     "n": 48,
+     "ko": "총칭 일반화",
+     "en": "Generic Generalizations",
+     "url": "https://plato.stanford.edu/entries/generics/",
+     "q": "예외가 있는데도 ‘새는 난다’ 같은 총칭 문장이 참일 수 있는가?"
+    },
+    {
+     "n": 49,
+     "ko": "명제 함수",
+     "en": "Propositional Function",
+     "url": "https://plato.stanford.edu/entries/propositional-function/",
+     "q": "열린 문장과 명제 함수는 명제·속성과 어떻게 다른가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 6,
+   "title": "조건문·양상·형식의미론",
+   "desc": "조건문과 양상적 내용을 다루고, 문장·담화의 의미를 체계적으로 표현하는 여러 형식의미론을 모았다.",
+   "entries": [
+    {
+     "n": 50,
+     "ko": "직설법 조건문",
+     "en": "Indicative Conditionals",
+     "url": "https://plato.stanford.edu/entries/conditionals/",
+     "q": "‘만약 P이면 Q’는 언제 참이며 언제 받아들일 만한가?"
+    },
+    {
+     "n": 51,
+     "ko": "반사실 조건문",
+     "en": "Counterfactuals",
+     "url": "https://plato.stanford.edu/entries/counterfactuals/",
+     "q": "실제로 일어나지 않은 조건 아래 무엇이 일어났을지 어떻게 판단하는가?"
+    },
+    {
+     "n": 52,
+     "ko": "조건문의 논리",
+     "en": "The Logic of Conditionals",
+     "url": "https://plato.stanford.edu/entries/logic-conditionals/",
+     "q": "조건문에 적용되는 타당한 추론 규칙은 무엇인가?"
+    },
+    {
+     "n": 53,
+     "ko": "내포논리",
+     "en": "Intensional Logic",
+     "url": "https://plato.stanford.edu/entries/logic-intensional/",
+     "q": "필연성·믿음 등의 맥락에서 표현의 의미를 어떻게 형식화하는가?"
+    },
+    {
+     "n": 54,
+     "ko": "몽태규 의미론",
+     "en": "Montague Semantics",
+     "url": "https://plato.stanford.edu/entries/montague-semantics/",
+     "q": "자연언어를 엄밀한 논리 체계로 합성적으로 해석할 수 있는가?"
+    },
+    {
+     "n": 55,
+     "ko": "동적 의미론",
+     "en": "Dynamic Semantics",
+     "url": "https://plato.stanford.edu/entries/dynamic-semantics/",
+     "q": "문장의 의미를 정보 상태를 바꾸는 능력으로 볼 수 있는가?"
+    },
+    {
+     "n": 56,
+     "ko": "담화표상이론",
+     "en": "Discourse Representation Theory",
+     "url": "https://plato.stanford.edu/entries/discourse-representation-theory/",
+     "q": "여러 문장에 걸친 담화와 대명사 연결을 어떻게 표상하는가?"
+    },
+    {
+     "n": 57,
+     "ko": "자연언어 의미론의 상황",
+     "en": "Situations in Natural Language Semantics",
+     "url": "https://plato.stanford.edu/entries/situations-semantics/",
+     "q": "전체 가능세계 대신 부분적인 상황으로 의미를 설명할 수 있는가?"
+    },
+    {
+     "n": 58,
+     "ko": "이차원 의미론",
+     "en": "Two-Dimensional Semantics",
+     "url": "https://plato.stanford.edu/entries/two-dimensional-semantics/",
+     "q": "내용이 맥락과 평가 상황에 의존하는 두 차원을 어떻게 구별하는가?"
+    },
+    {
+     "n": 59,
+     "ko": "증명론적 의미론",
+     "en": "Proof-Theoretic Semantics",
+     "url": "https://plato.stanford.edu/entries/proof-theoretic-semantics/",
+     "q": "표현의 의미를 증명과 추론 규칙으로 설명할 수 있는가?"
+    },
+    {
+     "n": 60,
+     "ko": "수어 의미론",
+     "en": "Sign Language Semantics",
+     "url": "https://plato.stanford.edu/entries/sign-language-semantics/",
+     "q": "수어의 공간·지시·도상성은 의미를 어떻게 구성하는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 7,
+   "title": "진리·진리 이론",
+   "desc": "진리가 무엇인지에 대한 철학적 이론과 진리 술어를 다루는 형식적 이론을 함께 모았다.",
+   "entries": [
+    {
+     "n": 61,
+     "ko": "진리",
+     "en": "Truth",
+     "url": "https://plato.stanford.edu/entries/truth/",
+     "q": "참이라는 것은 무엇이며 의미·믿음과 어떻게 연결되는가?"
+    },
+    {
+     "n": 62,
+     "ko": "진리 대응론",
+     "en": "The Correspondence Theory of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-correspondence/",
+     "q": "참은 명제와 세계 사이의 대응인가?"
+    },
+    {
+     "n": 63,
+     "ko": "진리 정합론",
+     "en": "The Coherence Theory of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-coherence/",
+     "q": "참을 믿음 체계의 정합성으로 설명할 수 있는가?"
+    },
+    {
+     "n": 64,
+     "ko": "진리 축소주의",
+     "en": "Deflationism About Truth",
+     "url": "https://plato.stanford.edu/entries/truth-deflationary/",
+     "q": "‘참이다’라는 술어는 실질적인 속성을 나타내는가?"
+    },
+    {
+     "n": 65,
+     "ko": "진리 동일론",
+     "en": "The Identity Theory of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-identity/",
+     "q": "참인 사고의 내용과 사실은 동일한가?"
+    },
+    {
+     "n": 66,
+     "ko": "진리 다원주의",
+     "en": "Pluralist Theories of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-pluralist/",
+     "q": "담론 영역마다 참을 성립시키는 방식이 다를 수 있는가?"
+    },
+    {
+     "n": 67,
+     "ko": "실용주의 진리론",
+     "en": "The Pragmatic Theory of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-pragmatic/",
+     "q": "참은 탐구·실천·검증과 어떤 관계에 있는가?"
+    },
+    {
+     "n": 68,
+     "ko": "진리 원시주의",
+     "en": "Primitivist Theories of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-primitivist/",
+     "q": "참은 더 기본적인 개념으로 분석할 수 없는가?"
+    },
+    {
+     "n": 69,
+     "ko": "공리적 진리 이론",
+     "en": "Axiomatic Theories of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-axiomatic/",
+     "q": "진리 술어를 어떤 공리로 규정할 수 있는가?"
+    },
+    {
+     "n": 70,
+     "ko": "진리 수정이론",
+     "en": "The Revision Theory of Truth",
+     "url": "https://plato.stanford.edu/entries/truth-revision/",
+     "q": "진리의 평가를 반복적으로 수정하면 역설을 다룰 수 있는가?"
+    },
+    {
+     "n": 71,
+     "ko": "타르스키의 진리 정의",
+     "en": "Tarski’s Truth Definitions",
+     "url": "https://plato.stanford.edu/entries/tarski-truth/",
+     "q": "형식언어에 대한 적절한 진리 정의는 어떤 조건을 충족해야 하는가?"
+    },
+    {
+     "n": 72,
+     "ko": "진리값",
+     "en": "Truth Values",
+     "url": "https://plato.stanford.edu/entries/truth-values/",
+     "q": "참·거짓은 어떤 종류의 값이며 다른 진리값이 필요한가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 8,
+   "title": "애매성·모호성·의미론적 역설",
+   "desc": "여러 뜻을 갖는 중의성과 경계가 흐린 모호성을 구별하고, 자기 지시·진리·지식 표현에서 생기는 역설을 다룬다.",
+   "entries": [
+    {
+     "n": 73,
+     "ko": "중의성",
+     "en": "Ambiguity",
+     "url": "https://plato.stanford.edu/entries/ambiguity/",
+     "q": "한 표현이 여러 의미를 갖는 경우를 어떻게 구별하고 분석하는가?"
+    },
+    {
+     "n": 74,
+     "ko": "모호성",
+     "en": "Vagueness",
+     "url": "https://plato.stanford.edu/entries/vagueness/",
+     "q": "‘키가 크다’처럼 경계가 흐린 표현의 참·거짓은 어떻게 정해지는가?"
+    },
+    {
+     "n": 75,
+     "ko": "소리테스 역설",
+     "en": "Sorites Paradox",
+     "url": "https://plato.stanford.edu/entries/sorites-paradox/",
+     "q": "작은 차이를 계속 누적하면 왜 모순된 결론에 이르는가?"
+    },
+    {
+     "n": 76,
+     "ko": "거짓말쟁이 역설",
+     "en": "Liar Paradox",
+     "url": "https://plato.stanford.edu/entries/liar-paradox/",
+     "q": "‘이 문장은 참이 아니다’의 참·거짓은 어떻게 다뤄야 하는가?"
+    },
+    {
+     "n": 77,
+     "ko": "커리의 역설",
+     "en": "Curry’s Paradox",
+     "url": "https://plato.stanford.edu/entries/curry-paradox/",
+     "q": "특정한 자기 지시 조건문은 어떻게 임의의 결론을 낳는가?"
+    },
+    {
+     "n": 78,
+     "ko": "자기 지시",
+     "en": "Self-Reference and Paradox",
+     "url": "https://plato.stanford.edu/entries/self-reference/",
+     "q": "언어가 자기 자신을 가리킬 때 어떤 역설이 발생하는가?"
+    },
+    {
+     "n": 79,
+     "ko": "역설과 현대 논리학",
+     "en": "Paradoxes and Contemporary Logic",
+     "url": "https://plato.stanford.edu/entries/paradoxes-contemporary-logic/",
+     "q": "의미론적·집합론적 역설을 해결하려면 논리를 어떻게 바꿔야 하는가?"
+    },
+    {
+     "n": 80,
+     "ko": "인식적 역설",
+     "en": "Epistemic Paradoxes",
+     "url": "https://plato.stanford.edu/entries/epistemic-paradoxes/",
+     "q": "지식·믿음·예측을 표현할 때 어떤 역설이 생기는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 9,
+   "title": "언어학·언어 습득·의사소통",
+   "desc": "언어학의 대상과 방법, 개인어, 언어 습득과 생득성, 인간과 동물의 의사소통을 연결한다.",
+   "entries": [
+    {
+     "n": 81,
+     "ko": "언어학의 철학",
+     "en": "Philosophy of Linguistics",
+     "url": "https://plato.stanford.edu/entries/linguistics/",
+     "q": "언어학의 연구 대상과 설명·증거의 기준은 무엇인가?"
+    },
+    {
+     "n": 82,
+     "ko": "개인어",
+     "en": "Idiolects",
+     "url": "https://plato.stanford.edu/entries/idiolects/",
+     "q": "언어의 기본 단위는 개인의 언어인가, 공동체의 언어인가?"
+    },
+    {
+     "n": 83,
+     "ko": "전산언어학",
+     "en": "Computational Linguistics",
+     "url": "https://plato.stanford.edu/entries/computational-linguistics/",
+     "q": "계산 모형은 언어의 구조와 해석을 어떻게 설명하는가?"
+    },
+    {
+     "n": 84,
+     "ko": "생득성과 언어",
+     "en": "Innateness and Language",
+     "url": "https://plato.stanford.edu/entries/innateness-language/",
+     "q": "언어 능력의 어느 부분이 생득적인가?"
+    },
+    {
+     "n": 85,
+     "ko": "생득적·후천적 구분",
+     "en": "The Distinction Between Innate and Acquired Characteristics",
+     "url": "https://plato.stanford.edu/entries/innate-acquired/",
+     "q": "생득적인 능력과 학습한 능력은 어떻게 구별할 수 있는가?"
+    },
+    {
+     "n": 86,
+     "ko": "생득성과 현대 인지 이론",
+     "en": "Innateness and Contemporary Theories of Cognition",
+     "url": "https://plato.stanford.edu/entries/innateness-cognition/",
+     "q": "현대 인지 이론은 개념과 언어의 생득성을 어떻게 설명하는가?"
+    },
+    {
+     "n": 87,
+     "ko": "동물의 의사소통",
+     "en": "Animal Communication",
+     "url": "https://plato.stanford.edu/entries/animal-communication/",
+     "q": "동물의 의사소통은 의미·지시·의도를 어느 정도 포함하는가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 10,
+   "title": "언어·사고·마음·표상",
+   "desc": "언어와 사고의 관계, 심적 내용의 성립, 외재론, 표상, 기계의 이해를 다룬다. 심리철학·인지과학 전체를 망라한 범주는 아니다.",
+   "entries": [
+    {
+     "n": 88,
+     "ko": "사고언어 가설",
+     "en": "The Language of Thought Hypothesis",
+     "url": "https://plato.stanford.edu/entries/language-thought/",
+     "q": "사고는 언어와 유사한 구조를 가진 심적 표상으로 이루어지는가?"
+    },
+    {
+     "n": 89,
+     "ko": "내적 발화",
+     "en": "Inner Speech",
+     "url": "https://plato.stanford.edu/entries/inner-speech/",
+     "q": "마음속으로 말하는 경험은 사고에 어떤 역할을 하는가?"
+    },
+    {
+     "n": 90,
+     "ko": "개념",
+     "en": "Concepts",
+     "url": "https://plato.stanford.edu/entries/concepts/",
+     "q": "개념은 언어적 의미와 어떤 관계에 있으며 어떤 구조를 갖는가?"
+    },
+    {
+     "n": 91,
+     "ko": "지향성",
+     "en": "Intentionality",
+     "url": "https://plato.stanford.edu/entries/intentionality/",
+     "q": "사고와 언어가 무엇에 ‘관한’ 것이라는 사실은 어떻게 가능한가?"
+    },
+    {
+     "n": 92,
+     "ko": "마음에 관한 외재론",
+     "en": "Externalism About the Mind",
+     "url": "https://plato.stanford.edu/entries/content-externalism/",
+     "q": "의미와 심적 내용은 머릿속 상태만으로 결정되는가?"
+    },
+    {
+     "n": 93,
+     "ko": "심적 내용의 인과 이론",
+     "en": "Causal Theories of Mental Content",
+     "url": "https://plato.stanford.edu/entries/content-causal/",
+     "q": "세계와의 인과관계가 심적 표상의 내용을 결정할 수 있는가?"
+    },
+    {
+     "n": 94,
+     "ko": "좁은 내용",
+     "en": "Narrow Mental Content",
+     "url": "https://plato.stanford.edu/entries/content-narrow/",
+     "q": "환경이 달라도 공유할 수 있는 심적 내용이 있는가?"
+    },
+    {
+     "n": 95,
+     "ko": "비개념적 심적 내용",
+     "en": "Nonconceptual Mental Content",
+     "url": "https://plato.stanford.edu/entries/content-nonconceptual/",
+     "q": "개념을 갖추지 않고도 표상 내용을 가질 수 있는가?"
+    },
+    {
+     "n": 96,
+     "ko": "심적 내용의 목적론",
+     "en": "Teleological Theories of Mental Content",
+     "url": "https://plato.stanford.edu/entries/content-teleological/",
+     "q": "표상의 기능과 목적이 그 의미를 결정하는가?"
+    },
+    {
+     "n": 97,
+     "ko": "심적 표상",
+     "en": "Mental Representation",
+     "url": "https://plato.stanford.edu/entries/mental-representation/",
+     "q": "마음의 표상은 어떻게 세계를 나타내는가?"
+    },
+    {
+     "n": 98,
+     "ko": "현상적 지향성",
+     "en": "Phenomenal Intentionality",
+     "url": "https://plato.stanford.edu/entries/phenomenal-intentionality/",
+     "q": "의식적 경험이 지향적 내용을 성립시키는가?"
+    },
+    {
+     "n": 99,
+     "ko": "믿음",
+     "en": "Belief",
+     "url": "https://plato.stanford.edu/entries/belief/",
+     "q": "믿음을 갖는 것은 어떤 상태이며 문장·명제와 어떻게 연결되는가?"
+    },
+    {
+     "n": 100,
+     "ko": "마음의 계산 이론",
+     "en": "The Computational Theory of Mind",
+     "url": "https://plato.stanford.edu/entries/computational-mind/",
+     "q": "사고의 의미와 구조를 계산으로 설명할 수 있는가?"
+    },
+    {
+     "n": 101,
+     "ko": "연결주의",
+     "en": "Connectionism",
+     "url": "https://plato.stanford.edu/entries/connectionism/",
+     "q": "연결망 모형은 구조화된 언어와 사고를 설명할 수 있는가?"
+    },
+    {
+     "n": 102,
+     "ko": "마음의 모듈성",
+     "en": "Modularity of Mind",
+     "url": "https://plato.stanford.edu/entries/modularity-mind/",
+     "q": "언어를 처리하는 마음의 기능은 얼마나 독립되어 있는가?"
+    },
+    {
+     "n": 103,
+     "ko": "중국어 방 논증",
+     "en": "The Chinese Room Argument",
+     "url": "https://plato.stanford.edu/entries/chinese-room/",
+     "q": "기호를 규칙대로 처리하는 것만으로 의미 이해가 성립하는가?"
+    },
+    {
+     "n": 104,
+     "ko": "튜링 테스트",
+     "en": "The Turing Test",
+     "url": "https://plato.stanford.edu/entries/turing-test/",
+     "q": "언어적 대화 능력으로 기계의 사고 능력을 판정할 수 있는가?"
+    },
+    {
+     "n": 105,
+     "ko": "인공지능",
+     "en": "Artificial Intelligence",
+     "url": "https://plato.stanford.edu/entries/artificial-intelligence/",
+     "q": "기계의 추론·언어 수행은 지능과 이해를 구현하는가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 11,
+   "title": "존재론·허구·실재론",
+   "desc": "지시·술어·명제·허구·양상적 표현의 해석에 필요한 형이상학적 문제를 모았다.",
+   "entries": [
+    {
+     "n": 106,
+     "ko": "자연언어 존재론",
+     "en": "Natural Language Ontology",
+     "url": "https://plato.stanford.edu/entries/natural-language-ontology/",
+     "q": "자연언어의 문법과 의미는 어떤 존재론을 드러내는가?"
+    },
+    {
+     "n": 107,
+     "ko": "물질 표현의 형이상학",
+     "en": "The Metaphysics of Mass Expressions",
+     "url": "https://plato.stanford.edu/entries/metaphysics-massexpress/",
+     "q": "물질을 가리키는 표현은 어떤 종류의 존재자를 전제하는가?"
+    },
+    {
+     "n": 108,
+     "ko": "존재",
+     "en": "Existence",
+     "url": "https://plato.stanford.edu/entries/existence/",
+     "q": "‘존재한다’는 개별 대상의 속성을 말하는가?"
+    },
+    {
+     "n": 109,
+     "ko": "비존재 대상",
+     "en": "Nonexistent Objects",
+     "url": "https://plato.stanford.edu/entries/nonexistent-objects/",
+     "q": "존재하지 않는 것에 관해 의미 있게 말하고 생각할 수 있는가?"
+    },
+    {
+     "n": 110,
+     "ko": "허구적 대상",
+     "en": "Fictional Entities",
+     "url": "https://plato.stanford.edu/entries/fictional-entities/",
+     "q": "홈스 같은 허구적 대상은 존재하며 어떤 종류의 대상인가?"
+    },
+    {
+     "n": 111,
+     "ko": "허구",
+     "en": "Fiction",
+     "url": "https://plato.stanford.edu/entries/fiction/",
+     "q": "허구에 대한 발화의 진리와 해석은 어떻게 성립하는가?"
+    },
+    {
+     "n": 112,
+     "ko": "허구주의",
+     "en": "Fictionalism",
+     "url": "https://plato.stanford.edu/entries/fictionalism/",
+     "q": "어떤 담론을 참으로 믿지 않으면서 유용하게 사용할 수 있는가?"
+    },
+    {
+     "n": 113,
+     "ko": "양상 허구주의",
+     "en": "Modal Fictionalism",
+     "url": "https://plato.stanford.edu/entries/fictionalism-modal/",
+     "q": "가능세계 담론을 허구로 이해하면서 양상 주장을 설명할 수 있는가?"
+    },
+    {
+     "n": 114,
+     "ko": "추상적 대상",
+     "en": "Abstract Objects",
+     "url": "https://plato.stanford.edu/entries/abstract-objects/",
+     "q": "명제·유형 같은 추상적 대상은 구체적 대상과 어떻게 다른가?"
+    },
+    {
+     "n": 115,
+     "ko": "속성",
+     "en": "Properties",
+     "url": "https://plato.stanford.edu/entries/properties/",
+     "q": "술어가 적용되는 데 필요한 속성은 어떤 종류의 존재자인가?"
+    },
+    {
+     "n": 116,
+     "ko": "자연적 속성",
+     "en": "Natural Properties",
+     "url": "https://plato.stanford.edu/entries/natural-properties/",
+     "q": "일부 속성이 다른 속성보다 더 자연스럽다는 생각은 무엇을 설명하는가?"
+    },
+    {
+     "n": 117,
+     "ko": "관계",
+     "en": "Relations",
+     "url": "https://plato.stanford.edu/entries/relations/",
+     "q": "관계 표현에 대응하는 관계는 어떤 존재자인가?"
+    },
+    {
+     "n": 118,
+     "ko": "동일성",
+     "en": "Identity",
+     "url": "https://plato.stanford.edu/entries/identity/",
+     "q": "동일성 문장은 무엇을 주장하며 어떤 논리를 따르는가?"
+    },
+    {
+     "n": 119,
+     "ko": "상대적 동일성",
+     "en": "Relative Identity",
+     "url": "https://plato.stanford.edu/entries/identity-relative/",
+     "q": "동일성은 ‘같은 사람’, ‘같은 물질’처럼 종류에 상대적인가?"
+    },
+    {
+     "n": 120,
+     "ko": "가능세계",
+     "en": "Possible Worlds",
+     "url": "https://plato.stanford.edu/entries/possible-worlds/",
+     "q": "양상적 의미를 분석하는 가능세계는 무엇인가?"
+    },
+    {
+     "n": 121,
+     "ko": "불가능세계",
+     "en": "Impossible Worlds",
+     "url": "https://plato.stanford.edu/entries/impossible-worlds/",
+     "q": "불가능한 상황을 포함해야 의미 차이를 충분히 설명할 수 있는가?"
+    },
+    {
+     "n": 122,
+     "ko": "범주 오류",
+     "en": "Category Mistakes",
+     "url": "https://plato.stanford.edu/entries/category-mistakes/",
+     "q": "문법적으로 온전하지만 범주를 어긴 문장은 왜 이상한가?"
+    },
+    {
+     "n": 123,
+     "ko": "다수의 문제",
+     "en": "The Problem of the Many",
+     "url": "https://plato.stanford.edu/entries/problem-of-many/",
+     "q": "경계가 불확정한 대상에 대한 단칭 지시는 어떻게 가능한가?"
+    },
+    {
+     "n": 124,
+     "ko": "진리제조자",
+     "en": "Truthmakers",
+     "url": "https://plato.stanford.edu/entries/truthmakers/",
+     "q": "참인 문장을 참으로 만드는 세계의 요소는 무엇인가?"
+    },
+    {
+     "n": 125,
+     "ko": "실재론",
+     "en": "Realism",
+     "url": "https://plato.stanford.edu/entries/realism/",
+     "q": "언어·사고와 독립적인 실재를 인정한다는 것은 무엇인가?"
+    },
+    {
+     "n": 126,
+     "ko": "형이상학적 실재론에 대한 도전",
+     "en": "Challenges to Metaphysical Realism",
+     "url": "https://plato.stanford.edu/entries/realism-sem-challenge/",
+     "q": "언어의 사용·이해에 관한 논증은 실재론에 어떤 도전을 제기하는가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 12,
+   "title": "논리·추론·의미의 형식적 기초",
+   "desc": "언어철학에서 사용하거나 논쟁의 대상이 되는 논리적 기초를 선별했다. 논리학의 모든 분야를 수록한 것은 아니다.",
+   "entries": [
+    {
+     "n": 127,
+     "ko": "논리적 귀결",
+     "en": "Logical Consequence",
+     "url": "https://plato.stanford.edu/entries/logical-consequence/",
+     "q": "전제에서 결론이 논리적으로 따라 나온다는 것은 무엇인가?"
+    },
+    {
+     "n": 128,
+     "ko": "논리적 진리",
+     "en": "Logical Truth",
+     "url": "https://plato.stanford.edu/entries/logical-truth/",
+     "q": "내용과 무관하게 논리적으로 참이라는 것은 무엇인가?"
+    },
+    {
+     "n": 129,
+     "ko": "논리상항",
+     "en": "Logical Constants",
+     "url": "https://plato.stanford.edu/entries/logical-constants/",
+     "q": "어떤 표현이 논리상항에 해당하며 그 기준은 무엇인가?"
+    },
+    {
+     "n": 130,
+     "ko": "고전논리",
+     "en": "Classical Logic",
+     "url": "https://plato.stanford.edu/entries/logic-classical/",
+     "q": "고전논리는 문장의 진리와 타당성을 어떻게 체계화하는가?"
+    },
+    {
+     "n": 131,
+     "ko": "양상논리",
+     "en": "Modal Logic",
+     "url": "https://plato.stanford.edu/entries/logic-modal/",
+     "q": "가능성과 필연성을 포함하는 문장의 의미와 논리는 무엇인가?"
+    },
+    {
+     "n": 132,
+     "ko": "자유논리",
+     "en": "Free Logic",
+     "url": "https://plato.stanford.edu/entries/logic-free/",
+     "q": "이름이 지시 대상을 갖지 않을 수 있는 언어의 논리는 무엇인가?"
+    },
+    {
+     "n": 133,
+     "ko": "다치논리",
+     "en": "Many-Valued Logic",
+     "url": "https://plato.stanford.edu/entries/logic-manyvalued/",
+     "q": "참과 거짓 이외의 값을 인정하면 의미와 추론은 어떻게 달라지는가?"
+    },
+    {
+     "n": 134,
+     "ko": "퍼지논리",
+     "en": "Fuzzy Logic",
+     "url": "https://plato.stanford.edu/entries/logic-fuzzy/",
+     "q": "경계가 흐린 표현을 진리의 정도로 설명할 수 있는가?"
+    },
+    {
+     "n": 135,
+     "ko": "관련논리",
+     "en": "Relevance Logic",
+     "url": "https://plato.stanford.edu/entries/logic-relevance/",
+     "q": "전제와 결론 사이의 내용적 관련성을 논리에 반영해야 하는가?"
+    },
+    {
+     "n": 136,
+     "ko": "부분구조논리",
+     "en": "Substructural Logics",
+     "url": "https://plato.stanford.edu/entries/logic-substructural/",
+     "q": "일반적인 구조 규칙을 제한하면 의미와 추론은 어떻게 달라지는가?"
+    },
+    {
+     "n": 137,
+     "ko": "논리와 존재론",
+     "en": "Logic and Ontology",
+     "url": "https://plato.stanford.edu/entries/logic-ontology/",
+     "q": "언어와 논리의 형식화는 어떤 존재론적 가정을 포함하는가?"
+    },
+    {
+     "n": 138,
+     "ko": "피치의 인식 가능성 역설",
+     "en": "Fitch’s Paradox of Knowability",
+     "url": "https://plato.stanford.edu/entries/fitch-paradox/",
+     "q": "모든 참을 알 수 있다는 주장으로부터 왜 모든 참을 안다는 결론이 나오는가?"
+    },
+    {
+     "n": 139,
+     "ko": "스콜렘의 역설",
+     "en": "Skolem’s Paradox",
+     "url": "https://plato.stanford.edu/entries/paradox-skolem/",
+     "q": "서로 다른 모형에서 같은 수학적 표현의 해석이 어떻게 달라질 수 있는가?"
+    },
+    {
+     "n": 140,
+     "ko": "초일관논리",
+     "en": "Paraconsistent Logic",
+     "url": "https://plato.stanford.edu/entries/logic-paraconsistent/",
+     "q": "모순으로부터 모든 결론이 따라 나오는 것을 피할 수 있는가?"
+    },
+    {
+     "n": 141,
+     "ko": "참인 모순을 인정하는 입장",
+     "en": "Dialetheism",
+     "url": "https://plato.stanford.edu/entries/dialetheism/",
+     "q": "어떤 문장이 참이면서 거짓일 수 있는가?"
+    },
+    {
+     "n": 142,
+     "ko": "모형이론",
+     "en": "Model Theory",
+     "url": "https://plato.stanford.edu/entries/model-theory/",
+     "q": "형식언어의 해석·만족·진리를 모형으로 어떻게 분석하는가?"
+    },
+    {
+     "n": 143,
+     "ko": "대당사각형",
+     "en": "The Traditional Square of Opposition",
+     "url": "https://plato.stanford.edu/entries/square/",
+     "q": "전칭·특칭·긍정·부정 문장 사이의 관계는 무엇인가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 13,
+   "title": "지식·이해·해석·정보",
+   "desc": "지식 귀속의 의미, 증언과 이해, 번역·해석·과학 용어, 의미 있는 정보의 성립을 연결한다.",
+   "entries": [
+    {
+     "n": 144,
+     "ko": "인식적 맥락주의",
+     "en": "Epistemic Contextualism",
+     "url": "https://plato.stanford.edu/entries/contextualism-epistemology/",
+     "q": "‘안다’의 참 조건은 말을 하는 맥락에 따라 달라지는가?"
+    },
+    {
+     "n": 145,
+     "ko": "직접지와 기술지",
+     "en": "Knowledge by Acquaintance vs. Description",
+     "url": "https://plato.stanford.edu/entries/knowledge-acquaindescrip/",
+     "q": "대상을 직접 아는 것과 기술을 통해 아는 것은 어떻게 다른가?"
+    },
+    {
+     "n": 146,
+     "ko": "외재론과 자기 지식",
+     "en": "Externalism and Self-Knowledge",
+     "url": "https://plato.stanford.edu/entries/self-knowledge-externalism/",
+     "q": "내용이 환경에 의존해도 자신의 사고를 특별하게 알 수 있는가?"
+    },
+    {
+     "n": 147,
+     "ko": "회의주의와 내용 외재론",
+     "en": "Content Externalism and Skepticism",
+     "url": "https://plato.stanford.edu/entries/skepticism-content-externalism/",
+     "q": "내용 외재론은 외부세계 회의주의에 답할 수 있는가?"
+    },
+    {
+     "n": 148,
+     "ko": "증언의 인식론적 문제",
+     "en": "Epistemological Problems of Testimony",
+     "url": "https://plato.stanford.edu/entries/testimony-episprob/",
+     "q": "다른 사람의 말을 통해 지식을 얻는 조건은 무엇인가?"
+    },
+    {
+     "n": 149,
+     "ko": "이해",
+     "en": "Understanding",
+     "url": "https://plato.stanford.edu/entries/understanding/",
+     "q": "정보를 알고 말을 해석하는 것과 이해하는 것은 어떻게 다른가?"
+    },
+    {
+     "n": 150,
+     "ko": "상대주의",
+     "en": "Relativism",
+     "url": "https://plato.stanford.edu/entries/relativism/",
+     "q": "참·평가·개념은 관점이나 기준에 상대적일 수 있는가?"
+    },
+    {
+     "n": 151,
+     "ko": "과학 이론의 공약 불가능성",
+     "en": "The Incommensurability of Scientific Theories",
+     "url": "https://plato.stanford.edu/entries/incommensurability/",
+     "q": "서로 다른 과학 이론의 용어는 공통 언어로 번역 가능한가?"
+    },
+    {
+     "n": 152,
+     "ko": "정보",
+     "en": "Information",
+     "url": "https://plato.stanford.edu/entries/information/",
+     "q": "정보란 무엇이며 언어적 의미와 어떻게 연결되는가?"
+    },
+    {
+     "n": 153,
+     "ko": "정보의 의미론적 관점",
+     "en": "Semantic Conceptions of Information",
+     "url": "https://plato.stanford.edu/entries/information-semantic/",
+     "q": "의미 있는 정보는 진리·내용·데이터와 어떤 관계에 있는가?"
+    },
+    {
+     "n": 154,
+     "ko": "논리와 정보",
+     "en": "Logic and Information",
+     "url": "https://plato.stanford.edu/entries/logic-information/",
+     "q": "정보의 전달·갱신·추론을 논리적으로 어떻게 설명하는가?"
+    },
+    {
+     "n": 155,
+     "ko": "과학의 이론적 용어",
+     "en": "Theoretical Terms in Science",
+     "url": "https://plato.stanford.edu/entries/theoretical-terms-science/",
+     "q": "직접 관찰할 수 없는 것을 가리키는 과학 용어는 어떻게 의미를 갖는가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 14,
+   "title": "사회·윤리·법·종교에서의 언어",
+   "desc": "언어가 사회적 권력·규범·법·도덕·종교 안에서 작동하는 문제를 모았다. 각 응용 분야의 전체 문헌 목록은 아니다.",
+   "entries": [
+    {
+     "n": 156,
+     "ko": "페미니즘 언어철학",
+     "en": "Feminist Philosophy of Language",
+     "url": "https://plato.stanford.edu/entries/feminism-language/",
+     "q": "언어의 의미와 사용은 성별 권력관계와 어떻게 얽히는가?"
+    },
+    {
+     "n": 157,
+     "ko": "혐오표현",
+     "en": "Hate Speech",
+     "url": "https://plato.stanford.edu/entries/hate-speech/",
+     "q": "혐오표현은 무엇이며 어떤 방식으로 해를 가하는가?"
+    },
+    {
+     "n": 158,
+     "ko": "표현의 자유",
+     "en": "Freedom of Speech",
+     "url": "https://plato.stanford.edu/entries/freedom-speech/",
+     "q": "표현의 자유는 무엇으로 정당화되며 그 한계는 어디인가?"
+    },
+    {
+     "n": 159,
+     "ko": "거짓말과 기만의 정의",
+     "en": "The Definition of Lying and Deception",
+     "url": "https://plato.stanford.edu/entries/lying-definition/",
+     "q": "거짓말은 기만·오도와 어떻게 구별되는가?"
+    },
+    {
+     "n": 160,
+     "ko": "약속",
+     "en": "Promises",
+     "url": "https://plato.stanford.edu/entries/promises/",
+     "q": "말로 하는 약속은 어떻게 의무를 발생시키는가?"
+    },
+    {
+     "n": 161,
+     "ko": "집단적 지향성",
+     "en": "Collective Intentionality",
+     "url": "https://plato.stanford.edu/entries/collective-intentionality/",
+     "q": "‘우리’의 의도·믿음·수용은 개인의 태도와 어떻게 다른가?"
+    },
+    {
+     "n": 162,
+     "ko": "사회적 존재론",
+     "en": "Social Ontology",
+     "url": "https://plato.stanford.edu/entries/social-ontology/",
+     "q": "언어·선언·공동 수용은 사회적 사실의 성립에 어떤 역할을 하는가?"
+    },
+    {
+     "n": 163,
+     "ko": "사회규범",
+     "en": "Social Norms",
+     "url": "https://plato.stanford.edu/entries/social-norms/",
+     "q": "언어 사용을 포함한 사회적 행동의 규범은 어떻게 유지되는가?"
+    },
+    {
+     "n": 164,
+     "ko": "도덕적 인지주의와 비인지주의",
+     "en": "Moral Cognitivism vs. Non-Cognitivism",
+     "url": "https://plato.stanford.edu/entries/moral-cognitivism/",
+     "q": "도덕 문장은 사실을 서술하는가, 태도나 처방을 표현하는가?"
+    },
+    {
+     "n": 165,
+     "ko": "두꺼운 윤리 개념",
+     "en": "Thick Ethical Concepts",
+     "url": "https://plato.stanford.edu/entries/thick-ethical-concepts/",
+     "q": "‘잔인하다’ 같은 표현에서 서술과 평가를 분리할 수 있는가?"
+    },
+    {
+     "n": 166,
+     "ko": "법과 언어",
+     "en": "Law and Language",
+     "url": "https://plato.stanford.edu/entries/law-language/",
+     "q": "언어적 행위는 법을 만들고 법적 내용을 결정하는 데 어떻게 기여하는가?"
+    },
+    {
+     "n": 167,
+     "ko": "법 해석",
+     "en": "Legal Interpretation",
+     "url": "https://plato.stanford.edu/entries/legal-interpretation/",
+     "q": "법문의 의미와 법적 효력을 어떻게 해석해야 하는가?"
+    },
+    {
+     "n": 168,
+     "ko": "종교 언어",
+     "en": "Religious Language",
+     "url": "https://plato.stanford.edu/entries/religious-language/",
+     "q": "종교적 발화는 무엇을 뜻하며 사실·태도·비유 중 무엇을 표현하는가?"
+    }
+   ],
+   "tier": "접점"
+  },
+  {
+   "n": 15,
+   "title": "분석철학의 주요 사상가·전통",
+   "desc": "분석적 언어철학의 형성과 전개에 직접 연결되는 사상가와 전통이다. 인물 문서는 언어철학 이외의 철학도 다룬다.",
+   "entries": [
+    {
+     "n": 169,
+     "ko": "고틀로프 프레게",
+     "en": "Gottlob Frege",
+     "url": "https://plato.stanford.edu/entries/frege/",
+     "q": "뜻과 지시의 구분은 동일성·사고·의미를 어떻게 설명하는가?"
+    },
+    {
+     "n": 170,
+     "ko": "프레게의 논리학",
+     "en": "Frege’s Logic",
+     "url": "https://plato.stanford.edu/entries/frege-logic/",
+     "q": "프레게는 함수·논항 분석으로 언어의 논리적 구조를 어떻게 재구성했는가?"
+    },
+    {
+     "n": 171,
+     "ko": "버트런드 러셀",
+     "en": "Bertrand Russell",
+     "url": "https://plato.stanford.edu/entries/russell/",
+     "q": "러셀은 기술구와 논리적 분석으로 지시·존재 문제를 어떻게 다뤘는가?"
+    },
+    {
+     "n": 172,
+     "ko": "러셀의 논리적 원자론",
+     "en": "Russell’s Logical Atomism",
+     "url": "https://plato.stanford.edu/entries/logical-atomism/",
+     "q": "복잡한 명제는 원자적 명제와 세계의 사실로 분석되는가?"
+    },
+    {
+     "n": 173,
+     "ko": "논리적 구성",
+     "en": "Logical Constructions",
+     "url": "https://plato.stanford.edu/entries/logical-construction/",
+     "q": "어떤 대상을 말하는 표현을 더 기초적인 표현으로 재구성할 수 있는가?"
+    },
+    {
+     "n": 174,
+     "ko": "루트비히 비트겐슈타인",
+     "en": "Ludwig Wittgenstein",
+     "url": "https://plato.stanford.edu/entries/wittgenstein/",
+     "q": "언어의 의미와 철학적 문제에 대한 초기·후기 비트겐슈타인의 접근은 어떻게 다른가?"
+    },
+    {
+     "n": 175,
+     "ko": "비트겐슈타인의 논리적 원자론",
+     "en": "Wittgenstein’s Logical Atomism",
+     "url": "https://plato.stanford.edu/entries/wittgenstein-atomism/",
+     "q": "명제는 세계를 어떻게 그리며 말할 수 있는 것의 한계는 어디인가?"
+    },
+    {
+     "n": 176,
+     "ko": "루돌프 카르나프",
+     "en": "Rudolf Carnap",
+     "url": "https://plato.stanford.edu/entries/carnap/",
+     "q": "언어적 틀·의미론·논리적 재구성은 철학에 어떤 역할을 하는가?"
+    },
+    {
+     "n": 177,
+     "ko": "논리경험주의",
+     "en": "Logical Empiricism",
+     "url": "https://plato.stanford.edu/entries/logical-empiricism/",
+     "q": "의미와 경험·검증·논리적 분석은 어떻게 연결되는가?"
+    },
+    {
+     "n": 178,
+     "ko": "빈 학단",
+     "en": "Vienna Circle",
+     "url": "https://plato.stanford.edu/entries/vienna-circle/",
+     "q": "빈 학단은 언어 분석을 통해 철학과 과학을 어떻게 재정립하려 했는가?"
+    },
+    {
+     "n": 179,
+     "ko": "모리츠 슐리크",
+     "en": "Moritz Schlick",
+     "url": "https://plato.stanford.edu/entries/schlick/",
+     "q": "의미·검증·형식에 관한 슐리크의 견해는 무엇인가?"
+    },
+    {
+     "n": 180,
+     "ko": "A. J. 에이어",
+     "en": "Alfred Jules Ayer",
+     "url": "https://plato.stanford.edu/entries/ayer/",
+     "q": "검증 원리는 유의미한 문장과 형이상학을 어떻게 구분하려 하는가?"
+    },
+    {
+     "n": 181,
+     "ko": "W. V. O. 콰인",
+     "en": "Willard Van Orman Quine",
+     "url": "https://plato.stanford.edu/entries/quine/",
+     "q": "분석성 비판과 번역의 불확정성은 의미 이론을 어떻게 바꾸는가?"
+    },
+    {
+     "n": 182,
+     "ko": "도널드 데이비드슨",
+     "en": "Donald Davidson",
+     "url": "https://plato.stanford.edu/entries/davidson/",
+     "q": "진리 이론과 근본적 해석으로 의미 이해를 설명할 수 있는가?"
+    },
+    {
+     "n": 183,
+     "ko": "폴 그라이스",
+     "en": "Paul Grice",
+     "url": "https://plato.stanford.edu/entries/grice/",
+     "q": "화자의 의도와 협력적 추론은 의미·함축을 어떻게 설명하는가?"
+    },
+    {
+     "n": 184,
+     "ko": "J. L. 오스틴",
+     "en": "John Langshaw Austin",
+     "url": "https://plato.stanford.edu/entries/austin-jl/",
+     "q": "발화가 단순한 사실 서술을 넘어 행위가 된다는 것은 무엇인가?"
+    },
+    {
+     "n": 185,
+     "ko": "P. F. 스트로슨",
+     "en": "Peter Frederick Strawson",
+     "url": "https://plato.stanford.edu/entries/strawson/",
+     "q": "지시·전제·일상언어에 대한 스트로슨의 분석은 무엇인가?"
+    },
+    {
+     "n": 186,
+     "ko": "길버트 라일",
+     "en": "Gilbert Ryle",
+     "url": "https://plato.stanford.edu/entries/ryle/",
+     "q": "일상언어 분석과 범주 오류 진단은 철학적 혼동을 어떻게 해소하는가?"
+    },
+    {
+     "n": 187,
+     "ko": "데이비드 루이스",
+     "en": "David Lewis",
+     "url": "https://plato.stanford.edu/entries/david-lewis/",
+     "q": "관습·가능세계·자연적 속성은 의미와 해석에 어떻게 기여하는가?"
+    },
+    {
+     "n": 188,
+     "ko": "프랭크 램지",
+     "en": "Frank Ramsey",
+     "url": "https://plato.stanford.edu/entries/ramsey/",
+     "q": "램지의 진리·믿음·조건문 논의는 후대 이론과 어떻게 연결되는가?"
+    },
+    {
+     "n": 189,
+     "ko": "알프레트 타르스키",
+     "en": "Alfred Tarski",
+     "url": "https://plato.stanford.edu/entries/tarski/",
+     "q": "언어와 메타언어를 구별하면 진리·의미를 어떻게 정의할 수 있는가?"
+    },
+    {
+     "n": 190,
+     "ko": "아서 프라이어",
+     "en": "Arthur Prior",
+     "url": "https://plato.stanford.edu/entries/prior/",
+     "q": "시제를 논리 안에 포함하면 언어의 시간 표현을 어떻게 분석하는가?"
+    },
+    {
+     "n": 191,
+     "ko": "루스 바르칸 마커스",
+     "en": "Ruth Barcan Marcus",
+     "url": "https://plato.stanford.edu/entries/ruth-barcan-marcus/",
+     "q": "이름·양화·양상의 관계를 마커스는 어떻게 분석했는가?"
+    },
+    {
+     "n": 192,
+     "ko": "알론조 처치",
+     "en": "Alonzo Church",
+     "url": "https://plato.stanford.edu/entries/church/",
+     "q": "처치의 논리와 내포·외연 논의는 의미의 형식화에 무엇을 제공하는가?"
+    },
+    {
+     "n": 193,
+     "ko": "윌프리드 셀라스",
+     "en": "Wilfrid Sellars",
+     "url": "https://plato.stanford.edu/entries/sellars/",
+     "q": "의미·추론·규범적 역할은 셀라스의 철학에서 어떻게 연결되는가?"
+    },
+    {
+     "n": 194,
+     "ko": "넬슨 굿맨",
+     "en": "Nelson Goodman",
+     "url": "https://plato.stanford.edu/entries/goodman/",
+     "q": "기호와 지시 체계는 세계의 기술·구성과 어떻게 연결되는가?"
+    },
+    {
+     "n": 195,
+     "ko": "G. E. M. 앤스컴",
+     "en": "Gertrude Elizabeth Margaret Anscombe",
+     "url": "https://plato.stanford.edu/entries/anscombe/",
+     "q": "의도·행위·일인칭 표현에 대한 앤스컴의 분석은 무엇인가?"
+    },
+    {
+     "n": 196,
+     "ko": "수전 스테빙",
+     "en": "Susan Stebbing",
+     "url": "https://plato.stanford.edu/entries/stebbing/",
+     "q": "스테빙은 논리적·언어적 분석으로 사고의 혼동을 어떻게 진단했는가?"
+    },
+    {
+     "n": 197,
+     "ko": "에밀리 엘리자베스 콘스턴스 존스",
+     "en": "Emily Elizabeth Constance Jones",
+     "url": "https://plato.stanford.edu/entries/emily-elizabeth-constance-jones/",
+     "q": "존스는 의미와 지시를 통해 판단의 정보성을 어떻게 설명했는가?"
+    },
+    {
+     "n": 198,
+     "ko": "G. E. 무어",
+     "en": "George Edward Moore",
+     "url": "https://plato.stanford.edu/entries/moore/",
+     "q": "무어의 개념 분석과 상식 옹호는 분석철학의 방법에 어떻게 기여했는가?"
+    }
+   ],
+   "tier": "철학사"
+  },
+  {
+   "n": 16,
+   "title": "선행 논의·기호론·교차 전통",
+   "desc": "선행 논의와 기호론, 화행·상징·표상의 문제와 연결되는 교차 전통이다. 여기에 실린 모든 인물을 분석철학자로 분류한 것은 아니다.",
+   "entries": [
+    {
+     "n": 199,
+     "ko": "존 로크",
+     "en": "John Locke",
+     "url": "https://plato.stanford.edu/entries/locke/",
+     "q": "말은 관념을 어떻게 나타내며 언어의 오용은 왜 발생하는가?"
+    },
+    {
+     "n": 200,
+     "ko": "존 스튜어트 밀",
+     "en": "John Stuart Mill",
+     "url": "https://plato.stanford.edu/entries/mill/",
+     "q": "밀은 이름과 외연·함축적 의미의 관계를 어떻게 구별했는가?"
+    },
+    {
+     "n": 201,
+     "ko": "포르루아얄 논리학",
+     "en": "Port Royal Logic",
+     "url": "https://plato.stanford.edu/entries/port-royal-logic/",
+     "q": "관념·판단·추론의 분석은 언어의 의미와 어떻게 연결되는가?"
+    },
+    {
+     "n": 202,
+     "ko": "찰스 샌더스 퍼스",
+     "en": "Charles Sanders Peirce",
+     "url": "https://plato.stanford.edu/entries/peirce/",
+     "q": "퍼스의 실용주의·기호론은 의미와 탐구를 어떻게 연결하는가?"
+    },
+    {
+     "n": 203,
+     "ko": "퍼스의 기호 이론",
+     "en": "Peirce’s Theory of Signs",
+     "url": "https://plato.stanford.edu/entries/peirce-semiotics/",
+     "q": "기호·대상·해석항의 관계는 의미를 어떻게 성립시키는가?"
+    },
+    {
+     "n": 204,
+     "ko": "퍼스의 논리학",
+     "en": "Peirce’s Deductive Logic",
+     "url": "https://plato.stanford.edu/entries/peirce-logic/",
+     "q": "퍼스의 관계·양화·기호 논리는 어떤 분석을 가능하게 하는가?"
+    },
+    {
+     "n": 205,
+     "ko": "굿맨의 미학",
+     "en": "Goodman’s Aesthetics",
+     "url": "https://plato.stanford.edu/entries/goodman-aesthetics/",
+     "q": "그림·기호·예술작품은 어떻게 지시하고 상징하는가?"
+    },
+    {
+     "n": 206,
+     "ko": "아돌프 라이나흐",
+     "en": "Adolf Reinach",
+     "url": "https://plato.stanford.edu/entries/reinach/",
+     "q": "약속과 같은 사회적 행위는 어떤 구조와 효력을 갖는가?"
+    },
+    {
+     "n": 207,
+     "ko": "리처드 로티",
+     "en": "Richard Rorty",
+     "url": "https://plato.stanford.edu/entries/rorty/",
+     "q": "언어를 세계의 표상으로 보는 관점에 로티는 어떻게 도전하는가?"
+    }
+   ],
+   "tier": "철학사"
+  }
+ ],
+ "issues": [
+  {
+   "name": "의미론과 메타의미론",
+   "url": "https://plato.stanford.edu/entries/meaning/#TwoKindTheoMean",
+   "q": "표현의 의미를 제시하는 일과 그 의미가 성립하는 이유를 설명하는 일은 어떻게 다른가?",
+   "loc": "Theories of Meaning, §1"
+  },
+  {
+   "name": "의미론·화용론의 경계",
+   "url": "https://plato.stanford.edu/entries/pragmatics/#BordDispLiteMiniContOthe",
+   "q": "문자적 의미와 맥락의 기여는 어디서 나뉘는가?",
+   "loc": "Pragmatics, §4.4"
+  },
+  {
+   "name": "프레게의 인지적 가치 문제",
+   "url": "https://plato.stanford.edu/entries/names/#CognSignIden",
+   "q": "‘샛별은 샛별이다’와 ‘샛별은 개밥바라기이다’는 왜 정보성이 다른가?",
+   "loc": "Names, §2.2"
+  },
+  {
+   "name": "빈 이름과 부정 존재문",
+   "url": "https://plato.stanford.edu/entries/names/#EmptNameNegaExis",
+   "q": "대상이 없는 이름을 사용해 ‘페가수스는 존재하지 않는다’고 어떻게 말하는가?",
+   "loc": "Names, §2.9"
+  },
+  {
+   "name": "믿음 보고에서의 대입 실패",
+   "url": "https://plato.stanford.edu/entries/prop-attitude-reports/#FrePuz",
+   "q": "공동 지시 표현을 바꾸면 믿음 보고의 참·거짓이 왜 보존되지 않는가?",
+   "loc": "Propositional Attitude Reports, §1"
+  },
+  {
+   "name": "크립키의 믿음 퍼즐",
+   "url": "https://plato.stanford.edu/entries/prop-attitude-reports/#TwoFurPuzKriPuzRicPuz",
+   "q": "서로 다른 언어·이름으로 형성한 믿음을 어떻게 일관되게 보고하는가?",
+   "loc": "Propositional Attitude Reports, §8"
+  },
+  {
+   "name": "기술구의 지시적·귀속적 사용",
+   "url": "https://plato.stanford.edu/entries/descriptions/#DonDisArgMis",
+   "q": "잘못된 기술을 사용하면서도 특정 대상을 가리킬 수 있는가?",
+   "loc": "Descriptions, §5.2"
+  },
+  {
+   "name": "불완전한 기술구",
+   "url": "https://plato.stanford.edu/entries/descriptions/#ArgInc",
+   "q": "‘그 탁자’처럼 유일성을 보장하지 않는 기술구는 어떻게 해석되는가?",
+   "loc": "Descriptions, §5.3"
+  },
+  {
+   "name": "후험적 필연성",
+   "url": "https://plato.stanford.edu/entries/rigid-designators/#NecPos",
+   "q": "경험으로 알아낸 동일성이 어떻게 필연적일 수 있는가?",
+   "loc": "Rigid Designators, §3.1"
+  },
+  {
+   "name": "선험적 우연성",
+   "url": "https://plato.stanford.edu/entries/rigid-designators/#ConPri",
+   "q": "경험에 의존하지 않고 알면서도 달리 될 수 있는 진리가 있는가?",
+   "loc": "Rigid Designators, §3.2"
+  },
+  {
+   "name": "쌍둥이 지구와 사회적 외재론",
+   "url": "https://plato.stanford.edu/entries/content-externalism/#ArguForContExte",
+   "q": "동일한 내적 상태를 가진 두 사람의 단어와 사고가 서로 다른 내용을 가질 수 있는가?",
+   "loc": "Externalism About the Mind, §3.1"
+  },
+  {
+   "name": "규칙 따르기의 회의적 역설",
+   "url": "https://plato.stanford.edu/entries/rule-following/#ScepArgu",
+   "q": "내가 지금까지 더하기를 뜻했다는 것을 어떤 사실이 결정하는가?",
+   "loc": "Rule-Following and Intentionality, §2"
+  },
+  {
+   "name": "번역의 불확정성",
+   "url": "https://plato.stanford.edu/entries/quine/#IndeTran",
+   "q": "모든 언어적 증거와 양립하는 서로 다른 번역이 가능한가?",
+   "loc": "Willard Van Orman Quine, §6.2"
+  },
+  {
+   "name": "근본적 해석",
+   "url": "https://plato.stanford.edu/entries/davidson/#RadiInte",
+   "q": "상대의 언어와 믿음을 미리 모른 채 발화를 어떻게 해석할 수 있는가?",
+   "loc": "Donald Davidson, §3.3"
+  },
+  {
+   "name": "자비의 원리",
+   "url": "https://plato.stanford.edu/entries/meaning/#TrutMaxiPrinChar",
+   "q": "화자를 대체로 합리적이고 옳다고 해석해야 하는 이유는 무엇인가?",
+   "loc": "Theories of Meaning, §3.5"
+  },
+  {
+   "name": "추론주의 의미론",
+   "url": "https://plato.stanford.edu/entries/meaning/#InfeSema",
+   "q": "단어의 뜻을 그 단어가 참여하는 추론으로 설명할 수 있는가?",
+   "loc": "Theories of Meaning, §2.2.3"
+  },
+  {
+   "name": "지시 자성",
+   "url": "https://plato.stanford.edu/entries/meaning/#RefeMagn",
+   "q": "어떤 대상·속성은 다른 것보다 표현의 지시체가 되기에 더 적합한가?",
+   "loc": "Theories of Meaning, §3.6"
+  },
+  {
+   "name": "검증주의와 의미 기준",
+   "url": "https://plato.stanford.edu/entries/religious-language/#AyerVeri",
+   "q": "검증할 수 없는 문장은 어떤 의미에서 무의미하다고 주장되는가?",
+   "loc": "Religious Language, §2.1"
+  },
+  {
+   "name": "의미 이해와 반실재론",
+   "url": "https://plato.stanford.edu/entries/realism-sem-challenge/#LanUseUnd",
+   "q": "의미를 이해하는 능력은 사용에서 드러나야 하며, 이것이 실재론을 제약하는가?",
+   "loc": "Challenges to Metaphysical Realism, §3.1"
+  },
+  {
+   "name": "지시의 인과적 기초",
+   "url": "https://plato.stanford.edu/entries/rigid-designators/#CauGro",
+   "q": "이름의 사용이 과거의 명명·전달과 연결된다는 사실은 지시를 어떻게 설명하는가?",
+   "loc": "Rigid Designators, §2.2.2"
+  },
+  {
+   "name": "캐릭터와 내용",
+   "url": "https://plato.stanford.edu/entries/indexicals/#Char",
+   "q": "‘나’의 일정한 언어적 의미와 맥락마다 바뀌는 내용은 어떻게 구별되는가?",
+   "loc": "Indexicals, §3.4"
+  },
+  {
+   "name": "지시사의 지시 고정",
+   "url": "https://plato.stanford.edu/entries/indexicals/#RefeFixiContFixiForTrueDemo",
+   "q": "‘저것’의 대상은 몸짓·의도·주의 가운데 무엇이 결정하는가?",
+   "loc": "Indexicals, §1.4"
+  },
+  {
+   "name": "자동응답기 사례",
+   "url": "https://plato.stanford.edu/entries/indexicals/#AnswMachCase",
+   "q": "녹음된 ‘나는 지금 여기 없다’의 ‘지금’과 ‘여기’는 어느 맥락을 따르는가?",
+   "loc": "Indexicals, §4.4"
+  },
+  {
+   "name": "숨은 지표사와 표현되지 않은 구성요소",
+   "url": "https://plato.stanford.edu/entries/indexicals/#StriContInvaHiddIndeInvaUnarCons",
+   "q": "문장에 드러나지 않은 맥락 정보는 통사구조에 숨어 있는가?",
+   "loc": "Indexicals, §2.2"
+  },
+  {
+   "name": "언어의 생산성과 합성성",
+   "url": "https://plato.stanford.edu/entries/compositionality/#EmpArg",
+   "q": "처음 듣는 문장도 이해할 수 있다는 사실은 합성성을 뒷받침하는가?",
+   "loc": "Compositionality, §3.1"
+  },
+  {
+   "name": "합성성의 반례",
+   "url": "https://plato.stanford.edu/entries/compositionality/#HowComAllFai",
+   "q": "관용구·맥락 의존적 표현 등은 합성성의 진짜 반례인가?",
+   "loc": "Compositionality, §4.2"
+  },
+  {
+   "name": "당나귀 문장",
+   "url": "https://plato.stanford.edu/entries/anaphora/#HowManyReadDoDonkSentHave",
+   "q": "‘당나귀를 가진 농부는 그것을 때린다’에서 ‘그것’은 무엇에 의해 해석되는가?",
+   "loc": "Anaphora, §4"
+  },
+  {
+   "name": "전제 투사 문제",
+   "url": "https://plato.stanford.edu/entries/presupposition/#Proj",
+   "q": "복합문 안에 들어간 표현의 전제가 전체 문장의 전제로 언제 남는가?",
+   "loc": "Presupposition, §1.2"
+  },
+  {
+   "name": "전제 수용",
+   "url": "https://plato.stanford.edu/entries/presupposition/#Acco",
+   "q": "처음 듣는 정보를 이미 공유된 전제처럼 대화에 받아들이는 것은 어떻게 가능한가?",
+   "loc": "Presupposition, §5"
+  },
+  {
+   "name": "공통 기반의 규범성",
+   "url": "https://plato.stanford.edu/entries/common-ground-pragmatics/#NormView",
+   "q": "공통 기반은 실제 공유 믿음인가, 대화에서 따라야 할 공적 약속인가?",
+   "loc": "Common Ground in Pragmatics, §4"
+  },
+  {
+   "name": "화자 의미와 의도",
+   "url": "https://plato.stanford.edu/entries/meaning/#GricProg",
+   "q": "청자가 알아차리기를 바라는 화자의 의도로 의미 전달을 설명할 수 있는가?",
+   "loc": "Theories of Meaning, §3.2"
+  },
+  {
+   "name": "협력 원리와 대화 함축",
+   "url": "https://plato.stanford.edu/entries/implicature/#GricTheo",
+   "q": "화자가 협력한다는 가정으로 말하지 않은 뜻을 어떻게 추론하는가?",
+   "loc": "Implicature, §6"
+  },
+  {
+   "name": "척도 함축",
+   "url": "https://plato.stanford.edu/entries/implicature/#CommFormConvImpl",
+   "q": "‘일부’가 문자적으로는 ‘모두’를 배제하지 않아도 왜 흔히 ‘전부는 아님’을 암시하는가?",
+   "loc": "Implicature, §4"
+  },
+  {
+   "name": "관련성 이론",
+   "url": "https://plato.stanford.edu/entries/implicature/#ReleTheo",
+   "q": "해석에 드는 노력과 인지적 효과로 의사소통을 설명할 수 있는가?",
+   "loc": "Implicature, §12"
+  },
+  {
+   "name": "명시적 내용의 확충",
+   "url": "https://plato.stanford.edu/entries/implicature/#ExplImpl",
+   "q": "문자적 의미에 무엇을 보충해야 화자가 명시적으로 전달한 내용이 되는가?",
+   "loc": "Implicature, §13"
+  },
+  {
+   "name": "단언의 규범",
+   "url": "https://plato.stanford.edu/entries/assertion/#WhicNormAsse",
+   "q": "단언하려면 참이어야 하는가, 믿어야 하는가, 정당화되거나 알아야 하는가?",
+   "loc": "Assertion, §5.1.4"
+  },
+  {
+   "name": "맥락주의와 의미 최소주의",
+   "url": "https://plato.stanford.edu/entries/word-meaning/#ConMinLex",
+   "q": "단어·문장의 의미는 맥락 없이 어느 정도 완결되는가?",
+   "loc": "Word Meaning, §3.5"
+  },
+  {
+   "name": "모호성·중의성·동음이의·다의성",
+   "url": "https://plato.stanford.edu/entries/word-meaning/#VagAmbHomPolWor",
+   "q": "서로 다른 종류의 의미 불확정성을 어떻게 구별하는가?",
+   "loc": "Word Meaning, §3.6"
+  },
+  {
+   "name": "언어 상대성과 사피어–워프 가설",
+   "url": "https://plato.stanford.edu/entries/linguistics/whorfianism.html",
+   "q": "사용하는 언어가 사고에 영향을 준다는 주장을 어떻게 검증 가능한 형태로 만드는가?",
+   "loc": "Whorfianism, 보충 문서"
+  },
+  {
+   "name": "언어 습득과 학습 가능성",
+   "url": "https://plato.stanford.edu/entries/linguistics/#LanAcq",
+   "q": "아이에게 주어진 자료만으로 언어 지식을 학습할 수 있는가?",
+   "loc": "Philosophy of Linguistics, §4"
+  },
+  {
+   "name": "개념공학·개선적 분석",
+   "url": "https://plato.stanford.edu/entries/feminism-language/#AmeProConEng",
+   "q": "우리가 실제 사용하는 개념을 기술하는 대신 더 나은 개념으로 바꿔야 하는가?",
+   "loc": "Feminist Philosophy of Language, §2.4"
+  },
+  {
+   "name": "젠더 용어와 개념",
+   "url": "https://plato.stanford.edu/entries/feminism-language/#MeaGenTerCon",
+   "q": "젠더 용어의 뜻과 지시를 어떤 목적·기준에 따라 분석해야 하는가?",
+   "loc": "Feminist Philosophy of Language, §2.3"
+  },
+  {
+   "name": "화행과 침묵화",
+   "url": "https://plato.stanford.edu/entries/feminism-language/#FemSpeActThe",
+   "q": "권력관계는 특정 발화가 의도한 화행으로 성립하는 것을 막을 수 있는가?",
+   "loc": "Feminist Philosophy of Language, §2.2"
+  },
+  {
+   "name": "해석학적 부정의",
+   "url": "https://plato.stanford.edu/entries/feminism-language/#HerInj",
+   "q": "공유된 해석 자원의 결핍은 경험의 이해·전달을 어떻게 가로막는가?",
+   "loc": "Feminist Philosophy of Language, §2.5"
+  },
+  {
+   "name": "총칭과 고정관념",
+   "url": "https://plato.stanford.edu/entries/generics/#GeneSterPrej",
+   "q": "예외를 허용하는 집단 일반화는 편견을 어떻게 전달·강화하는가?",
+   "loc": "Generic Generalizations, §5.1"
+  },
+  {
+   "name": "프레게–기치 문제",
+   "url": "https://plato.stanford.edu/entries/moral-cognitivism/#EmbeProb",
+   "q": "도덕 문장이 태도 표현이라면 조건문 등에 삽입될 때의 의미와 타당한 추론을 어떻게 설명하는가?",
+   "loc": "Moral Cognitivism vs. Non-Cognitivism, §4.1"
+  },
+  {
+   "name": "중국어 방의 통사론·의미론 문제",
+   "url": "https://plato.stanford.edu/entries/chinese-room/#SyntSema",
+   "q": "형식적 기호 조작은 의미 이해를 성립시키기에 충분한가?",
+   "loc": "The Chinese Room Argument, §5.1"
+  },
+  {
+   "name": "허구적 이름과 허구 밖의 발화",
+   "url": "https://plato.stanford.edu/entries/fictional-entities/#MetaSentFictOper",
+   "q": "‘홈스는 허구적 인물이다’ 같은 문장은 무엇을 가리켜 참이 되는가?",
+   "loc": "Fictional Entities, §2.1.2"
+  },
+  {
+   "name": "거짓말쟁이 역설의 재발(revenge) 문제",
+   "url": "https://plato.stanford.edu/entries/liar-paradox/#ExprPoweReve",
+   "q": "역설의 해결책을 표현하는 더 강한 언어에서 역설이 다시 생기는가?",
+   "loc": "Liar Paradox, §4.1.3"
+  },
+  {
+   "name": "정도적 진리와 모호성",
+   "url": "https://plato.stanford.edu/entries/vagueness/#ManValLog",
+   "q": "경계 사례를 중간 진리값으로 처리하면 모호성 문제가 해결되는가?",
+   "loc": "Vagueness, §4"
+  },
+  {
+   "name": "초평가주의",
+   "url": "https://plato.stanford.edu/entries/vagueness/#Sup",
+   "q": "여러 정밀화에서 모두 참인 문장을 참으로 보는 방식은 무엇을 설명하는가?",
+   "loc": "Vagueness, §5"
+  },
+  {
+   "name": "존재론적 모호성",
+   "url": "https://plato.stanford.edu/entries/vagueness/#AllVagLin",
+   "q": "모호한 것은 언어뿐인가, 세계 자체도 모호할 수 있는가?",
+   "loc": "Vagueness, §9"
+  },
+  {
+   "name": "실질함축 분석의 문제",
+   "url": "https://plato.stanford.edu/entries/conditionals/#ArgAgaTruFun",
+   "q": "전건이 거짓이거나 후건이 참이면 ‘만약’ 문장은 항상 참인가?",
+   "loc": "Indicative Conditionals, §2.3"
+  },
+  {
+   "name": "조건문과 조건부 확률",
+   "url": "https://plato.stanford.edu/entries/conditionals/#ConBelConPro",
+   "q": "‘P이면 Q’를 믿는 정도는 P가 주어졌을 때 Q의 확률과 같은가?",
+   "loc": "Indicative Conditionals, §3.1"
+  },
+  {
+   "name": "조건문의 삽입·복합 문제",
+   "url": "https://plato.stanford.edu/entries/conditionals/#ComConProForHooArr",
+   "q": "조건문이 다른 조건문이나 연결사 안에 들어가면 어떻게 해석되는가?",
+   "loc": "Indicative Conditionals, §2.5"
+  },
+  {
+   "name": "굿맨의 반사실 조건문 문제",
+   "url": "https://plato.stanford.edu/entries/counterfactuals/#GoodProb",
+   "q": "반사실 상황에서 어떤 배경 사실을 유지해야 하는가?",
+   "loc": "Counterfactuals, §3.1"
+  },
+  {
+   "name": "소벨 연쇄",
+   "url": "https://plato.stanford.edu/entries/counterfactuals/#SobeSequ",
+   "q": "조건을 더 구체화할수록 반사실 조건문의 결론이 번갈아 바뀌는 것은 왜 가능한가?",
+   "loc": "Counterfactuals, §3.2"
+  },
+  {
+   "name": "불가능 전건의 조건문",
+   "url": "https://plato.stanford.edu/entries/counterfactuals/#CounPoss",
+   "q": "전건이 불가능한 반사실 조건문도 비자명한 참·거짓을 갖는가?",
+   "loc": "Counterfactuals, §7.2"
+  },
+  {
+   "name": "퍼트넘의 모형이론적 도전",
+   "url": "https://plato.stanford.edu/entries/realism-sem-challenge/#ModRea",
+   "q": "하나의 참인 이론과 양립하는 여러 해석 중 무엇이 의도된 지시를 결정하는가?",
+   "loc": "Challenges to Metaphysical Realism, §3.4"
+  },
+  {
+   "name": "어휘적 능력과 의미의 기초",
+   "url": "https://plato.stanford.edu/entries/word-meaning/#GroLexCom",
+   "q": "단어를 유능하게 사용하는 능력은 어떤 지식과 실천에 기초하는가?",
+   "loc": "Word Meaning, §3.2"
+  }
+ ],
+ "paths": [
+  {
+   "name": "의미와 지시의 기본 이론",
+   "route": "의미 이론 → 지시 → 이름·기술구 → 지표사 → 명제 태도 보고."
+  },
+  {
+   "name": "실제 발화와 대화",
+   "route": "화용론 → 화행·단언 → 함축·전제 → 공통 기반 → 은유."
+  },
+  {
+   "name": "의미의 기초를 둘러싼 논쟁",
+   "route": "의미 전체론·규범성 → 규칙 따르기·사적 언어 → 외재론 → 콰인·데이비드슨."
+  },
+  {
+   "name": "형식적 분석",
+   "route": "합성성 → 논리적 형식·양화 → 몽태규 의미론 → 동적 의미론·담화표상이론 → 조건문."
+  },
+  {
+   "name": "사회적·응용적 문제",
+   "route": "페미니즘 언어철학 → 혐오표현·거짓말 → 법과 언어·도덕적 인지주의."
+  }
+ ]
+}

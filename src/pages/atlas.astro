@@ -1,0 +1,132 @@
+---
+import Base from '../layouts/Base.astro';
+import { ATLAS, SETS } from '../data/atlas.js';
+
+const lands = ATLAS.filter((a) => SETS[a.id]);
+const total = lands.reduce((s, a) => s + SETS[a.id].categories.reduce((t, c) => t + c.entries.length, 0), 0);
+const count = (id) => SETS[id].categories.reduce((t, c) => t + c.entries.length, 0);
+const mapData = JSON.stringify({ regions: ATLAS, hub: 'ethics', start: 'library' }).replace(/</g, '\\u003c');
+const tierClass = (t) => (t === '핵심' ? 'core' : t.startsWith('철학사') ? 'hist' : 'near');
+---
+<Base title="SEP 지도 · 철학 용사의 모험 일지" description="스탠퍼드 철학 백과사전(SEP) 문서 1,326개를 형이상학·인식론·윤리학·언어철학·심리철학 다섯 대륙으로 나눈 탐험 지도.">
+<section id="map" class="band">
+  <div class="in">
+    <div class="lead">
+      <h1>SEP 지도</h1>
+      <p>스탠퍼드 철학 백과사전의 문서 {total.toLocaleString()}개를 다섯 대륙으로 나눈 지도. 대륙을 고르면 범주별 마을과 문서 목록이 열리고, 읽은 문서에 표시하면 탐험률이 올라갑니다.</p>
+    </div>
+    <div class="grid">
+      <div>
+        <div class="win mapwin">
+          <div class="mapwrap">
+            <canvas id="world" width="320" height="180" role="img" aria-label="형이상학, 인식론, 윤리학, 언어철학, 심리철학 대륙과 SEP 대도서관이 있는 픽셀 아트 지도"></canvas>
+            <canvas id="pc" width="12" height="14" aria-hidden="true"></canvas>
+            {ATLAS.map((r) => (
+              <button class="lab" type="button" data-r={r.id} style={`left:${(r.lm[0] / 320) * 100}%;top:${(r.lab / 180) * 100}%`}>{r.name}<small>{r.place}</small></button>
+            ))}
+          </div>
+        </div>
+        <div class="win msg" aria-live="polite"><p id="msg">대도서관 앞. 어느 대륙의 서고로 갈까?</p><span class="more blink" aria-hidden="true">▼</span></div>
+      </div>
+      <aside class="win cmd" aria-label="대륙 선택">
+        <div class="stat">
+          <canvas data-pc width="12" height="14" aria-hidden="true"></canvas>
+          <div><b>탐험률 <span data-prog="all" data-total={total}>0%</span></b><span><span data-read="all">0</span> / {total.toLocaleString()}권 읽음</span></div>
+          <div class="exp"><i data-bar="all" style="width:0%"></i></div>
+        </div>
+        <ul class="menu" id="menu">
+          {ATLAS.map((r) => (
+            <li><button type="button" data-r={r.id}>
+              <span><i class="pip" style={`background:${r.color}`}></i>{r.name}</span>
+              <small>{r.place}</small>
+              <em>{SETS[r.id] ? <><span data-read={r.id}>0</span>/{count(r.id)}</> : '현황'}</em>
+            </button></li>
+          ))}
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="region" class="band">
+  <div class="in win big" data-panel="library" hidden>
+    <header>
+      <p class="where"><i class="pip" style="background:#ff6b8b"></i>탐험 현황 · 다섯 대륙 {total.toLocaleString()}권</p>
+      <h2>SEP 대도서관</h2>
+      <p>{ATLAS.at(-1).desc}</p>
+    </header>
+    <div class="atlas-stats">
+      {lands.map((a) => (
+        <a class="bar" href={`#${a.id}`}><span>{a.name}</span><div class="track"><i data-bar={a.id} style={`width:0%;background-color:${a.color}`}></i></div><em><span data-prog={a.id} data-total={count(a.id)}>0%</span></em></a>
+      ))}
+    </div>
+    <label class="search" for="q">문서 찾기
+      <input id="q" type="search" placeholder="한국어나 영어로 검색. 예: 게티어, Gettier, 의식" autocomplete="off">
+    </label>
+    <ol id="results" class="entries" aria-live="polite"></ol>
+    <p class="note">읽음 표시는 이 브라우저에만 저장됩니다. 분류와 한국어 주제명은 독서를 위한 편집이며 SEP의 공식 분류가 아닙니다.</p>
+  </div>
+
+  {lands.map((a) => {
+    const d = SETS[a.id];
+    return (
+      <div class="in win big" data-panel={a.id} hidden>
+        <header>
+          <p class="where"><i class="pip" style={`background:${a.color}`}></i>{a.place} · 문서 {count(a.id)}개 · 마을 {d.categories.length}곳{d.issues.length > 0 && ` · 숨은 장소 ${d.issues.length}곳`} · 확인일 {d.checked}</p>
+          <h2>{a.name}</h2>
+          <p>{a.desc}</p>
+        </header>
+        <div class="landprog"><span>탐험률</span><div class="track"><i data-bar={a.id} style={`width:0%;background-color:${a.color}`}></i></div><em><span data-read={a.id}>0</span>/{count(a.id)}</em></div>
+        {d.paths.length > 0 && (
+          <div class="paths">
+            <h3>추천 탐험로</h3>
+            <ul>{d.paths.map((p) => <li><b>{p.name}</b> {p.route}</li>)}</ul>
+          </div>
+        )}
+        <div class="towns">
+          {d.categories.map((c) => (
+            <details class="town" data-town={`${a.id}:${c.n}`}>
+              <summary>
+                <span class={`tier ${tierClass(c.tier)}`}>{c.tier}</span>
+                <strong>{c.n}. {c.title}</strong>
+                <em><span data-read={`${a.id}:${c.n}`}>0</span>/{c.entries.length}</em>
+              </summary>
+              <p class="tdesc">{c.desc}</p>
+              <ol class="entries">
+                {c.entries.map((e) => (
+                  <li data-e={`${a.id}:${e.n}`}>
+                    <input type="checkbox" id={`r-${a.id}-${e.n}`} aria-label={`${e.ko} 읽음`}>
+                    <div>
+                      <label for={`r-${a.id}-${e.n}`}><span class="no">{e.n}</span>{e.ko}</label>
+                      <a href={e.url} target="_blank" rel="noopener">{e.en}</a>
+                      {e.q && <p>{e.q}</p>}
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </details>
+          ))}
+          {d.issues.length > 0 && (
+            <details class="town hidden-place">
+              <summary><span class="tier hist">숨은 장소</span><strong>세부 쟁점 {d.issues.length}곳</strong><em>문서 속 절</em></summary>
+              <p class="tdesc">독립 문서 제목만으로는 찾기 어려운 논쟁·사례를 해당 문서의 절로 바로 연결합니다.</p>
+              <ol class="entries issues">
+                {d.issues.map((x) => (
+                  <li><div>
+                    <a href={x.url} target="_blank" rel="noopener"><b>{x.name}</b></a>
+                    <small>{x.loc}</small>
+                    {x.q && <p>{x.q}</p>}
+                  </div></li>
+                ))}
+              </ol>
+            </details>
+          )}
+        </div>
+      </div>
+    );
+  })}
+</section>
+
+<script type="application/json" id="map-data" set:html={mapData}></script>
+<script>import '../scripts/world.js'; import '../scripts/atlas.js';</script>
+</Base>

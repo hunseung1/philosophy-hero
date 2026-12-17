@@ -1,0 +1,126 @@
+---
+import Base from '../layouts/Base.astro';
+import { REGIONS } from '../data/regions.js';
+import { getPosts, fmt } from '../data/posts.js';
+
+const posts = await getPosts();
+const byR = Object.fromEntries(REGIONS.map((r) => [r.id, posts.filter((p) => p.region === r.id)]));
+const lv = posts.length;
+const first = posts.at(-1)?.data.date;
+const days = first ? Math.round((Date.now() - first.getTime()) / 864e5) + 1 : 0;
+const max = Math.max(1, ...REGIONS.map((r) => byR[r.id].length));
+const mapData = JSON.stringify({ regions: REGIONS, hub: 'ethics', start: 'domain' }).replace(/</g, '\\u003c');
+---
+<Base>
+<section id="map" class="band">
+  <div class="in">
+    <div class="lead">
+      <h1>철학 용사의 모험 일지</h1>
+      <p>공부한 땅마다 쓴 글을 묻어 두는 곳. 지도에서 지역을 고르면 용사가 그곳으로 걸어가고, 그 땅에서 남긴 기록이 열립니다.</p>
+    </div>
+    <div class="grid">
+      <div>
+        <div class="win mapwin">
+          <div class="mapwrap">
+            <canvas id="world" width="320" height="180" role="img" aria-label="형이상학, 인식론, 윤리학, 논리학, 미학 지역과 나의 영지가 있는 픽셀 아트 월드맵"></canvas>
+            <canvas id="pc" width="12" height="14" aria-hidden="true"></canvas>
+            {REGIONS.map((r) => (
+              <button class="lab" type="button" data-r={r.id} style={`left:${(r.lm[0] / 320) * 100}%;top:${(r.lab / 180) * 100}%`}>
+                {r.name}<small>{r.place}</small>
+              </button>
+            ))}
+          </div>
+        </div>
+        <div class="win msg" aria-live="polite"><p id="msg">용사는 자신의 영지에서 길을 나선다.</p><span class="more blink" aria-hidden="true">▼</span></div>
+      </div>
+      <aside class="win cmd" aria-label="지역 선택">
+        <div class="stat">
+          <canvas data-pc width="12" height="14" aria-hidden="true"></canvas>
+          <div><b>철학 용사</b><span>Lv. {lv} · 애지자</span></div>
+          <div class="exp" title="다음 레벨까지"><i style={`width:${(lv % 5) / 5 * 100 || 8}%`}></i></div>
+        </div>
+        <ul class="menu" id="menu">
+          {REGIONS.map((r) => (
+            <li><button type="button" data-r={r.id}>
+              <span><i class="pip" style={`background:${r.color}`}></i>{r.name}</span>
+              <small>{r.place}</small><em>{byR[r.id].length}편</em>
+            </button></li>
+          ))}
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="region" class="band">
+  {REGIONS.map((r) => (
+    <div class="in win big" data-panel={r.id} hidden={r.id !== 'domain'}>
+      <header>
+        <p class="where"><i class="pip" style={`background:${r.color}`}></i>{r.place} · {byR[r.id].length}편의 {r.id === 'domain' ? '작품' : '글'}</p>
+        <h2>{r.name}</h2>
+        <p>{r.desc}</p>
+      </header>
+      {byR[r.id].length ? (
+        <ol class="quests">
+          {byR[r.id].map((p) => (
+            <li><a class="quest" href={p.href}>
+              <time datetime={p.data.date.toISOString().slice(0, 10)}>{fmt(p.data.date)}</time>
+              <strong>{p.data.kind && <span class="kind">{p.data.kind}</span>}{p.data.title}</strong>
+              {p.data.summary && <p>{p.data.summary}</p>}
+              {p.data.tags.length > 0 && <span class="tags">{p.data.tags.map((t) => '#' + t).join(' ')}</span>}
+            </a></li>
+          ))}
+        </ol>
+      ) : (
+        <p class="empty">아직 이 땅에 남긴 기록이 없다. 첫 발자국을 기다리는 중…</p>
+      )}
+    </div>
+  ))}
+</section>
+
+<section id="log" class="band">
+  <div class="in">
+    <div class="loghead"><h2>모험 일지</h2></div>
+    {posts.length ? (
+      <ol class="loglist">
+        {posts.map((p) => {
+          const r = REGIONS.find((x) => x.id === p.region);
+          return (
+            <li><a href={p.href}>
+              <time>{fmt(p.data.date)}</time>
+              <span class="rg"><i class="pip" style={`background:${r.color}`}></i>{r.name}</span>
+              <span>{p.data.title}</span>
+            </a></li>
+          );
+        })}
+      </ol>
+    ) : <p class="empty">아직 모험이 시작되지 않았다.</p>}
+  </div>
+</section>
+
+<section id="hero" class="band">
+  <div class="in herogrid">
+    <div class="win card">
+      <canvas data-pc width="12" height="14" aria-hidden="true"></canvas>
+      <div>
+        <h3>용사 정보</h3>
+        <p>직업은 애지자(愛智者). 낮에는 다른 일을 하고, 밤에는 철학책 한 장을 붙잡고 씨름하는 독학 용사입니다.</p>
+        <p>이해한 것보다 헷갈린 것을 더 많이 적는 편입니다. 틀린 곳을 발견하면 그것도 경험치로 칩니다.</p>
+      </div>
+    </div>
+    <div class="win">
+      <div class="big3">
+        <div><b>{lv}</b>쓴 글</div>
+        <div><b>{REGIONS.filter((r) => byR[r.id].length).length}</b>밟은 지역</div>
+        <div><b data-days={first ? first.toISOString().slice(0, 10) : ""}>{days}</b>모험한 날</div>
+      </div>
+      {REGIONS.map((r) => (
+        <div class="bar"><span>{r.name}</span><div class="track"><i style={`width:${(byR[r.id].length / max) * 100}%;background-color:${r.color}`}></i></div><em>{byR[r.id].length}</em></div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<script type="application/json" id="map-data" set:html={mapData}></script>
+<script>import '../scripts/world.js';</script>
+</Base>

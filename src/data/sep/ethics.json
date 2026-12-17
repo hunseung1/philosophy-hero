@@ -1,0 +1,2950 @@
+{
+ "id": "ethics",
+ "title": "SEP 분석철학 전통의 윤리학·도덕철학 문서 목록",
+ "checked": "2026년 9월 12일",
+ "categories": [
+  {
+   "n": 1,
+   "title": "총론·메타윤리학",
+   "desc": "도덕의 의미·존재론·진리·객관성과 규범성에 관한 총론 및 메타윤리학. 도덕적 실재론과 반실재론, 인지주의, 자연주의, 구성주의 등을 묶었다.",
+   "entries": [
+    {
+     "n": 1,
+     "ko": "도덕의 정의",
+     "en": "The Definition of Morality",
+     "url": "https://plato.stanford.edu/entries/morality-definition/",
+     "q": "\"도덕\"이라는 말은 무엇을 가리키며, 도덕을 다른 규범과 구별하는 정의는 무엇인가?"
+    },
+    {
+     "n": 2,
+     "ko": "도덕 이론",
+     "en": "Moral Theory",
+     "url": "https://plato.stanford.edu/entries/moral-theory/",
+     "q": "도덕 이론이란 무엇이며, 무엇을 설명하고 어떤 기준으로 평가되어야 하는가?"
+    },
+    {
+     "n": 3,
+     "ko": "메타윤리학",
+     "en": "Metaethics",
+     "url": "https://plato.stanford.edu/entries/metaethics/",
+     "q": "도덕적 사고와 말과 실천은 어떤 형이상학적·인식론적·의미론적 전제에 기대고 있는가?"
+    },
+    {
+     "n": 4,
+     "ko": "메타윤리학의 규범성",
+     "en": "Normativity in Metaethics",
+     "url": "https://plato.stanford.edu/entries/normativity-metaethics/",
+     "q": "\"해야 한다\"는 규범적 주장은 사실 주장과 어떻게 다르며, 규범성의 원천은 무엇인가?"
+    },
+    {
+     "n": 5,
+     "ko": "도덕적 실재론",
+     "en": "Moral Realism",
+     "url": "https://plato.stanford.edu/entries/moral-realism/",
+     "q": "도덕적 주장은 우리의 태도와 독립적인 도덕적 사실을 보고하며, 그중 일부는 참인가?"
+    },
+    {
+     "n": 6,
+     "ko": "도덕적 반실재론",
+     "en": "Moral Anti-Realism",
+     "url": "https://plato.stanford.edu/entries/moral-anti-realism/",
+     "q": "도덕적 사실이 없거나 우리의 태도에 의존한다면, 도덕적 주장은 무엇을 하는 것인가?"
+    },
+    {
+     "n": 7,
+     "ko": "도덕적 인지주의와 비인지주의",
+     "en": "Moral Cognitivism vs. Non-Cognitivism",
+     "url": "https://plato.stanford.edu/entries/moral-cognitivism/",
+     "q": "도덕 판단은 참·거짓을 가질 수 있는 믿음인가, 아니면 태도나 감정의 표현인가?"
+    },
+    {
+     "n": 8,
+     "ko": "도덕적 자연주의",
+     "en": "Moral Naturalism",
+     "url": "https://plato.stanford.edu/entries/naturalism-moral/",
+     "q": "도덕적 사실은 자연과학이 다루는 자연적 사실의 일종인가?"
+    },
+    {
+     "n": 9,
+     "ko": "도덕적 비자연주의",
+     "en": "Moral Non-Naturalism",
+     "url": "https://plato.stanford.edu/entries/moral-non-naturalism/",
+     "q": "도덕적 사실은 자연적 사실로 환원될 수 없는 고유한 사실인가?"
+    },
+    {
+     "n": 10,
+     "ko": "메타윤리학의 구성주의",
+     "en": "Constructivism in Metaethics",
+     "url": "https://plato.stanford.edu/entries/constructivism-metaethics/",
+     "q": "규범적 진리는 합리적 행위자들이 특정 조건에서 합의할 것에 의해 구성되는가?"
+    },
+    {
+     "n": 11,
+     "ko": "도덕적 상대주의",
+     "en": "Moral Relativism",
+     "url": "https://plato.stanford.edu/entries/moral-relativism/",
+     "q": "도덕적 판단의 참과 정당성은 문화나 개인의 관점에 상대적인가?"
+    },
+    {
+     "n": 12,
+     "ko": "도덕적 회의주의",
+     "en": "Moral Skepticism",
+     "url": "https://plato.stanford.edu/entries/skepticism-moral/",
+     "q": "우리는 도덕적 지식이나 정당화된 도덕적 믿음을 가질 수 있는가?"
+    },
+    {
+     "n": 13,
+     "ko": "윤리학의 수반성",
+     "en": "Supervenience in Ethics",
+     "url": "https://plato.stanford.edu/entries/supervenience-ethics/",
+     "q": "자연적 사실이 같으면 도덕적 사실도 같아야 한다는 수반 원리는 무엇을 함축하는가?"
+    },
+    {
+     "n": 14,
+     "ko": "두꺼운 윤리적 개념",
+     "en": "Thick Ethical Concepts",
+     "url": "https://plato.stanford.edu/entries/thick-ethical-concepts/",
+     "q": "\"잔인하다\", \"용감하다\"처럼 서술과 평가가 섞인 개념은 사실과 가치의 구분에 무엇을 시사하는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 2,
+   "title": "도덕지식·판단·방법",
+   "desc": "무엇을 근거로 도덕을 판단하고 알 수 있는지, 도덕 원리와 개별 판단이 어떤 관계에 있는지, 도덕철학의 방법은 무엇인지 다루는 항목.",
+   "entries": [
+    {
+     "n": 15,
+     "ko": "도덕인식론",
+     "en": "Moral Epistemology",
+     "url": "https://plato.stanford.edu/entries/moral-epistemology/",
+     "q": "도덕적 지식은 어떻게 가능하며, 도덕 판단은 무엇에 의해 정당화되는가?"
+    },
+    {
+     "n": 16,
+     "ko": "도덕인식론의 선험주의",
+     "en": "A Priorism in Moral Epistemology",
+     "url": "https://plato.stanford.edu/entries/moral-epistemology-a-priori/",
+     "q": "적어도 일부 도덕 판단은 감각 경험과 독립적으로 정당화될 수 있는가?"
+    },
+    {
+     "n": 17,
+     "ko": "도덕적 불일치",
+     "en": "Moral Disagreement",
+     "url": "https://plato.stanford.edu/entries/disagreement-moral/",
+     "q": "도덕적 불일치가 깊고 끈질기다는 사실은 도덕적 실재론과 도덕적 지식을 위협하는가?"
+    },
+    {
+     "n": 18,
+     "ko": "윤리적 직관주의",
+     "en": "Intuitionism in Ethics",
+     "url": "https://plato.stanford.edu/entries/intuitionism-ethics/",
+     "q": "도덕적 직관은 추론 없이도 도덕적 믿음을 정당화할 수 있는가?"
+    },
+    {
+     "n": 19,
+     "ko": "도덕적 개별주의",
+     "en": "Moral Particularism",
+     "url": "https://plato.stanford.edu/entries/moral-particularism/",
+     "q": "도덕적 사고는 원리를 사례에 적용하는 일 없이도 이루어질 수 있는가?"
+    },
+    {
+     "n": 20,
+     "ko": "도덕적 개별주의와 일반주의",
+     "en": "Moral Particularism and Moral Generalism",
+     "url": "https://plato.stanford.edu/entries/moral-particularism-generalism/",
+     "q": "도덕은 일반 원리로 가장 잘 이해되는가, 아니면 사례마다 판단해야 하는가?"
+    },
+    {
+     "n": 21,
+     "ko": "도덕적 추론",
+     "en": "Moral Reasoning",
+     "url": "https://plato.stanford.edu/entries/reasoning-moral/",
+     "q": "무엇을 해야 하는지를 도덕적으로 추론한다는 것은 어떤 과정이며, 그 과정은 어떻게 잘될 수 있는가?"
+    },
+    {
+     "n": 22,
+     "ko": "반성적 평형",
+     "en": "Reflective Equilibrium",
+     "url": "https://plato.stanford.edu/entries/reflective-equilibrium/",
+     "q": "개별 판단과 일반 원리를 서로 조정해 균형에 이르는 방법은 도덕적 믿음을 정당화하는가?"
+    },
+    {
+     "n": 23,
+     "ko": "실험도덕철학",
+     "en": "Experimental Moral Philosophy",
+     "url": "https://plato.stanford.edu/entries/experimental-moral/",
+     "q": "도덕적 판단과 행동에 대한 경험적 연구는 윤리학의 문제에 어떤 기여를 하는가?"
+    },
+    {
+     "n": 24,
+     "ko": "불확실성 아래의 도덕적 의사결정",
+     "en": "Moral Decision-Making Under Uncertainty",
+     "url": "https://plato.stanford.edu/entries/moral-decision-uncertainty/",
+     "q": "행위의 결과나 도덕적 사실을 확실히 모를 때 우리는 어떻게 행동해야 하는가?"
+    },
+    {
+     "n": 25,
+     "ko": "도덕과 관습의 구별",
+     "en": "The Moral/Conventional Distinction",
+     "url": "https://plato.stanford.edu/entries/moral-conventional/",
+     "q": "도덕 판단과 관습 판단은 심리적으로나 철학적으로 실재하는 구별인가?"
+    },
+    {
+     "n": 26,
+     "ko": "도덕 현상학",
+     "en": "Moral Phenomenology",
+     "url": "https://plato.stanford.edu/entries/moral-phenomenology/",
+     "q": "도덕적 경험은 어떤 느낌을 주며, 그 현상학은 메타윤리 논쟁에 무엇을 보여 주는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 3,
+   "title": "규범윤리학의 주요 이론",
+   "desc": "결과주의·의무론·덕 윤리·계약론과 계약주의·자연법·페미니스트 윤리 등 주요 규범적 접근. 공리주의와 돌봄윤리의 세부 위치는 마지막 주제 색인에도 연결했다.",
+   "entries": [
+    {
+     "n": 27,
+     "ko": "결과주의",
+     "en": "Consequentialism",
+     "url": "https://plato.stanford.edu/entries/consequentialism/",
+     "q": "행위의 옳고 그름은 오직 그 결과의 좋음과 나쁨에 달려 있는가?"
+    },
+    {
+     "n": 28,
+     "ko": "규칙결과주의",
+     "en": "Rule Consequentialism",
+     "url": "https://plato.stanford.edu/entries/consequentialism-rule/",
+     "q": "개별 행위가 아니라 최선의 결과를 낳는 규칙이 무엇이 옳은지를 정하는가?"
+    },
+    {
+     "n": 29,
+     "ko": "결과주의화",
+     "en": "Consequentializing",
+     "url": "https://plato.stanford.edu/entries/consequentializing/",
+     "q": "어떤 도덕 이론이든 결과주의의 형태로 다시 쓸 수 있으며, 그렇다면 무엇이 달라지는가?"
+    },
+    {
+     "n": 30,
+     "ko": "의무론적 윤리학",
+     "en": "Deontological Ethics",
+     "url": "https://plato.stanford.edu/entries/ethics-deontological/",
+     "q": "결과가 더 좋더라도 해서는 안 되는 행위나 지켜야 하는 의무가 있는가?"
+    },
+    {
+     "n": 31,
+     "ko": "덕 윤리학",
+     "en": "Virtue Ethics",
+     "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+     "q": "옳은 행위란 덕 있는 사람이 그 상황에서 할 행위이며, 윤리의 중심은 성품인가?"
+    },
+    {
+     "n": 32,
+     "ko": "계약론",
+     "en": "Contractarianism",
+     "url": "https://plato.stanford.edu/entries/contractarianism/",
+     "q": "도덕 규범은 자기 이익을 추구하는 사람들이 합의할 상호 이익의 규칙에서 나오는가?"
+    },
+    {
+     "n": 33,
+     "ko": "계약주의",
+     "en": "Contractualism",
+     "url": "https://plato.stanford.edu/entries/contractualism/",
+     "q": "옳은 행위란 누구도 합리적으로 거부할 수 없는 원칙이 허용하는 행위인가?"
+    },
+    {
+     "n": 34,
+     "ko": "자연법 윤리학",
+     "en": "The Natural Law Tradition in Ethics",
+     "url": "https://plato.stanford.edu/entries/natural-law-ethics/",
+     "q": "인간 본성에 근거한 자연법이 도덕적으로 옳은 것과 그른 것을 정하는가?"
+    },
+    {
+     "n": 35,
+     "ko": "페미니스트 윤리학",
+     "en": "Feminist Ethics",
+     "url": "https://plato.stanford.edu/entries/feminism-ethics/",
+     "q": "성별은 우리의 도덕적 믿음과 실천, 윤리 이론의 방법 속에서 어떻게 작동하며 어떻게 바로잡아야 하는가?"
+    },
+    {
+     "n": 36,
+     "ko": "이기주의",
+     "en": "Egoism",
+     "url": "https://plato.stanford.edu/entries/egoism/",
+     "q": "사람은 결국 자기 이익만을 추구하며, 또 그래야 하는가?"
+    },
+    {
+     "n": 37,
+     "ko": "도덕·정치철학의 완전주의",
+     "en": "Perfectionism in Moral and Political Philosophy",
+     "url": "https://plato.stanford.edu/entries/perfectionism-moral/",
+     "q": "인간 본성의 탁월함을 실현하는 것이 좋은 삶이며, 국가는 그것을 장려해도 되는가?"
+    },
+    {
+     "n": 38,
+     "ko": "도덕적 감정주의",
+     "en": "Moral Sentimentalism",
+     "url": "https://plato.stanford.edu/entries/moral-sentimentalism/",
+     "q": "도덕적 생각과 사실은 감정과 정서적 반응에 근거하는가?"
+    },
+    {
+     "n": 39,
+     "ko": "신학적 의지주의",
+     "en": "Theological Voluntarism",
+     "url": "https://plato.stanford.edu/entries/voluntarism-theological/",
+     "q": "어떤 행위가 옳거나 그르다는 것은 신이 그것을 명령하거나 금지하기 때문인가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 4,
+   "title": "의무·허용·행위의 제약",
+   "desc": "해야 할 일, 해도 되는 일, 의무 이상의 행위, 행위의 제약과 충돌에 관한 항목. 도덕적 요구, 피해, 약속과 특수한 의무를 포함한다.",
+   "entries": [
+    {
+     "n": 40,
+     "ko": "도덕적 요구와 허용·특권",
+     "en": "Moral Demands and Permissions/Prerogatives",
+     "url": "https://plato.stanford.edu/entries/moral-demands-permissions/",
+     "q": "도덕은 자기 이익을 얼마나 희생하라고 요구할 수 있으며, 자기 일을 우선할 특권이 있는가?"
+    },
+    {
+     "n": 41,
+     "ko": "초과의무적 행위",
+     "en": "Supererogation",
+     "url": "https://plato.stanford.edu/entries/supererogation/",
+     "q": "의무를 넘어선 선한 행위는 어떻게 가능하며, 칭찬받지만 요구되지 않는 행위란 무엇인가?"
+    },
+    {
+     "n": 42,
+     "ko": "도덕적 딜레마",
+     "en": "Moral Dilemmas",
+     "url": "https://plato.stanford.edu/entries/moral-dilemmas/",
+     "q": "두 도덕적 요구가 충돌해 어느 쪽을 택해도 잘못을 저지르게 되는 상황이 실제로 있는가?"
+    },
+    {
+     "n": 43,
+     "ko": "윤리학의 현실주의와 가능주의",
+     "en": "Actualism and Possibilism in Ethics",
+     "url": "https://plato.stanford.edu/entries/actualism-possibilism-ethics/",
+     "q": "자신이 나중에 어떻게 행동할지를 고려해 지금의 의무를 정해야 하는가, 최선의 경로를 따라야 하는가?"
+    },
+    {
+     "n": 44,
+     "ko": "해를 가함과 방치함",
+     "en": "Doing vs. Allowing Harm",
+     "url": "https://plato.stanford.edu/entries/doing-allowing/",
+     "q": "해를 끼치는 것과 해가 일어나도록 내버려 두는 것 사이에 도덕적 차이가 있는가?"
+    },
+    {
+     "n": 45,
+     "ko": "이중효과의 원리",
+     "en": "Doctrine of Double Effect",
+     "url": "https://plato.stanford.edu/entries/double-effect/",
+     "q": "좋은 목적을 위해 의도하지 않았지만 예견된 해를 일으키는 행위는 허용될 수 있는가?"
+    },
+    {
+     "n": 46,
+     "ko": "사람을 수단으로 대하기",
+     "en": "Treating Persons as Means",
+     "url": "https://plato.stanford.edu/entries/persons-means/",
+     "q": "사람을 단지 수단으로 대한다는 것은 무엇이며, 왜 그것이 잘못인가?"
+    },
+    {
+     "n": 47,
+     "ko": "특수한 의무",
+     "en": "Special Obligations",
+     "url": "https://plato.stanford.edu/entries/special-obligations/",
+     "q": "가족·친구·동료 시민처럼 특정한 사람에게만 지는 의무는 어떻게 정당화되는가?"
+    },
+    {
+     "n": 48,
+     "ko": "자신에 대한 의무",
+     "en": "Obligations to Oneself",
+     "url": "https://plato.stanford.edu/entries/self-obligations/",
+     "q": "우리는 자기 자신에게 의무를 질 수 있으며, 그것은 어떤 의무인가?"
+    },
+    {
+     "n": 49,
+     "ko": "약속",
+     "en": "Promises",
+     "url": "https://plato.stanford.edu/entries/promises/",
+     "q": "약속은 왜 지켜야 하며, 약속은 어떻게 의무를 만들어 내는가?"
+    },
+    {
+     "n": 50,
+     "ko": "불편부당성",
+     "en": "Impartiality",
+     "url": "https://plato.stanford.edu/entries/impartiality/",
+     "q": "도덕적 판단은 모든 사람의 이익을 똑같이 고려해야 하며, 편애는 언제 허용되는가?"
+    },
+    {
+     "n": 51,
+     "ko": "선행의 원리",
+     "en": "The Principle of Beneficence in Applied Ethics",
+     "url": "https://plato.stanford.edu/entries/principle-beneficence/",
+     "q": "다른 사람을 이롭게 할 의무는 어디서 오며 얼마나 요구할 수 있는가?"
+    },
+    {
+     "n": 52,
+     "ko": "이타주의",
+     "en": "Altruism",
+     "url": "https://plato.stanford.edu/entries/altruism/",
+     "q": "다른 사람 자신을 위해 그를 돕고자 하는 진정한 이타적 동기는 존재하는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 5,
+   "title": "가치·복지·행복·삶의 의미",
+   "desc": "무엇이 좋은지, 누구에게 좋은지, 가치들을 어떻게 비교할지, 잘 사는 삶과 의미 있는 삶은 무엇인지에 관한 항목.",
+   "entries": [
+    {
+     "n": 53,
+     "ko": "가치론",
+     "en": "Value Theory",
+     "url": "https://plato.stanford.edu/entries/value-theory/",
+     "q": "좋음과 가치는 무엇이며, 어떤 것들이 좋고 얼마나 좋은가?"
+    },
+    {
+     "n": 54,
+     "ko": "내재적 가치와 외재적 가치",
+     "en": "Intrinsic vs. Extrinsic Value",
+     "url": "https://plato.stanford.edu/entries/value-intrinsic-extrinsic/",
+     "q": "어떤 것이 그 자체로 좋다는 것은 다른 것을 위해 좋다는 것과 어떻게 다른가?"
+    },
+    {
+     "n": 55,
+     "ko": "가치 다원주의",
+     "en": "Value Pluralism",
+     "url": "https://plato.stanford.edu/entries/value-pluralism/",
+     "q": "서로 환원되지 않는 여러 가치가 있다면 우리는 그것들 사이에서 어떻게 선택하는가?"
+    },
+    {
+     "n": 56,
+     "ko": "비교불가능한 가치",
+     "en": "Incommensurable Values",
+     "url": "https://plato.stanford.edu/entries/value-incommensurable/",
+     "q": "두 가치를 공통 척도로 잴 수 없다면 그것들 사이의 합리적 선택은 가능한가?"
+    },
+    {
+     "n": 57,
+     "ko": "가치에 대한 적합한 태도 이론",
+     "en": "Fitting Attitude Theories of Value",
+     "url": "https://plato.stanford.edu/entries/fitting-attitude-theories/",
+     "q": "어떤 것이 좋다는 것은 그것에 대해 호의적 태도를 갖는 것이 적합하다는 뜻인가?"
+    },
+    {
+     "n": 58,
+     "ko": "복지·잘 삶",
+     "en": "Well-Being",
+     "url": "https://plato.stanford.edu/entries/well-being/",
+     "q": "한 사람에게 궁극적으로 좋은 삶이란 쾌락인가, 욕구 충족인가, 객관적 좋음의 목록인가?"
+    },
+    {
+     "n": 59,
+     "ko": "행복",
+     "en": "Happiness",
+     "url": "https://plato.stanford.edu/entries/happiness/",
+     "q": "행복이란 무엇이며, 그것은 잘 삶과 같은가 아니면 심리 상태인가?"
+    },
+    {
+     "n": 60,
+     "ko": "쾌락주의",
+     "en": "Hedonism",
+     "url": "https://plato.stanford.edu/entries/hedonism/",
+     "q": "쾌락만이 그 자체로 좋으며, 우리를 움직이는 것은 결국 쾌락과 고통뿐인가?"
+    },
+    {
+     "n": 61,
+     "ko": "쾌락",
+     "en": "Pleasure",
+     "url": "https://plato.stanford.edu/entries/pleasure/",
+     "q": "쾌락이란 무엇이며, 모든 즐거움에 공통된 것은 무엇인가?"
+    },
+    {
+     "n": 62,
+     "ko": "삶의 의미",
+     "en": "The Meaning of Life",
+     "url": "https://plato.stanford.edu/entries/life-meaning/",
+     "q": "무엇이 삶을 의미 있게 만드는가?"
+    },
+    {
+     "n": 63,
+     "ko": "응분",
+     "en": "Desert",
+     "url": "https://plato.stanford.edu/entries/desert/",
+     "q": "누군가가 무엇을 받을 만하다는 것은 무엇에 근거하며, 그것은 정의와 어떤 관계인가?"
+    },
+    {
+     "n": 64,
+     "ko": "가치이론으로서의 우선주의",
+     "en": "Prioritarianism as a Theory of Value",
+     "url": "https://plato.stanford.edu/entries/prioritarianism/",
+     "q": "형편이 나쁜 사람의 이득에 더 큰 가중치를 두는 것이 결과를 평가하는 올바른 방식인가?"
+    },
+    {
+     "n": 65,
+     "ko": "도덕·정치철학의 필요",
+     "en": "Needs in Moral and Political Philosophy",
+     "url": "https://plato.stanford.edu/entries/needs/",
+     "q": "필요는 욕구나 선호와 어떻게 다르며, 도덕적·정치적 요구에 어떤 무게를 갖는가?"
+    },
+    {
+     "n": 66,
+     "ko": "인간관계의 가치",
+     "en": "Personal Relationship Goods",
+     "url": "https://plato.stanford.edu/entries/personal-relationship-goods/",
+     "q": "가족·친구·연인 관계가 주는 좋음은 무엇이며, 그것은 정의와 어떻게 조화되는가?"
+    },
+    {
+     "n": 67,
+     "ko": "악의 개념",
+     "en": "The Concept of Evil",
+     "url": "https://plato.stanford.edu/entries/concept-evil/",
+     "q": "악은 단지 매우 나쁜 것인가, 아니면 질적으로 다른 고유한 도덕적 개념인가?"
+    },
+    {
+     "n": 68,
+     "ko": "악의 종류와 기원",
+     "en": "Kinds and Origins of Evil",
+     "url": "https://plato.stanford.edu/entries/evil-kinds-origins/",
+     "q": "악이란 무엇이며, 그것은 어디서 오는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 6,
+   "title": "실천이성·동기·도덕심리학",
+   "desc": "도덕적 판단과 행위를 이끄는 이유·동기·성품 및 그 경험적 연구. 도덕의 진화적 설명과 페미니스트 도덕심리학도 포함한다.",
+   "entries": [
+    {
+     "n": 69,
+     "ko": "실천이성",
+     "en": "Practical Reason",
+     "url": "https://plato.stanford.edu/entries/practical-reason/",
+     "q": "무엇을 할지를 숙고해 결정하는 실천이성은 어떤 능력이며 무엇을 요구하는가?"
+    },
+    {
+     "n": 70,
+     "ko": "행위자 중립적 이유와 행위자 상대적 이유",
+     "en": "Reasons for Action: Agent-Neutral vs. Agent-Relative",
+     "url": "https://plato.stanford.edu/entries/reasons-agent/",
+     "q": "모두에게 주어진 이유와 특정 행위자에게만 주어진 이유는 어떻게 구별되는가?"
+    },
+    {
+     "n": 71,
+     "ko": "행위 이유의 내재주의와 외재주의",
+     "en": "Reasons for Action: Internal vs. External",
+     "url": "https://plato.stanford.edu/entries/reasons-internal-external/",
+     "q": "행위의 이유는 행위자의 욕구와 동기에 연결되어 있어야만 그에게 이유가 되는가?"
+    },
+    {
+     "n": 72,
+     "ko": "행위 이유의 정당화·동기부여·설명",
+     "en": "Reasons for Action: Justification, Motivation, Explanation",
+     "url": "https://plato.stanford.edu/entries/reasons-just-vs-expl/",
+     "q": "행위를 정당화하는 이유와 동기를 부여하는 이유와 설명하는 이유는 어떻게 관련되는가?"
+    },
+    {
+     "n": 73,
+     "ko": "이유의 형량",
+     "en": "Weighing Reasons",
+     "url": "https://plato.stanford.edu/entries/weighing-reasons/",
+     "q": "서로 다른 이유들이 맞설 때, 무엇을 할지나 믿을지는 이유들을 어떻게 저울질해 정하는가?"
+    },
+    {
+     "n": 74,
+     "ko": "도덕적 동기",
+     "en": "Moral Motivation",
+     "url": "https://plato.stanford.edu/entries/moral-motivation/",
+     "q": "도덕 판단은 그 자체로 행동하려는 동기를 주는가, 별도의 욕구가 필요한가?"
+    },
+    {
+     "n": 75,
+     "ko": "도덕심리학의 경험적 접근",
+     "en": "Moral Psychology: Empirical Approaches",
+     "url": "https://plato.stanford.edu/entries/moral-psych-emp/",
+     "q": "심리학과 인지과학의 연구 결과는 윤리 이론의 논쟁에 어떤 영향을 줄 수 있는가?"
+    },
+    {
+     "n": 76,
+     "ko": "규범적 인지의 심리학",
+     "en": "The Psychology of Normative Cognition",
+     "url": "https://plato.stanford.edu/entries/psychology-normative-cognition/",
+     "q": "사람들은 공동체의 규범을 어떻게 알아보고 받아들이고 강제하며, 그 심리적 기반은 무엇인가?"
+    },
+    {
+     "n": 77,
+     "ko": "도덕적 성품",
+     "en": "Moral Character",
+     "url": "https://plato.stanford.edu/entries/moral-character/",
+     "q": "도덕적 성품이란 무엇이며, 덕과 악덕은 어떻게 형성되고 행동을 이끄는가?"
+    },
+    {
+     "n": 78,
+     "ko": "도덕적 성품의 경험적 연구",
+     "en": "Empirical Approaches to Moral Character",
+     "url": "https://plato.stanford.edu/entries/moral-character-empirical/",
+     "q": "상황이 행동을 크게 좌우한다는 심리학 연구는 안정된 성품과 덕의 존재를 의심하게 하는가?"
+    },
+    {
+     "n": 79,
+     "ko": "이타주의의 경험적 연구",
+     "en": "Empirical Approaches to Altruism",
+     "url": "https://plato.stanford.edu/entries/altruism-empirical/",
+     "q": "사람들이 실제로 이타적으로 행동한다는 경험적 증거가 있는가?"
+    },
+    {
+     "n": 80,
+     "ko": "도덕과 진화생물학",
+     "en": "Morality and Evolutionary Biology",
+     "url": "https://plato.stanford.edu/entries/morality-biology/",
+     "q": "진화생물학은 도덕의 기원을 설명할 수 있으며, 그 설명은 도덕의 권위를 무너뜨리는가?"
+    },
+    {
+     "n": 81,
+     "ko": "페미니스트 도덕심리학",
+     "en": "Feminist Moral Psychology",
+     "url": "https://plato.stanford.edu/entries/feminism-moralpsych/",
+     "q": "사람들은 왜 도덕적 문제를 보거나 보지 못하며, 성별과 사회적 위치는 도덕심리에 어떤 영향을 주는가?"
+    },
+    {
+     "n": 82,
+     "ko": "의지박약",
+     "en": "Weakness of Will",
+     "url": "https://plato.stanford.edu/entries/weakness-will/",
+     "q": "더 나은 것을 알면서도 그렇게 하지 않는 것은 어떻게 가능한가?"
+    },
+    {
+     "n": 83,
+     "ko": "자기기만",
+     "en": "Self-Deception",
+     "url": "https://plato.stanford.edu/entries/self-deception/",
+     "q": "자기 자신을 속인다는 것은 어떻게 가능하며, 그 역설은 어떻게 풀리는가?"
+    },
+    {
+     "n": 84,
+     "ko": "양심",
+     "en": "Conscience",
+     "url": "https://plato.stanford.edu/entries/conscience/",
+     "q": "양심이란 무엇이며, 양심에 따르는 것은 언제 도덕적 권위를 갖는가?"
+    },
+    {
+     "n": 85,
+     "ko": "암묵적 편향",
+     "en": "Implicit Bias",
+     "url": "https://plato.stanford.edu/entries/implicit-bias/",
+     "q": "의도하지 않은 편견이 판단과 행동에 영향을 준다면, 우리는 그것에 책임이 있는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 7,
+   "title": "책임·자유의지·도덕적 운",
+   "desc": "언제 행위에 책임을 지는지, 자유의지와 책임이 어떻게 연결되는지, 비난·용서·운과 집단적 책임을 어떻게 이해할지에 관한 항목.",
+   "entries": [
+    {
+     "n": 86,
+     "ko": "도덕적 책임",
+     "en": "Moral Responsibility",
+     "url": "https://plato.stanford.edu/entries/moral-responsibility/",
+     "q": "사람이 자기 행동에 대해 도덕적으로 책임이 있다는 것은 무엇이며, 그 조건은 무엇인가?"
+    },
+    {
+     "n": 87,
+     "ko": "도덕적 책임의 인식적 조건",
+     "en": "The Epistemic Condition for Moral Responsibility",
+     "url": "https://plato.stanford.edu/entries/moral-responsibility-epistemic/",
+     "q": "행위의 도덕적 의미를 몰랐다면 그 행위에 대해 도덕적 책임을 질 수 있는가?"
+    },
+    {
+     "n": 88,
+     "ko": "도덕적 책임의 경험적 연구",
+     "en": "Empirical Approaches to Moral Responsibility",
+     "url": "https://plato.stanford.edu/entries/moral-responsibility-empirical/",
+     "q": "사람들이 실제로 책임을 묻는 방식에 대한 연구는 책임의 조건에 대해 무엇을 말해 주는가?"
+    },
+    {
+     "n": 89,
+     "ko": "도덕적 운",
+     "en": "Moral Luck",
+     "url": "https://plato.stanford.edu/entries/moral-luck/",
+     "q": "통제할 수 없는 요인에 따라 결과가 달라졌는데도 도덕적 평가가 달라지는 것은 정당한가?"
+    },
+    {
+     "n": 90,
+     "ko": "집단적 책임",
+     "en": "Collective Responsibility",
+     "url": "https://plato.stanford.edu/entries/collective-responsibility/",
+     "q": "집단이 잘못에 대해 책임을 질 수 있으며, 그 책임은 구성원에게 어떻게 나뉘는가?"
+    },
+    {
+     "n": 91,
+     "ko": "도덕적 책임에 관한 회의주의",
+     "en": "Skepticism About Moral Responsibility",
+     "url": "https://plato.stanford.edu/entries/skepticism-moral-responsibility/",
+     "q": "인간은 자기 행동에 대해 진정한 의미의 도덕적 책임을 질 수 없는가?"
+    },
+    {
+     "n": 92,
+     "ko": "비난",
+     "en": "Blame",
+     "url": "https://plato.stanford.edu/entries/blame/",
+     "q": "비난이란 무엇이며, 누가 언제 다른 사람을 비난할 자격이 있는가?"
+    },
+    {
+     "n": 93,
+     "ko": "용서",
+     "en": "Forgiveness",
+     "url": "https://plato.stanford.edu/entries/forgiveness/",
+     "q": "용서란 무엇이며, 잘못을 용서하는 것은 언제 적절하고 언제 부적절한가?"
+    },
+    {
+     "n": 94,
+     "ko": "자유의지",
+     "en": "Free Will",
+     "url": "https://plato.stanford.edu/entries/freewill/",
+     "q": "우리는 자기 행동을 통제하는 자유의지를 가지며, 그것은 결정론과 양립하는가?"
+    },
+    {
+     "n": 95,
+     "ko": "양립가능론",
+     "en": "Compatibilism",
+     "url": "https://plato.stanford.edu/entries/compatibilism/",
+     "q": "모든 것이 결정되어 있어도 우리는 자유롭고 책임 있게 행동할 수 있는가?"
+    },
+    {
+     "n": 96,
+     "ko": "비양립가능론의 논증",
+     "en": "Arguments for Incompatibilism",
+     "url": "https://plato.stanford.edu/entries/incompatibilism-arguments/",
+     "q": "결정론이 참이라면 우리가 자유의지를 가질 수 없다는 논증들은 얼마나 설득력이 있는가?"
+    },
+    {
+     "n": 97,
+     "ko": "자유의지의 비양립가능론적 이론",
+     "en": "Incompatibilist (Nondeterministic) Theories of Free Will",
+     "url": "https://plato.stanford.edu/entries/incompatibilism-theories/",
+     "q": "자유의지가 결정론과 양립하지 않는다면, 비결정론적 세계에서 자유로운 행위는 어떻게 가능한가?"
+    },
+    {
+     "n": 98,
+     "ko": "대안가능성의 원리",
+     "en": "Moral Responsibility and the Principle of Alternative Possibilities",
+     "url": "https://plato.stanford.edu/entries/alternative-possibilities/",
+     "q": "다르게 할 수 없었던 행위에 대해서도 도덕적 책임을 질 수 있는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 8,
+   "title": "덕·자율성·대인관계",
+   "desc": "자율성·존엄·존중·인격적 통합성 및 대인관계에서의 태도와 덕. 일부 항목은 심리철학이나 정치철학과 교차한다.",
+   "entries": [
+    {
+     "n": 99,
+     "ko": "도덕·정치철학의 자율성",
+     "en": "Autonomy in Moral and Political Philosophy",
+     "url": "https://plato.stanford.edu/entries/autonomy-moral/",
+     "q": "스스로 정한 이유에 따라 사는 자율성은 무엇이며, 도덕과 정치에서 왜 중요한가?"
+    },
+    {
+     "n": 100,
+     "ko": "개인적 자율성",
+     "en": "Personal Autonomy",
+     "url": "https://plato.stanford.edu/entries/personal-autonomy/",
+     "q": "자기 자신을 다스리는 행위자란 무엇이며, 어떤 조건에서 선택이 진정 자기 것이 되는가?"
+    },
+    {
+     "n": 101,
+     "ko": "온전성·인격적 통합성",
+     "en": "Integrity",
+     "url": "https://plato.stanford.edu/entries/integrity/",
+     "q": "인격적 온전성이란 무엇이며, 그것은 도덕적으로 행동하는 것과 어떻게 다른가?"
+    },
+    {
+     "n": 102,
+     "ko": "존중",
+     "en": "Respect",
+     "url": "https://plato.stanford.edu/entries/respect/",
+     "q": "존중이란 무엇이며, 누구와 무엇이 어떤 종류의 존중을 받을 만한가?"
+    },
+    {
+     "n": 103,
+     "ko": "존엄",
+     "en": "Dignity",
+     "url": "https://plato.stanford.edu/entries/dignity/",
+     "q": "인간 존엄이란 무엇이며, 그것은 권리와 평등한 대우의 근거가 되는가?"
+    },
+    {
+     "n": 104,
+     "ko": "신뢰",
+     "en": "Trust",
+     "url": "https://plato.stanford.edu/entries/trust/",
+     "q": "남을 신뢰한다는 것은 무엇이며, 언제 신뢰하는 것이 정당한가?"
+    },
+    {
+     "n": 105,
+     "ko": "감사",
+     "en": "Gratitude",
+     "url": "https://plato.stanford.edu/entries/gratitude/",
+     "q": "감사란 무엇이며, 은혜를 입은 사람은 무엇을 해야 할 의무가 있는가?"
+    },
+    {
+     "n": 106,
+     "ko": "충성",
+     "en": "Loyalty",
+     "url": "https://plato.stanford.edu/entries/loyalty/",
+     "q": "충성은 덕인가, 그리고 충성의 의무는 불편부당한 도덕과 어떻게 조화되는가?"
+    },
+    {
+     "n": 107,
+     "ko": "겸손",
+     "en": "Modesty and Humility",
+     "url": "https://plato.stanford.edu/entries/modesty-humility/",
+     "q": "겸손과 겸양은 무엇이며, 왜 덕으로 여겨지는가?"
+    },
+    {
+     "n": 108,
+     "ko": "공감",
+     "en": "Empathy",
+     "url": "https://plato.stanford.edu/entries/empathy/",
+     "q": "공감이란 무엇이며, 다른 사람을 이해하고 도덕적으로 대하는 데 어떤 역할을 하는가?"
+    },
+    {
+     "n": 109,
+     "ko": "우정",
+     "en": "Friendship",
+     "url": "https://plato.stanford.edu/entries/friendship/",
+     "q": "우정이란 무엇이며, 그것은 좋은 삶과 도덕에서 어떤 가치를 갖는가?"
+    },
+    {
+     "n": 110,
+     "ko": "사랑",
+     "en": "Love",
+     "url": "https://plato.stanford.edu/entries/love/",
+     "q": "특정한 사람을 사랑한다는 것은 무엇이며, 사랑은 이유에 근거할 수 있는가?"
+    },
+    {
+     "n": 111,
+     "ko": "희망",
+     "en": "Hope",
+     "url": "https://plato.stanford.edu/entries/hope/",
+     "q": "희망이란 어떤 태도이며, 언제 희망하는 것이 합리적이고 좋은가?"
+    },
+    {
+     "n": 112,
+     "ko": "시기",
+     "en": "Envy",
+     "url": "https://plato.stanford.edu/entries/envy/",
+     "q": "시기란 어떤 감정이며, 그것은 언제나 비합리적이거나 악덕인가?"
+    },
+    {
+     "n": 113,
+     "ko": "관용",
+     "en": "Toleration",
+     "url": "https://plato.stanford.edu/entries/toleration/",
+     "q": "잘못이라고 여기는 믿음이나 실천을 참고 받아들이는 관용은 어떻게 가능하며 어디까지 요구되는가?"
+    },
+    {
+     "n": 114,
+     "ko": "덕으로서의 정의",
+     "en": "Justice as a Virtue",
+     "url": "https://plato.stanford.edu/entries/justice-virtue/",
+     "q": "정의는 개인의 성품의 덕인가, 사회 제도의 덕인가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 9,
+   "title": "권리·평등·정의의 기초",
+   "desc": "도덕적 지위와 권리, 정의·평등·응분·기회, 차별·강제·착취 및 개인을 위한 간섭의 정당성을 다루는 항목.",
+   "entries": [
+    {
+     "n": 115,
+     "ko": "권리",
+     "en": "Rights",
+     "url": "https://plato.stanford.edu/entries/rights/",
+     "q": "권리란 무엇이며, 권리는 어떤 구조를 갖고 무엇에 근거하는가?"
+    },
+    {
+     "n": 116,
+     "ko": "인권",
+     "en": "Human Rights",
+     "url": "https://plato.stanford.edu/entries/rights-human/",
+     "q": "인권이란 무엇이며, 그것은 어떤 근거로 모든 사람에게 보편적으로 주어지는가?"
+    },
+    {
+     "n": 117,
+     "ko": "도덕적 지위의 근거",
+     "en": "The Grounds of Moral Status",
+     "url": "https://plato.stanford.edu/entries/grounds-moral-status/",
+     "q": "어떤 존재가 그 자체로 도덕적으로 중요하다는 것은 무엇에 근거하는가?"
+    },
+    {
+     "n": 118,
+     "ko": "정의",
+     "en": "Justice",
+     "url": "https://plato.stanford.edu/entries/justice/",
+     "q": "정의란 무엇이며, 행위·법·제도가 정의롭다는 것은 무엇을 뜻하는가?"
+    },
+    {
+     "n": 119,
+     "ko": "분배정의",
+     "en": "Distributive Justice",
+     "url": "https://plato.stanford.edu/entries/justice-distributive/",
+     "q": "사회의 혜택과 부담은 어떤 원칙에 따라 구성원들에게 분배되어야 하는가?"
+    },
+    {
+     "n": 120,
+     "ko": "평등",
+     "en": "Equality",
+     "url": "https://plato.stanford.edu/entries/equality/",
+     "q": "사회적·정치적 평등은 무엇이며, 어떤 의미의 평등이 정의에 요구되는가?"
+    },
+    {
+     "n": 121,
+     "ko": "평등주의",
+     "en": "Egalitarianism",
+     "url": "https://plato.stanford.edu/entries/egalitarianism/",
+     "q": "평등은 정의로운 정치체제의 핵심 가치이며, 무엇의 평등을 추구해야 하는가?"
+    },
+    {
+     "n": 122,
+     "ko": "기회평등",
+     "en": "Equality of Opportunity",
+     "url": "https://plato.stanford.edu/entries/equal-opportunity/",
+     "q": "기회의 평등이란 무엇이며, 어떤 형태의 기회 평등이 정의에 요구되는가?"
+    },
+    {
+     "n": 123,
+     "ko": "정의와 불운",
+     "en": "Justice and Bad Luck",
+     "url": "https://plato.stanford.edu/entries/justice-bad-luck/",
+     "q": "불운 때문에 생긴 불평등은 부정의하며, 사회가 그것을 바로잡아야 하는가?"
+    },
+    {
+     "n": 124,
+     "ko": "분배정의와 경험적 도덕심리학",
+     "en": "Distributive Justice and Empirical Moral Psychology",
+     "url": "https://plato.stanford.edu/entries/justice-moral-psych/",
+     "q": "사람들은 실제로 정의에 대한 고려에 의해 동기를 얻으며, 그것은 분배정의 이론에 무엇을 시사하는가?"
+    },
+    {
+     "n": 125,
+     "ko": "차별",
+     "en": "Discrimination",
+     "url": "https://plato.stanford.edu/entries/discrimination/",
+     "q": "차별이란 무엇이며, 차별이 잘못인 이유는 무엇인가?"
+    },
+    {
+     "n": 126,
+     "ko": "강제",
+     "en": "Coercion",
+     "url": "https://plato.stanford.edu/entries/coercion/",
+     "q": "강제란 무엇이며, 강제는 왜 그리고 언제 도덕적으로 문제가 되는가?"
+    },
+    {
+     "n": 127,
+     "ko": "착취",
+     "en": "Exploitation",
+     "url": "https://plato.stanford.edu/entries/exploitation/",
+     "q": "다른 사람의 취약함을 이용해 부당한 이득을 얻는 착취는 무엇이며 왜 잘못인가?"
+    },
+    {
+     "n": 128,
+     "ko": "온정주의·가부장주의",
+     "en": "Paternalism",
+     "url": "https://plato.stanford.edu/entries/paternalism/",
+     "q": "본인의 의사에 반해 그 사람을 위해 간섭하는 것은 언제 정당화될 수 있는가?"
+    }
+   ],
+   "tier": "핵심"
+  },
+  {
+   "n": 10,
+   "title": "의료·생명·죽음의 윤리",
+   "desc": "의료적 동의와 의사결정, 생명의 시작과 끝, 연구와 의료 자원의 배분 및 장애와 도덕적 지위에 관한 응용윤리.",
+   "entries": [
+    {
+     "n": 129,
+     "ko": "생명윤리와 도덕적 추론",
+     "en": "Bioethics and Moral Reasoning",
+     "url": "https://plato.stanford.edu/entries/bioethics-moral-reasoning/",
+     "q": "의료와 생명과학의 윤리적 문제를 다룰 때 어떤 도덕적 추론 방법을 써야 하는가?"
+    },
+    {
+     "n": 130,
+     "ko": "충분한 설명에 근거한 동의",
+     "en": "Informed Consent",
+     "url": "https://plato.stanford.edu/entries/informed-consent/",
+     "q": "충분한 설명에 근거한 동의는 무엇이며, 왜 의료윤리의 핵심이 되었는가?"
+    },
+    {
+     "n": 131,
+     "ko": "의사결정능력",
+     "en": "Decision-Making Capacity",
+     "url": "https://plato.stanford.edu/entries/decision-capacity/",
+     "q": "환자가 스스로 의료 결정을 내릴 능력이 있다는 것은 무엇이며, 어떻게 판단하는가?"
+    },
+    {
+     "n": 132,
+     "ko": "사전의료지시와 대리 의사결정",
+     "en": "Advance Directives and Substitute Decision-Making",
+     "url": "https://plato.stanford.edu/entries/advance-directives/",
+     "q": "결정 능력을 잃은 환자를 위해 미리 남긴 지시나 대리인의 결정은 어떤 권위를 갖는가?"
+    },
+    {
+     "n": 133,
+     "ko": "낙태의 윤리",
+     "en": "The Ethics of Abortion",
+     "url": "https://plato.stanford.edu/entries/abortion/",
+     "q": "임신 중절은 도덕적으로 허용되는가, 그리고 그 판단은 태아의 지위에 달려 있는가?"
+    },
+    {
+     "n": 134,
+     "ko": "임신·출산·의료의 윤리",
+     "en": "Pregnancy, Birth, and Medicine",
+     "url": "https://plato.stanford.edu/entries/ethics-pregnancy/",
+     "q": "임신과 출산은 의료 행위 속에서 어떤 고유한 윤리적 문제를 낳는가?"
+    },
+    {
+     "n": 135,
+     "ko": "자발적 안락사",
+     "en": "Voluntary Euthanasia",
+     "url": "https://plato.stanford.edu/entries/euthanasia-voluntary/",
+     "q": "고통받는 사람이 스스로 원할 때 의사가 죽음을 돕는 것은 허용되어야 하는가?"
+    },
+    {
+     "n": 136,
+     "ko": "자살",
+     "en": "Suicide",
+     "url": "https://plato.stanford.edu/entries/suicide/",
+     "q": "자살은 도덕적으로 잘못인가, 그리고 다른 사람은 그것을 막을 권리나 의무가 있는가?"
+    },
+    {
+     "n": 137,
+     "ko": "죽음",
+     "en": "Death",
+     "url": "https://plato.stanford.edu/entries/death/",
+     "q": "죽음이란 무엇이며, 죽음은 죽는 사람에게 나쁜가?"
+    },
+    {
+     "n": 138,
+     "ko": "죽음의 정의",
+     "en": "The Definition of Death",
+     "url": "https://plato.stanford.edu/entries/death-definition/",
+     "q": "인간의 죽음이란 무엇이며, 그것이 일어났는지를 어떻게 판정해야 하는가?"
+    },
+    {
+     "n": 139,
+     "ko": "인체 장기 기증",
+     "en": "The Donation of Human Organs",
+     "url": "https://plato.stanford.edu/entries/organ-donation/",
+     "q": "살아 있을 때와 죽은 뒤 자기 몸에 대해 사람들이 갖는 권리와 장기가 필요한 사람의 요구는 어떻게 조정되어야 하는가?"
+    },
+    {
+     "n": 140,
+     "ko": "인체 장기 판매",
+     "en": "The Sale of Human Organs",
+     "url": "https://plato.stanford.edu/entries/organs-sale/",
+     "q": "동의한 성인이 돈을 받고 장기를 파는 것을 허용해야 하는가?"
+    },
+    {
+     "n": 141,
+     "ko": "난자·정자의 기증과 판매",
+     "en": "The Donation and Sale of Human Eggs and Sperm",
+     "url": "https://plato.stanford.edu/entries/gametes-donation-sale/",
+     "q": "생식 목적으로 난자와 정자를 주거나 파는 일은 어떤 윤리적 문제를 낳는가?"
+    },
+    {
+     "n": 142,
+     "ko": "줄기세포 연구의 윤리",
+     "en": "Ethics of Stem Cell Research",
+     "url": "https://plato.stanford.edu/entries/stem-cells/",
+     "q": "질병 치료의 희망을 위해 인간 배아를 파괴하는 줄기세포 연구는 정당화될 수 있는가?"
+    },
+    {
+     "n": 143,
+     "ko": "복제",
+     "en": "Cloning",
+     "url": "https://plato.stanford.edu/entries/cloning/",
+     "q": "인간을 복제하는 것은 도덕적으로 잘못인가, 그렇다면 왜 그런가?"
+    },
+    {
+     "n": 144,
+     "ko": "인간·비인간 키메라의 윤리",
+     "en": "Human/Non-Human Chimeras",
+     "url": "https://plato.stanford.edu/entries/chimeras/",
+     "q": "인간 세포를 지닌 동물을 만드는 것은 도덕적으로 허용되는가?"
+    },
+    {
+     "n": 145,
+     "ko": "우생학",
+     "en": "Eugenics",
+     "url": "https://plato.stanford.edu/entries/eugenics/",
+     "q": "더 나은 아이를 낳으려는 선택은 언제 우생학의 잘못을 반복하는가?"
+    },
+    {
+     "n": 146,
+     "ko": "인간 향상",
+     "en": "Human Enhancement",
+     "url": "https://plato.stanford.edu/entries/enhancement/",
+     "q": "치료를 넘어 인간의 능력을 생명공학으로 향상시키는 것은 도덕적으로 허용되는가?"
+    },
+    {
+     "n": 147,
+     "ko": "신경윤리학",
+     "en": "Neuroethics",
+     "url": "https://plato.stanford.edu/entries/neuroethics/",
+     "q": "뇌를 관찰하고 조작하는 능력이 커지면서 어떤 윤리적 문제가 생기는가?"
+    },
+    {
+     "n": 148,
+     "ko": "임상연구의 윤리",
+     "en": "The Ethics of Clinical Research",
+     "url": "https://plato.stanford.edu/entries/clinical-research/",
+     "q": "사람을 대상으로 하는 임상연구는 피험자를 위험에 노출시키면서도 어떻게 정당화될 수 있는가?"
+    },
+    {
+     "n": 149,
+     "ko": "공중보건윤리",
+     "en": "Public Health Ethics",
+     "url": "https://plato.stanford.edu/entries/publichealth-ethics/",
+     "q": "인구 집단의 건강을 증진하기 위해 개인의 자유를 어디까지 제한할 수 있는가?"
+    },
+    {
+     "n": 150,
+     "ko": "보건의료·연구에서의 사생활",
+     "en": "Privacy in Health Care and Research",
+     "url": "https://plato.stanford.edu/entries/privacy-health/",
+     "q": "보건의료와 의학 연구에서 사생활은 무엇을 보호하며 어떤 조건에서 제한될 수 있는가?"
+    },
+    {
+     "n": 151,
+     "ko": "정의·불평등·건강",
+     "en": "Justice, Inequality, and Health",
+     "url": "https://plato.stanford.edu/entries/justice-inequality-health/",
+     "q": "소득과 사회적 지위에 따른 건강 불평등은 부정의하며, 사회는 그것을 줄일 의무가 있는가?"
+    },
+    {
+     "n": 152,
+     "ko": "정의와 의료 접근성",
+     "en": "Justice and Access to Health Care",
+     "url": "https://plato.stanford.edu/entries/justice-healthcareaccess/",
+     "q": "모든 사람이 의료에 접근할 수 있어야 하는 것은 사회정의의 요구인가?"
+    },
+    {
+     "n": 153,
+     "ko": "페미니스트 생명윤리학",
+     "en": "Feminist Bioethics",
+     "url": "https://plato.stanford.edu/entries/feminist-bioethics/",
+     "q": "생명윤리의 쟁점을 성별과 권력의 관점에서 보면 무엇이 새롭게 드러나는가?"
+    },
+    {
+     "n": 154,
+     "ko": "장애와 의료 배분",
+     "en": "Disability and Health Care Rationing",
+     "url": "https://plato.stanford.edu/entries/disability-care-rationing/",
+     "q": "비용 효과에 따라 의료 자원을 배분하면 장애인을 부당하게 차별하는가?"
+    },
+    {
+     "n": 155,
+     "ko": "장애와 정의",
+     "en": "Disability and Justice",
+     "url": "https://plato.stanford.edu/entries/disability-justice/",
+     "q": "정의 이론은 장애인의 요구와 지위를 어떻게 다루어야 하는가?"
+    },
+    {
+     "n": 156,
+     "ko": "장애와 복지",
+     "en": "Disability and Well-Being",
+     "url": "https://plato.stanford.edu/entries/disability-well-being/",
+     "q": "장애는 그 자체로 삶의 질을 떨어뜨리는 불운인가, 사회가 만든 불이익인가?"
+    },
+    {
+     "n": 157,
+     "ko": "인지장애와 도덕적 지위",
+     "en": "Cognitive Disability and Moral Status",
+     "url": "https://plato.stanford.edu/entries/cognitive-disability/",
+     "q": "인지 장애를 가진 사람의 도덕적 지위는 무엇에 근거하며, 그것은 도덕적 지위 이론에 무엇을 시사하는가?"
+    }
+   ],
+   "tier": "응용"
+  },
+  {
+   "n": 11,
+   "title": "동물·환경·미래세대",
+   "desc": "동물과 환경에 대한 책임, 기후변화와 미래세대, 출산에 따른 인구의 변화 및 이타적 기부와 자선의 윤리.",
+   "entries": [
+    {
+     "n": 158,
+     "ko": "동물의 도덕적 지위",
+     "en": "The Moral Status of Animals",
+     "url": "https://plato.stanford.edu/entries/moral-animal/",
+     "q": "인간만이 도덕적 지위를 가진다는 생각을 정당화할 인간의 특별함이 있는가?"
+    },
+    {
+     "n": 159,
+     "ko": "채식의 윤리",
+     "en": "Moral Vegetarianism",
+     "url": "https://plato.stanford.edu/entries/vegetarianism/",
+     "q": "동물을 기르고 죽여 고기를 먹는 것은 도덕적으로 잘못인가?"
+    },
+    {
+     "n": 160,
+     "ko": "동물의 규범성",
+     "en": "Animal Normativity",
+     "url": "https://plato.stanford.edu/entries/animal-normativity/",
+     "q": "동물도 규범을 따르거나 가치를 인식하는 도덕적 행위자일 수 있는가?"
+    },
+    {
+     "n": 161,
+     "ko": "환경윤리학",
+     "en": "Environmental Ethics",
+     "url": "https://plato.stanford.edu/entries/ethics-environmental/",
+     "q": "인간과 환경의 도덕적 관계는 무엇이며, 자연은 그 자체로 가치를 갖는가?"
+    },
+    {
+     "n": 162,
+     "ko": "페미니스트 환경철학",
+     "en": "Feminist Environmental Philosophy",
+     "url": "https://plato.stanford.edu/entries/feminism-environmental/",
+     "q": "여성 억압과 자연 지배 사이에는 어떤 연결이 있으며, 그것은 환경윤리에 무엇을 시사하는가?"
+    },
+    {
+     "n": 163,
+     "ko": "기후정의",
+     "en": "Climate Justice",
+     "url": "https://plato.stanford.edu/entries/justice-climate/",
+     "q": "기후변화의 부담과 비용은 국가와 세대 사이에 어떻게 공정하게 나뉘어야 하는가?"
+    },
+    {
+     "n": 164,
+     "ko": "세대 간 정의",
+     "en": "Intergenerational Justice",
+     "url": "https://plato.stanford.edu/entries/justice-intergenerational/",
+     "q": "현재 세대는 과거와 미래 세대에게 정의의 의무를 지는가?"
+    },
+    {
+     "n": 165,
+     "ko": "비동일성 문제",
+     "en": "The Nonidentity Problem",
+     "url": "https://plato.stanford.edu/entries/nonidentity-problem/",
+     "q": "우리의 선택이 누가 태어날지를 바꾼다면, 그들에게 해를 끼쳤다고 할 수 있는가?"
+    },
+    {
+     "n": 166,
+     "ko": "혐오스러운 결론",
+     "en": "The Repugnant Conclusion",
+     "url": "https://plato.stanford.edu/entries/repugnant-conclusion/",
+     "q": "삶의 질이 매우 높은 소수의 세계보다 겨우 살 만한 수많은 사람의 세계가 더 낫다는 결론은 피할 수 있는가?"
+    },
+    {
+     "n": 167,
+     "ko": "자선·박애",
+     "en": "Philanthropy",
+     "url": "https://plato.stanford.edu/entries/philanthropy/",
+     "q": "공적 목적을 위한 자발적 기부는 어떤 의무와 가치를 가지며, 어떤 윤리적 문제를 낳는가?"
+    }
+   ],
+   "tier": "응용"
+  },
+  {
+   "n": 12,
+   "title": "기술·정보·기업·직업",
+   "desc": "AI·정보기술·데이터·기업·일·지식재산·문화유산·스포츠에 관한 응용윤리와 직접적인 접점.",
+   "entries": [
+    {
+     "n": 168,
+     "ko": "인공지능과 로봇의 윤리",
+     "en": "Ethics of Artificial Intelligence and Robotics",
+     "url": "https://plato.stanford.edu/entries/ethics-ai/",
+     "q": "인공지능과 로봇은 어떤 윤리적 문제를 낳으며, 그 영향은 어떻게 다스려야 하는가?"
+    },
+    {
+     "n": 169,
+     "ko": "알고리즘 공정성",
+     "en": "Algorithmic Fairness",
+     "url": "https://plato.stanford.edu/entries/algorithmic-fairness/",
+     "q": "기계학습 알고리즘이 공정하다는 것은 무엇이며, 공정성의 여러 기준은 서로 양립할 수 있는가?"
+    },
+    {
+     "n": 170,
+     "ko": "컴퓨팅과 도덕적 책임",
+     "en": "Computing and Moral Responsibility",
+     "url": "https://plato.stanford.edu/entries/computing-responsibility/",
+     "q": "컴퓨터 시스템이 관여한 결과에 대해 누가 도덕적 책임을 지는가?"
+    },
+    {
+     "n": 171,
+     "ko": "정보기술과 도덕적 가치",
+     "en": "Information Technology and Moral Values",
+     "url": "https://plato.stanford.edu/entries/it-moral-values/",
+     "q": "정보기술은 사생활·자율·공정 같은 도덕적 가치를 어떻게 바꾸어 놓는가?"
+    },
+    {
+     "n": 172,
+     "ko": "정보기술과 사생활",
+     "en": "Privacy and Information Technology",
+     "url": "https://plato.stanford.edu/entries/it-privacy/",
+     "q": "정보기술이 개인 정보를 대량으로 수집하는 시대에 사생활은 왜 가치 있고 어떻게 보호될 수 있는가?"
+    },
+    {
+     "n": 173,
+     "ko": "인터넷 연구윤리",
+     "en": "Internet Research Ethics",
+     "url": "https://plato.stanford.edu/entries/ethics-internet-research/",
+     "q": "인터넷을 통해 사람을 연구할 때 동의·사생활·위해에 관해 어떤 윤리적 문제가 생기는가?"
+    },
+    {
+     "n": 174,
+     "ko": "검색엔진과 윤리",
+     "en": "Search Engines and Ethics",
+     "url": "https://plato.stanford.edu/entries/ethics-search/",
+     "q": "검색엔진이 정보 접근을 통제하는 방식은 어떤 윤리적 책임을 낳는가?"
+    },
+    {
+     "n": 175,
+     "ko": "소셜 네트워킹과 윤리",
+     "en": "Social Networking and Ethics",
+     "url": "https://plato.stanford.edu/entries/ethics-social-networking/",
+     "q": "소셜 미디어는 우정·사생활·민주주의 같은 가치와 우리의 삶을 어떻게 바꾸는가?"
+    },
+    {
+     "n": 176,
+     "ko": "사생활",
+     "en": "Privacy",
+     "url": "https://plato.stanford.edu/entries/privacy/",
+     "q": "사생활이란 무엇이며, 그것은 왜 가치 있고 어떤 권리로 보호되어야 하는가?"
+    },
+    {
+     "n": 177,
+     "ko": "조작의 윤리",
+     "en": "The Ethics of Manipulation",
+     "url": "https://plato.stanford.edu/entries/ethics-manipulation/",
+     "q": "이유를 제시하지도 강제하지도 않고 사람의 선택을 조종하는 조작은 무엇이며 왜 잘못인가?"
+    },
+    {
+     "n": 178,
+     "ko": "기업윤리",
+     "en": "Business Ethics",
+     "url": "https://plato.stanford.edu/entries/ethics-business/",
+     "q": "기업과 시장에서의 교환은 어떤 윤리적 원칙을 따라야 하는가?"
+    },
+    {
+     "n": 179,
+     "ko": "일과 노동",
+     "en": "Philosophical Approaches to Work and Labor",
+     "url": "https://plato.stanford.edu/entries/work-labor/",
+     "q": "일이란 무엇이며, 좋은 일과 정의로운 노동 조건은 무엇을 요구하는가?"
+    },
+    {
+     "n": 180,
+     "ko": "부패",
+     "en": "Corruption",
+     "url": "https://plato.stanford.edu/entries/corruption/",
+     "q": "부패란 무엇이며, 왜 개인과 제도에 해로운가?"
+    },
+    {
+     "n": 181,
+     "ko": "지식재산",
+     "en": "Intellectual Property",
+     "url": "https://plato.stanford.edu/entries/intellectual-property/",
+     "q": "생각의 산물에 대한 재산권은 정당화될 수 있으며, 어디까지 인정되어야 하는가?"
+    },
+    {
+     "n": 182,
+     "ko": "문화유산의 윤리",
+     "en": "The Ethics of Cultural Heritage",
+     "url": "https://plato.stanford.edu/entries/ethics-cultural-heritage/",
+     "q": "문화 집단은 자기 문화의 산물을 소유하거나 통제할 특별한 권리를 가지는가?"
+    },
+    {
+     "n": 183,
+     "ko": "스포츠철학",
+     "en": "Philosophy of Sport",
+     "url": "https://plato.stanford.edu/entries/sport/",
+     "q": "스포츠란 무엇이며, 공정한 경쟁·도핑·스포츠의 가치를 어떻게 이해해야 하는가?"
+    }
+   ],
+   "tier": "응용"
+  },
+  {
+   "n": 13,
+   "title": "성·가족·출산·아동",
+   "desc": "성적 관계, 가족과 출산, 아동의 권리, 대상화·성적 폭력·성 시장·포르노그래피 등과 관련된 항목.",
+   "entries": [
+    {
+     "n": 184,
+     "ko": "성·섹슈얼리티",
+     "en": "Sex and Sexuality",
+     "url": "https://plato.stanford.edu/entries/sex-sexuality/",
+     "q": "성과 섹슈얼리티는 무엇이며, 성적 행위에 관한 도덕적 평가의 기준은 무엇인가?"
+    },
+    {
+     "n": 185,
+     "ko": "동성애",
+     "en": "Homosexuality",
+     "url": "https://plato.stanford.edu/entries/homosexuality/",
+     "q": "동성애에 대한 도덕적·법적 판단은 어떤 근거로 이루어져 왔으며 그 근거는 정당한가?"
+    },
+    {
+     "n": 186,
+     "ko": "결혼과 동거 관계",
+     "en": "Marriage and Domestic Partnership",
+     "url": "https://plato.stanford.edu/entries/marriage/",
+     "q": "결혼이란 어떤 제도이며, 국가는 결혼을 인정하고 규제해야 하는가?"
+    },
+    {
+     "n": 187,
+     "ko": "부모됨과 출산",
+     "en": "Parenthood and Procreation",
+     "url": "https://plato.stanford.edu/entries/parenthood/",
+     "q": "아이를 낳고 기르는 일에는 어떤 권리와 의무가 따르는가?"
+    },
+    {
+     "n": 188,
+     "ko": "아동의 권리",
+     "en": "Children’s Rights",
+     "url": "https://plato.stanford.edu/entries/rights-children/",
+     "q": "아동은 어떤 권리를 가지며, 그 권리는 성인의 권리와 어떻게 다른가?"
+    },
+    {
+     "n": 189,
+     "ko": "아동기 철학",
+     "en": "The Philosophy of Childhood",
+     "url": "https://plato.stanford.edu/entries/childhood/",
+     "q": "아동기란 무엇이며, 아이들의 사고·권리·좋은 삶에 대해 철학은 무엇을 말할 수 있는가?"
+    },
+    {
+     "n": 190,
+     "ko": "재생산과 가족에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on Reproduction and the Family",
+     "url": "https://plato.stanford.edu/entries/feminism-family/",
+     "q": "가족은 정의가 미치지 않는 사적 영역인가, 정의롭게 구성되어야 할 제도인가?"
+    },
+    {
+     "n": 191,
+     "ko": "강간에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on Rape",
+     "url": "https://plato.stanford.edu/entries/feminism-rape/",
+     "q": "강간은 어떻게 정의되어야 하며, 동의와 강제는 그 잘못을 이해하는 데 어떤 역할을 하는가?"
+    },
+    {
+     "n": 192,
+     "ko": "대상화에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on Objectification",
+     "url": "https://plato.stanford.edu/entries/feminism-objectification/",
+     "q": "사람, 특히 여성을 대상처럼 보거나 대하는 것은 무엇이며 왜 잘못인가?"
+    },
+    {
+     "n": 193,
+     "ko": "성 시장에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on Sex Markets",
+     "url": "https://plato.stanford.edu/entries/feminist-sex-markets/",
+     "q": "성매매와 포르노그래피 시장은 여성에게 해로운 억압인가, 존중되어야 할 선택인가?"
+    },
+    {
+     "n": 194,
+     "ko": "포르노그래피와 검열",
+     "en": "Pornography and Censorship",
+     "url": "https://plato.stanford.edu/entries/pornography-censorship/",
+     "q": "국가는 성인들이 사적으로 포르노그래피를 만들고 보는 것을 정당하게 금지할 수 있는가?"
+    }
+   ],
+   "tier": "응용"
+  },
+  {
+   "n": 14,
+   "title": "폭력·전쟁·처벌·공적 행위",
+   "desc": "자기방어와 전쟁·고문·테러, 법적 처벌과 응보, 시민불복종·공적 표현·배상·화해 및 투표의 윤리.",
+   "entries": [
+    {
+     "n": 195,
+     "ko": "전쟁",
+     "en": "War",
+     "url": "https://plato.stanford.edu/entries/war/",
+     "q": "전쟁은 도덕적으로 정당화될 수 있으며, 전쟁에서의 행위를 제약하는 원칙은 무엇인가?"
+    },
+    {
+     "n": 196,
+     "ko": "평화주의",
+     "en": "Pacifism",
+     "url": "https://plato.stanford.edu/entries/pacifism/",
+     "q": "폭력과 전쟁은 언제나 잘못인가?"
+    },
+    {
+     "n": 197,
+     "ko": "자기방어",
+     "en": "Self-Defense",
+     "url": "https://plato.stanford.edu/entries/self-defense/",
+     "q": "공격하는 사람을 해치거나 죽이는 자기방어는 어떤 근거로 허용되는가?"
+    },
+    {
+     "n": 198,
+     "ko": "테러리즘",
+     "en": "Terrorism",
+     "url": "https://plato.stanford.edu/entries/terrorism/",
+     "q": "테러리즘이란 무엇이며, 그것은 언제나 도덕적으로 잘못인가?"
+    },
+    {
+     "n": 199,
+     "ko": "고문",
+     "en": "Torture",
+     "url": "https://plato.stanford.edu/entries/torture/",
+     "q": "고문이란 무엇이며, 고문은 어떤 상황에서도 허용될 수 없는가?"
+    },
+    {
+     "n": 200,
+     "ko": "더러운 손의 문제",
+     "en": "The Problem of Dirty Hands",
+     "url": "https://plato.stanford.edu/entries/dirty-hands/",
+     "q": "정치 지도자는 큰 재난을 막기 위해 가장 깊은 도덕적 제약을 어겨도 되는가?"
+    },
+    {
+     "n": 201,
+     "ko": "법적 처벌",
+     "en": "Legal Punishment",
+     "url": "https://plato.stanford.edu/entries/legal-punishment/",
+     "q": "국가가 법을 통해 사람에게 의도적으로 고통을 주는 처벌은 어떻게 정당화되는가?"
+    },
+    {
+     "n": 202,
+     "ko": "응보적 정의",
+     "en": "Retributive Justice",
+     "url": "https://plato.stanford.edu/entries/justice-retributive/",
+     "q": "잘못을 저지른 사람은 그에 비례하는 고통을 받을 만하며, 처벌은 그 응분에 근거해야 하는가?"
+    },
+    {
+     "n": 203,
+     "ko": "형법이론",
+     "en": "Theories of Criminal Law",
+     "url": "https://plato.stanford.edu/entries/criminal-law/",
+     "q": "형법은 무엇을 위해 존재하며, 어떤 행위를 범죄로 처벌해야 하는가?"
+    },
+    {
+     "n": 204,
+     "ko": "시민불복종",
+     "en": "Civil Disobedience",
+     "url": "https://plato.stanford.edu/entries/civil-disobedience/",
+     "q": "법을 공개적으로 어기는 시민불복종은 언제 정당화되는가?"
+    },
+    {
+     "n": 205,
+     "ko": "거짓말과 기만의 정의",
+     "en": "The Definition of Lying and Deception",
+     "url": "https://plato.stanford.edu/entries/lying-definition/",
+     "q": "거짓말과 기만은 무엇이며, 둘은 어떻게 구별되는가?"
+    },
+    {
+     "n": 206,
+     "ko": "혐오표현",
+     "en": "Hate Speech",
+     "url": "https://plato.stanford.edu/entries/hate-speech/",
+     "q": "혐오표현이란 무엇이며, 그것을 법으로 규제하는 것은 표현의 자유와 양립하는가?"
+    },
+    {
+     "n": 207,
+     "ko": "화해",
+     "en": "Reconciliation",
+     "url": "https://plato.stanford.edu/entries/reconciliation/",
+     "q": "잘못과 갈등 이후의 화해란 무엇이며, 그것은 어떤 조건에서 가능하고 바람직한가?"
+    },
+    {
+     "n": 208,
+     "ko": "이행기 정의",
+     "en": "Transitional Justice",
+     "url": "https://plato.stanford.edu/entries/justice-transitional/",
+     "q": "폭력적 갈등이나 억압 체제가 끝난 뒤 정의와 평화는 어떻게 함께 추구될 수 있는가?"
+    },
+    {
+     "n": 209,
+     "ko": "흑인에 대한 배상",
+     "en": "Black Reparations",
+     "url": "https://plato.stanford.edu/entries/black-reparations/",
+     "q": "노예제와 인종차별의 역사적 부정의에 대해 흑인에게 배상할 의무가 있는가?"
+    },
+    {
+     "n": 210,
+     "ko": "투표의 윤리와 합리성",
+     "en": "The Ethics and Rationality of Voting",
+     "url": "https://plato.stanford.edu/entries/voting/",
+     "q": "개인이 투표하는 것은 합리적인가, 그리고 투표할 의무나 잘 투표할 의무가 있는가?"
+    }
+   ],
+   "tier": "응용"
+  },
+  {
+   "n": 15,
+   "title": "사회·정치·경제철학의 접점",
+   "desc": "윤리학과 맞닿는 사회·정치·경제·법철학의 확장 읽기. 이 범주는 해당 인접 분야 전체의 전수목록이 아니다.",
+   "entries": [
+    {
+     "n": 211,
+     "ko": "세계정의",
+     "en": "Global Justice",
+     "url": "https://plato.stanford.edu/entries/justice-global/",
+     "q": "정의의 요구는 국경을 넘어 전 세계 사람들에게까지 미치는가?"
+    },
+    {
+     "n": 212,
+     "ko": "국제분배정의",
+     "en": "International Distributive Justice",
+     "url": "https://plato.stanford.edu/entries/international-justice/",
+     "q": "부유한 나라와 가난한 나라 사이의 경제적 불평등은 분배정의의 문제인가?"
+    },
+    {
+     "n": 213,
+     "ko": "세계시민주의",
+     "en": "Cosmopolitanism",
+     "url": "https://plato.stanford.edu/entries/cosmopolitanism/",
+     "q": "우리는 모두 세계의 시민이며, 동포보다 인류 전체에 대한 의무가 우선하는가?"
+    },
+    {
+     "n": 214,
+     "ko": "이민",
+     "en": "Immigration",
+     "url": "https://plato.stanford.edu/entries/immigration/",
+     "q": "국가는 이민자를 거부할 권리가 있으며, 이민 정책은 어떤 정의의 요구를 따라야 하는가?"
+    },
+    {
+     "n": 215,
+     "ko": "민족주의",
+     "en": "Nationalism",
+     "url": "https://plato.stanford.edu/entries/nationalism/",
+     "q": "민족은 자기 국가를 가질 권리가 있으며, 민족주의는 도덕적으로 정당화될 수 있는가?"
+    },
+    {
+     "n": 216,
+     "ko": "애국심",
+     "en": "Patriotism",
+     "url": "https://plato.stanford.edu/entries/patriotism/",
+     "q": "자기 나라에 대한 특별한 애착은 도덕적으로 가치 있는가, 위험한가?"
+    },
+    {
+     "n": 217,
+     "ko": "연대",
+     "en": "Solidarity in Social and Political Philosophy",
+     "url": "https://plato.stanford.edu/entries/solidarity/",
+     "q": "연대란 어떤 관계이며, 그것은 사회적·정치적 의무의 근거가 될 수 있는가?"
+    },
+    {
+     "n": 218,
+     "ko": "공동선",
+     "en": "The Common Good",
+     "url": "https://plato.stanford.edu/entries/common-good/",
+     "q": "공동선이란 무엇이며, 그것은 정치 공동체에서 어떤 역할을 해야 하는가?"
+    },
+    {
+     "n": 219,
+     "ko": "공공재",
+     "en": "Public Goods",
+     "url": "https://plato.stanford.edu/entries/public-goods/",
+     "q": "국방이나 교육 같은 공공재는 왜 시장이 아니라 국가가 공급해야 하는가?"
+    },
+    {
+     "n": 220,
+     "ko": "무임승차 문제",
+     "en": "The Free Rider Problem",
+     "url": "https://plato.stanford.edu/entries/free-rider/",
+     "q": "모두에게 이로운 재화를 함께 만들 때, 기여하지 않고 혜택만 누리려는 유인은 어떻게 다루어야 하는가?"
+    },
+    {
+     "n": 221,
+     "ko": "역량 접근",
+     "en": "The Capability Approach",
+     "url": "https://plato.stanford.edu/entries/capability-approach/",
+     "q": "정의와 잘 삶은 자원이 아니라 사람이 실제로 할 수 있고 될 수 있는 역량으로 평가되어야 하는가?"
+    },
+    {
+     "n": 222,
+     "ko": "규범경제학과 경제정의",
+     "en": "Normative Economics and Economic Justice",
+     "url": "https://plato.stanford.edu/entries/economic-justice/",
+     "q": "경제학의 도구로 사회적·경제적 정의의 규범적 문제를 어떻게 다룰 수 있는가?"
+    },
+    {
+     "n": 223,
+     "ko": "재산과 소유",
+     "en": "Property and Ownership",
+     "url": "https://plato.stanford.edu/entries/property/",
+     "q": "물질적 자원에 대한 사적 소유는 어떻게 정당화되며 어떤 한계를 갖는가?"
+    },
+    {
+     "n": 224,
+     "ko": "시장",
+     "en": "Markets",
+     "url": "https://plato.stanford.edu/entries/markets/",
+     "q": "시장은 어떤 가치를 실현하며, 시장에서 거래되어서는 안 되는 것이 있는가?"
+    },
+    {
+     "n": 225,
+     "ko": "화폐와 금융",
+     "en": "Philosophy of Money and Finance",
+     "url": "https://plato.stanford.edu/entries/money-finance/",
+     "q": "화폐와 금융이란 무엇이며, 금융 제도는 어떤 윤리적·인식적 문제를 낳는가?"
+    },
+    {
+     "n": 226,
+     "ko": "재분배",
+     "en": "Redistribution",
+     "url": "https://plato.stanford.edu/entries/redistribution/",
+     "q": "국가가 부와 소득을 재분배하는 것은 언제 그리고 왜 정당한가?"
+    },
+    {
+     "n": 227,
+     "ko": "사회적 최저선·기본소득",
+     "en": "Social Minimum",
+     "url": "https://plato.stanford.edu/entries/social-minimum/",
+     "q": "모든 사람에게 기본적 필요를 충족할 최저 수준을 보장해야 하는가?"
+    },
+    {
+     "n": 228,
+     "ko": "능력주의",
+     "en": "Meritocracy",
+     "url": "https://plato.stanford.edu/entries/meritocracy/",
+     "q": "능력과 업적에 따라 지위와 보상을 나누는 사회는 정의로운가?"
+    },
+    {
+     "n": 229,
+     "ko": "교육기회 평등",
+     "en": "Equality of Educational Opportunity",
+     "url": "https://plato.stanford.edu/entries/equal-ed-opportunity/",
+     "q": "아이들의 교육 기회가 평등해야 한다는 것은 무엇을 요구하는가?"
+    },
+    {
+     "n": 230,
+     "ko": "적극적 우대조치",
+     "en": "Affirmative Action",
+     "url": "https://plato.stanford.edu/entries/affirmative-action/",
+     "q": "역사적으로 배제된 집단을 우대하는 조치는 정당화될 수 있는가?"
+    },
+    {
+     "n": 231,
+     "ko": "시민권",
+     "en": "Civil Rights",
+     "url": "https://plato.stanford.edu/entries/civil-rights/",
+     "q": "차별받지 않을 시민의 권리는 무엇이며, 어떤 근거와 범위를 갖는가?"
+    },
+    {
+     "n": 232,
+     "ko": "집단권",
+     "en": "Group Rights",
+     "url": "https://plato.stanford.edu/entries/rights-group/",
+     "q": "구성원 개인이 아니라 집단 자체가 권리를 가질 수 있는가?"
+    },
+    {
+     "n": 233,
+     "ko": "적극적 자유와 소극적 자유",
+     "en": "Positive and Negative Liberty",
+     "url": "https://plato.stanford.edu/entries/liberty-positive-negative/",
+     "q": "자유란 간섭이 없는 상태인가, 스스로 자기 삶을 통제할 수 있는 상태인가?"
+    },
+    {
+     "n": 234,
+     "ko": "결사의 자유",
+     "en": "Freedom of Association",
+     "url": "https://plato.stanford.edu/entries/freedom-association/",
+     "q": "사람들이 함께 모이고 결사를 이룰 자유는 왜 중요하며, 누구를 배제할 자유도 포함하는가?"
+    },
+    {
+     "n": 235,
+     "ko": "표현의 자유",
+     "en": "Freedom of Speech",
+     "url": "https://plato.stanford.edu/entries/freedom-speech/",
+     "q": "표현의 자유는 왜 보호되어야 하며, 어떤 표현은 제한될 수 있는가?"
+    },
+    {
+     "n": 236,
+     "ko": "자유주의",
+     "en": "Liberalism",
+     "url": "https://plato.stanford.edu/entries/liberalism/",
+     "q": "자유를 중심 가치로 삼는 자유주의는 무엇이며, 그 안의 여러 입장은 어떻게 갈리는가?"
+    },
+    {
+     "n": 237,
+     "ko": "자유지상주의",
+     "en": "Libertarianism",
+     "url": "https://plato.stanford.edu/entries/libertarianism/",
+     "q": "개인의 자유가 최고의 정치적 가치라면, 국가의 강제는 어디까지 허용되는가?"
+    },
+    {
+     "n": 238,
+     "ko": "공화주의",
+     "en": "Republicanism",
+     "url": "https://plato.stanford.edu/entries/republicanism/",
+     "q": "자유란 다른 사람의 자의적 지배를 받지 않는 상태이며, 그것은 어떤 정치 제도를 요구하는가?"
+    },
+    {
+     "n": 239,
+     "ko": "공동체주의",
+     "en": "Communitarianism",
+     "url": "https://plato.stanford.edu/entries/communitarianism/",
+     "q": "공동체가 사람의 정체성을 형성한다면, 그것은 개인주의적 정의 이론에 어떤 도전이 되는가?"
+    },
+    {
+     "n": 240,
+     "ko": "사회주의",
+     "en": "Socialism",
+     "url": "https://plato.stanford.edu/entries/socialism/",
+     "q": "생산 수단의 사회적 소유는 자본주의보다 더 정의롭고 자유로운 사회를 가능하게 하는가?"
+    },
+    {
+     "n": 241,
+     "ko": "자본주의",
+     "en": "Capitalism",
+     "url": "https://plato.stanford.edu/entries/capitalism/",
+     "q": "자본주의란 무엇이며, 그것은 정의·자유·번영의 관점에서 어떻게 평가되어야 하는가?"
+    },
+    {
+     "n": 242,
+     "ko": "민주주의",
+     "en": "Democracy",
+     "url": "https://plato.stanford.edu/entries/democracy/",
+     "q": "민주주의는 왜 정당한 정치 체제이며, 시민과 대표자는 어떤 의무를 지는가?"
+    },
+    {
+     "n": 243,
+     "ko": "정치적 의무",
+     "en": "Political Obligation",
+     "url": "https://plato.stanford.edu/entries/political-obligation/",
+     "q": "우리에게는 자기 나라의 법에 복종할 도덕적 의무가 있는가?"
+    },
+    {
+     "n": 244,
+     "ko": "법적 의무와 권위",
+     "en": "Legal Obligation and Authority",
+     "url": "https://plato.stanford.edu/entries/legal-obligation/",
+     "q": "법은 어떻게 의무를 만들어 내며, 법의 권위는 무엇에 근거하는가?"
+    },
+    {
+     "n": 245,
+     "ko": "법적 권리",
+     "en": "Legal Rights",
+     "url": "https://plato.stanford.edu/entries/legal-rights/",
+     "q": "법적 권리란 무엇이며, 그것은 다른 사람의 의무와 어떤 구조로 연결되는가?"
+    },
+    {
+     "n": 246,
+     "ko": "법의 한계",
+     "en": "The Limits of Law",
+     "url": "https://plato.stanford.edu/entries/law-limits/",
+     "q": "국가가 법으로 금지해도 되는 행위의 범위는 어디까지인가?"
+    },
+    {
+     "n": 247,
+     "ko": "법치",
+     "en": "The Rule of Law",
+     "url": "https://plato.stanford.edu/entries/rule-of-law/",
+     "q": "법의 지배란 무엇이며, 그것은 어떤 가치를 보호하는가?"
+    },
+    {
+     "n": 248,
+     "ko": "공적 이성",
+     "en": "Public Reason",
+     "url": "https://plato.stanford.edu/entries/public-reason/",
+     "q": "정치적 규칙은 그 권위 아래 있는 모든 사람이 받아들일 수 있는 이유로 정당화되어야 하는가?"
+    },
+    {
+     "n": 249,
+     "ko": "공적 정당화",
+     "en": "Public Justification",
+     "url": "https://plato.stanford.edu/entries/justification-public/",
+     "q": "정치권력의 행사는 그 대상이 되는 모든 사람에게 정당화될 수 있어야 정당한가?"
+    },
+    {
+     "n": 250,
+     "ko": "공개성",
+     "en": "Publicity",
+     "url": "https://plato.stanford.edu/entries/publicity/",
+     "q": "정치·경제 생활의 공개성과 투명성은 언제나 좋은가, 비밀이 정당한 경우가 있는가?"
+    },
+    {
+     "n": 251,
+     "ko": "원초적 입장",
+     "en": "Original Position",
+     "url": "https://plato.stanford.edu/entries/original-position/",
+     "q": "자기 처지를 모르는 무지의 베일 뒤에서 사람들은 어떤 정의의 원칙에 합의하겠는가?"
+    },
+    {
+     "n": 252,
+     "ko": "현대 사회계약론",
+     "en": "Contemporary Approaches to the Social Contract",
+     "url": "https://plato.stanford.edu/entries/contractarianism-contemporary/",
+     "q": "사회계약이라는 생각은 오늘날 정치적 정당성과 정의를 정당화하는 데 어떻게 쓰이는가?"
+    },
+    {
+     "n": 253,
+     "ko": "정치철학의 구성주의",
+     "en": "Constructivism in Political Philosophy",
+     "url": "https://plato.stanford.edu/entries/constructivism-political/",
+     "q": "정치적 도덕은 발견되는 것이 아니라 합리적 절차를 통해 구성되는 것인가?"
+    },
+    {
+     "n": 254,
+     "ko": "계약법철학",
+     "en": "Philosophy of Contract Law",
+     "url": "https://plato.stanford.edu/entries/contract-law/",
+     "q": "계약은 왜 법적 구속력을 가지며, 계약법은 어떤 가치를 보호하는가?"
+    },
+    {
+     "n": 255,
+     "ko": "불법행위법 이론",
+     "en": "Theories of the Common Law of Torts",
+     "url": "https://plato.stanford.edu/entries/tort-theories/",
+     "q": "다른 사람에게 끼친 잘못에 대해 배상하게 하는 불법행위법은 무엇을 근거로 하는가?"
+    }
+   ],
+   "tier": "인접"
+  },
+  {
+   "n": 16,
+   "title": "페미니즘·사회적 관계·배제",
+   "desc": "사회적 위치와 권력, 자율성, 성별·장애·인종과 배제에 관한 확장 읽기. 분석적 논의와 다른 철학 전통이 함께 등장하는 교차 항목도 포함한다.",
+   "entries": [
+    {
+     "n": 256,
+     "ko": "분석적 페미니즘",
+     "en": "Analytic Feminism",
+     "url": "https://plato.stanford.edu/entries/femapproach-analytic/",
+     "q": "분석철학의 개념과 방법은 페미니즘의 문제를 다루는 데 어떻게 쓰일 수 있는가?"
+    },
+    {
+     "n": 257,
+     "ko": "자율성에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on Autonomy",
+     "url": "https://plato.stanford.edu/entries/feminism-autonomy/",
+     "q": "자율성을 관계와 사회적 조건 속에서 이해하면 그것은 어떻게 달라지는가?"
+    },
+    {
+     "n": 258,
+     "ko": "장애에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on Disability",
+     "url": "https://plato.stanford.edu/entries/feminism-disability/",
+     "q": "장애인의 경험에 주목하면 몸·의존·정의에 대한 철학적 이해가 어떻게 바뀌는가?"
+    },
+    {
+     "n": 259,
+     "ko": "계급과 노동에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on Class and Work",
+     "url": "https://plato.stanford.edu/entries/feminism-class/",
+     "q": "여성의 노동과 계급적 위치는 억압과 어떻게 연결되어 있는가?"
+    },
+    {
+     "n": 260,
+     "ko": "세계화에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on Globalization",
+     "url": "https://plato.stanford.edu/entries/feminism-globalization/",
+     "q": "세계화는 세계 여러 지역 여성의 삶에 어떤 영향을 미치며, 페미니즘은 어떻게 대응해야 하는가?"
+    },
+    {
+     "n": 261,
+     "ko": "페미니스트 법철학",
+     "en": "Feminist Philosophy of Law",
+     "url": "https://plato.stanford.edu/entries/feminism-law/",
+     "q": "법 이론과 제도에 스며 있는 성별 규범과 가부장적 구조는 무엇이며 어떻게 바꿀 수 있는가?"
+    },
+    {
+     "n": 262,
+     "ko": "자유주의 페미니즘",
+     "en": "Liberal Feminism",
+     "url": "https://plato.stanford.edu/entries/feminism-liberal/",
+     "q": "여성의 자유와 평등은 자유주의 국가의 틀 안에서 실현될 수 있는가?"
+    },
+    {
+     "n": 263,
+     "ko": "성·젠더에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on Sex and Gender",
+     "url": "https://plato.stanford.edu/entries/feminism-gender/",
+     "q": "성과 젠더는 무엇이며, \"여성\"이라는 범주는 어떻게 이해해야 하는가?"
+    },
+    {
+     "n": 264,
+     "ko": "트랜스 문제에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on Trans Issues",
+     "url": "https://plato.stanford.edu/entries/feminism-trans/",
+     "q": "트랜스젠더의 경험과 이론은 젠더와 페미니즘 정치에 어떤 철학적 질문을 던지는가?"
+    },
+    {
+     "n": 265,
+     "ko": "권력에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on Power",
+     "url": "https://plato.stanford.edu/entries/feminist-power/",
+     "q": "권력이란 무엇이며, 성별 위계는 권력의 관점에서 어떻게 분석될 수 있는가?"
+    },
+    {
+     "n": 266,
+     "ko": "페미니스트 정치철학",
+     "en": "Feminist Political Philosophy",
+     "url": "https://plato.stanford.edu/entries/feminism-political/",
+     "q": "성과 젠더를 고려하면 정의·평등·공사 구분 같은 정치철학의 개념은 어떻게 바뀌는가?"
+    },
+    {
+     "n": 267,
+     "ko": "몸에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on the Body",
+     "url": "https://plato.stanford.edu/entries/feminist-body/",
+     "q": "몸은 단지 생물학적 대상인가, 사회적 의미와 경험이 새겨진 자리인가?"
+    },
+    {
+     "n": 268,
+     "ko": "자아에 대한 페미니스트 관점",
+     "en": "Feminist Perspectives on the Self",
+     "url": "https://plato.stanford.edu/entries/feminism-self/",
+     "q": "자아는 관계와 몸과 사회적 위치에 의해 어떻게 구성되는가?"
+    },
+    {
+     "n": 269,
+     "ko": "장애의 정의와 모형",
+     "en": "Disability: Definitions and Models",
+     "url": "https://plato.stanford.edu/entries/disability/",
+     "q": "장애란 무엇이며, 의료적 모형과 사회적 모형은 장애를 어떻게 다르게 이해하는가?"
+    },
+    {
+     "n": 270,
+     "ko": "비판적 장애이론",
+     "en": "Critical Disability Theory",
+     "url": "https://plato.stanford.edu/entries/disability-critical/",
+     "q": "장애를 문화적·역사적·정치적 현상으로 분석하면 무엇이 드러나는가?"
+    },
+    {
+     "n": 271,
+     "ko": "비인간화",
+     "en": "Dehumanization",
+     "url": "https://plato.stanford.edu/entries/dehumanization/",
+     "q": "누군가를 인간 이하로 대하거나 여기는 비인간화란 무엇이며, 어떻게 일어나는가?"
+    },
+    {
+     "n": 272,
+     "ko": "지배",
+     "en": "Domination",
+     "url": "https://plato.stanford.edu/entries/domination/",
+     "q": "지배란 무엇이며, 그것은 자유·평등·정의의 결여를 어떻게 설명해 주는가?"
+    },
+    {
+     "n": 273,
+     "ko": "소외",
+     "en": "Alienation",
+     "url": "https://plato.stanford.edu/entries/alienation/",
+     "q": "자기와 본래 함께 있어야 할 것 사이의 분리로서 소외는 무엇이며 왜 나쁜가?"
+    },
+    {
+     "n": 274,
+     "ko": "인정",
+     "en": "Recognition",
+     "url": "https://plato.stanford.edu/entries/recognition/",
+     "q": "다른 사람을 인정한다는 것은 무엇이며, 인정받지 못하는 것은 어떤 해악인가?"
+    },
+    {
+     "n": 275,
+     "ko": "다문화주의",
+     "en": "Multiculturalism",
+     "url": "https://plato.stanford.edu/entries/multiculturalism/",
+     "q": "문화적 다양성 앞에서 국가는 소수 문화 집단에게 특별한 권리나 보호를 주어야 하는가?"
+    },
+    {
+     "n": 276,
+     "ko": "정체성 정치",
+     "en": "Identity Politics",
+     "url": "https://plato.stanford.edu/entries/identity-politics/",
+     "q": "공유된 부정의의 경험에 근거한 정체성 정치는 어떤 정당성과 한계를 갖는가?"
+    },
+    {
+     "n": 277,
+     "ko": "식민주의",
+     "en": "Colonialism",
+     "url": "https://plato.stanford.edu/entries/colonialism/",
+     "q": "식민주의란 무엇이며, 그것은 왜 그리고 어떤 의미에서 부정의한가?"
+    },
+    {
+     "n": 278,
+     "ko": "비판적 인종철학",
+     "en": "Critical Philosophy of Race",
+     "url": "https://plato.stanford.edu/entries/critical-phil-race/",
+     "q": "인종이란 무엇이며, 인종과 인종차별에 대한 철학적 분석은 어떤 결과를 낳는가?"
+    }
+   ],
+   "tier": "인접"
+  },
+  {
+   "n": 17,
+   "title": "인식론·행위론·논리·종교·과학과의 접점",
+   "desc": "윤리학과 연결되는 인식적 규범, 종교, 게임·선택이론, 논리·행위·심리·의료·기술철학의 확장 읽기. 각 문서 전체가 윤리학만을 다루지는 않는다.",
+   "entries": [
+    {
+     "n": 279,
+     "ko": "믿음의 윤리",
+     "en": "The Ethics of Belief",
+     "url": "https://plato.stanford.edu/entries/ethics-belief/",
+     "q": "무엇을 믿어야 하는지를 규정하는 규범이 있다면, 그것은 인식적·도덕적·실용적 규범 중 무엇인가?"
+    },
+    {
+     "n": 280,
+     "ko": "덕 인식론",
+     "en": "Virtue Epistemology",
+     "url": "https://plato.stanford.edu/entries/epistemology-virtue/",
+     "q": "지식과 정당화는 지적 덕과 인지적 능력을 지닌 행위자의 성취로 이해될 수 있는가?"
+    },
+    {
+     "n": 281,
+     "ko": "신 존재에 대한 도덕적 논증",
+     "en": "Moral Arguments for the Existence of God",
+     "url": "https://plato.stanford.edu/entries/moral-arguments-god/",
+     "q": "도덕의 객관성이나 도덕적 삶의 특징은 신의 존재를 뒷받침하는가?"
+    },
+    {
+     "n": 282,
+     "ko": "서양철학에서 종교와 도덕",
+     "en": "Religion and Morality in Western Philosophy",
+     "url": "https://plato.stanford.edu/entries/religion-morality/",
+     "q": "서양철학에서 종교와 도덕은 어떻게 얽혀 왔으며, 도덕은 종교에 의존하는가?"
+    },
+    {
+     "n": 283,
+     "ko": "게임이론과 윤리",
+     "en": "Game Theory and Ethics",
+     "url": "https://plato.stanford.edu/entries/game-ethics/",
+     "q": "전략적 상호작용에 대한 게임이론은 도덕의 기원과 정당화를 설명할 수 있는가?"
+    },
+    {
+     "n": 284,
+     "ko": "죄수의 딜레마",
+     "en": "Prisoner’s Dilemma",
+     "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
+     "q": "각자 합리적으로 선택했는데 모두에게 나쁜 결과가 나온다면, 협력은 어떻게 가능한가?"
+    },
+    {
+     "n": 285,
+     "ko": "사회선택이론",
+     "en": "Social Choice Theory",
+     "url": "https://plato.stanford.edu/entries/social-choice/",
+     "q": "개인의 선호나 판단을 공정하고 합리적으로 집단의 결정으로 모을 수 있는가?"
+    },
+    {
+     "n": 286,
+     "ko": "의무논리",
+     "en": "Deontic Logic",
+     "url": "https://plato.stanford.edu/entries/logic-deontic/",
+     "q": "의무·허용·금지 같은 개념은 어떤 논리적 관계를 가지며 형식화될 수 있는가?"
+    },
+    {
+     "n": 287,
+     "ko": "선호논리",
+     "en": "Preference Logic",
+     "url": "https://plato.stanford.edu/entries/logic-preference/",
+     "q": "선호에 관한 추론은 어떤 논리적 구조를 가지며 어떻게 형식화될 수 있는가?"
+    },
+    {
+     "n": 288,
+     "ko": "선호",
+     "en": "Preferences",
+     "url": "https://plato.stanford.edu/entries/preferences/",
+     "q": "선호란 무엇이며, 합리적 선호는 어떤 논리적 성질을 가져야 하는가?"
+    },
+    {
+     "n": 289,
+     "ko": "의사결정이론",
+     "en": "Decision Theory",
+     "url": "https://plato.stanford.edu/entries/decision-theory/",
+     "q": "불확실한 상황에서 합리적인 선택은 무엇이며 어떻게 정해지는가?"
+    },
+    {
+     "n": 290,
+     "ko": "규범적 합리적 선택이론의 기대효용",
+     "en": "Normative Theories of Rational Choice: Expected Utility",
+     "url": "https://plato.stanford.edu/entries/rationality-normative-utility/",
+     "q": "불확실한 상황에서 기대효용이 가장 큰 행위를 고르는 것은 합리성의 올바른 기준인가?"
+    },
+    {
+     "n": 291,
+     "ko": "기대효용의 대안들",
+     "en": "Normative Theories of Rational Choice: Rivals to Expected Utility",
+     "url": "https://plato.stanford.edu/entries/rationality-normative-nonutility/",
+     "q": "위험에 대한 태도나 모호성을 반영하는 기대효용 이론의 대안들은 합리적 선택을 더 잘 설명하는가?"
+    },
+    {
+     "n": 292,
+     "ko": "도구적 합리성",
+     "en": "Instrumental Rationality",
+     "url": "https://plato.stanford.edu/entries/rationality-instrumental/",
+     "q": "목적을 위해 알맞은 수단을 택하라는 요구는 어떤 근거로 합리성의 요구가 되는가?"
+    },
+    {
+     "n": 293,
+     "ko": "구조적 합리성",
+     "en": "Structural Rationality",
+     "url": "https://plato.stanford.edu/entries/rationality-structural/",
+     "q": "믿음과 의도가 서로 일관되어야 한다는 합리성 요구는 어디서 오며 얼마나 구속력이 있는가?"
+    },
+    {
+     "n": 294,
+     "ko": "제한된 합리성",
+     "en": "Bounded Rationality",
+     "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+     "q": "시간·정보·계산 능력이 제한된 존재에게 합리성은 무엇을 요구하는가?"
+    },
+    {
+     "n": 295,
+     "ko": "위험",
+     "en": "Risk",
+     "url": "https://plato.stanford.edu/entries/risk/",
+     "q": "위험이란 무엇이며, 불확실한 결과를 인식적·윤리적으로 어떻게 평가해야 하는가?"
+    },
+    {
+     "n": 296,
+     "ko": "변형적 경험",
+     "en": "Transformative Experience",
+     "url": "https://plato.stanford.edu/entries/transformative-experience/",
+     "q": "겪어 보기 전에는 무엇인지 알 수 없는 경험을 두고 어떻게 합리적으로 선택할 수 있는가?"
+    },
+    {
+     "n": 297,
+     "ko": "인격동일성과 윤리",
+     "en": "Personal Identity and Ethics",
+     "url": "https://plato.stanford.edu/entries/identity-ethics/",
+     "q": "시간에 걸쳐 내가 같은 사람이라는 사실은 책임·보상·자기 이익에 대한 관심을 어떻게 정당화하는가?"
+    },
+    {
+     "n": 298,
+     "ko": "행위",
+     "en": "Action",
+     "url": "https://plato.stanford.edu/entries/action/",
+     "q": "행위란 무엇이며, 단순히 일어나는 일과 우리가 하는 일은 어떻게 다른가?"
+    },
+    {
+     "n": 299,
+     "ko": "행위주체성",
+     "en": "Agency",
+     "url": "https://plato.stanford.edu/entries/agency/",
+     "q": "행위자란 무엇이며, 행위할 수 있는 능력은 어떻게 이해되어야 하는가?"
+    },
+    {
+     "n": 300,
+     "ko": "의도",
+     "en": "Intention",
+     "url": "https://plato.stanford.edu/entries/intention/",
+     "q": "의도란 무엇이며, 미래에 대한 의도와 행위 속의 의도는 어떻게 관련되는가?"
+    },
+    {
+     "n": 301,
+     "ko": "실천이성과 행위의 구조",
+     "en": "Practical Reason and the Structure of Actions",
+     "url": "https://plato.stanford.edu/entries/practical-reason-action/",
+     "q": "실천적 추론은 무엇을 할지를 알아내는 것이며, 그 형식은 행위의 구조에서 나오는가?"
+    },
+    {
+     "n": 302,
+     "ko": "욕구",
+     "en": "Desire",
+     "url": "https://plato.stanford.edu/entries/desire/",
+     "q": "욕구란 어떤 마음 상태이며, 행위와 쾌락과 가치에 어떤 관계를 갖는가?"
+    },
+    {
+     "n": 303,
+     "ko": "감정",
+     "en": "Emotion",
+     "url": "https://plato.stanford.edu/entries/emotion/",
+     "q": "감정이란 무엇이며, 그것은 판단·지각·느낌 중 무엇에 가까운가?"
+    },
+    {
+     "n": 304,
+     "ko": "공동 행위주체성",
+     "en": "Shared Agency",
+     "url": "https://plato.stanford.edu/entries/shared-agency/",
+     "q": "개인들이 함께 무언가를 한다는 것은 각자의 행위를 넘어 무엇을 요구하는가?"
+    },
+    {
+     "n": 305,
+     "ko": "집단적 지향성",
+     "en": "Collective Intentionality",
+     "url": "https://plato.stanford.edu/entries/collective-intentionality/",
+     "q": "여러 사람의 마음이 함께 무엇을 지향한다는 것은 어떻게 가능한가?"
+    },
+    {
+     "n": 306,
+     "ko": "사회규범",
+     "en": "Social Norms",
+     "url": "https://plato.stanford.edu/entries/social-norms/",
+     "q": "사회규범이란 무엇이며, 그것은 어떻게 생겨나고 유지되며 행동을 이끄는가?"
+    },
+    {
+     "n": 307,
+     "ko": "진정성",
+     "en": "Authenticity",
+     "url": "https://plato.stanford.edu/entries/authenticity/",
+     "q": "진정한 자기 자신으로 산다는 것은 무엇이며, 왜 가치 있게 여겨지는가?"
+    },
+    {
+     "n": 308,
+     "ko": "직관",
+     "en": "Intuition",
+     "url": "https://plato.stanford.edu/entries/intuition/",
+     "q": "직관이란 무엇이며, 철학적 탐구에서 증거로 쓰일 자격이 있는가?"
+    },
+    {
+     "n": 309,
+     "ko": "사고실험",
+     "en": "Thought Experiments",
+     "url": "https://plato.stanford.edu/entries/thought-experiment/",
+     "q": "실험 없이 상상만으로 하는 사고실험은 어떻게 세계에 대한 지식을 줄 수 있는가?"
+    },
+    {
+     "n": 310,
+     "ko": "실험철학",
+     "en": "Experimental Philosophy",
+     "url": "https://plato.stanford.edu/entries/experimental-philosophy/",
+     "q": "경험적 방법으로 사람들의 직관을 조사하는 일은 철학적 질문에 어떤 도움을 주는가?"
+    },
+    {
+     "n": 311,
+     "ko": "교육철학",
+     "en": "Philosophy of Education",
+     "url": "https://plato.stanford.edu/entries/education-philosophy/",
+     "q": "교육의 목적은 무엇이며, 무엇을 어떻게 가르쳐야 하는가?"
+    },
+    {
+     "n": 312,
+     "ko": "의학철학",
+     "en": "Philosophy of Medicine",
+     "url": "https://plato.stanford.edu/entries/medicine/",
+     "q": "의학의 이론·연구·실천에는 어떤 형이상학적·인식론적 문제가 있는가?"
+    },
+    {
+     "n": 313,
+     "ko": "생명의학철학",
+     "en": "Philosophy of Biomedicine",
+     "url": "https://plato.stanford.edu/entries/biomedicine/",
+     "q": "생명의학은 어떤 철학적 전제와 제도적 틀을 가지며, 그 한계는 무엇인가?"
+    },
+    {
+     "n": 314,
+     "ko": "건강과 질병의 개념",
+     "en": "Concepts of Disease and Health",
+     "url": "https://plato.stanford.edu/entries/health-disease/",
+     "q": "건강과 질병이란 무엇이며, 그것은 생물학적 사실인가 가치 판단인가?"
+    },
+    {
+     "n": 315,
+     "ko": "정신의학철학",
+     "en": "Philosophy of Psychiatry",
+     "url": "https://plato.stanford.edu/entries/psychiatry/",
+     "q": "정신 장애란 무엇이며, 정신의학의 분류와 설명은 어떤 철학적 문제를 낳는가?"
+    },
+    {
+     "n": 316,
+     "ko": "심리치료철학",
+     "en": "Philosophy of Psychotherapy",
+     "url": "https://plato.stanford.edu/entries/psychotherapy/",
+     "q": "심리치료는 어떻게 작동하며, 그것이 치료하는 것은 무엇인가?"
+    },
+    {
+     "n": 317,
+     "ko": "기술철학",
+     "en": "Philosophy of Technology",
+     "url": "https://plato.stanford.edu/entries/technology/",
+     "q": "기술이란 무엇이며, 기술은 인간의 삶과 가치를 어떻게 바꾸어 놓는가?"
+    },
+    {
+     "n": 318,
+     "ko": "생물학적 이타주의",
+     "en": "Biological Altruism",
+     "url": "https://plato.stanford.edu/entries/altruism-biological/",
+     "q": "자기 번식 적합도를 희생하며 남을 돕는 행동은 자연선택으로 어떻게 진화할 수 있는가?"
+    },
+    {
+     "n": 319,
+     "ko": "고통",
+     "en": "Pain",
+     "url": "https://plato.stanford.edu/entries/pain/",
+     "q": "고통이란 무엇이며, 그것은 몸의 상태를 지각하는 것인가 느낌인가?"
+    },
+    {
+     "n": 320,
+     "ko": "동물의 의식",
+     "en": "Animal Consciousness",
+     "url": "https://plato.stanford.edu/entries/consciousness-animal/",
+     "q": "문어나 벌 같은 동물에게도 의식적 경험이 있으며, 우리는 그것을 어떻게 알 수 있는가?"
+    },
+    {
+     "n": 321,
+     "ko": "허구주의",
+     "en": "Fictionalism",
+     "url": "https://plato.stanford.edu/entries/fictionalism/",
+     "q": "어떤 담론의 주장은 문자 그대로의 진리가 아니라 유용한 허구로 이해되어야 하는가?"
+    }
+   ],
+   "tier": "인접"
+  },
+  {
+   "n": 18,
+   "title": "고전적 문제 설정·근대 윤리학의 배경",
+   "desc": "현대 분석윤리학이 논쟁의 배경으로 삼는 고전·근대 윤리학과 영미 도덕철학의 주요 흐름. 분석철학 이전의 사상가를 분석철학자로 분류한 것은 아니다.",
+   "entries": [
+    {
+     "n": 322,
+     "ko": "아리스토텔레스 윤리학",
+     "en": "Aristotle’s Ethics",
+     "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+     "q": "좋은 삶이란 무엇이며, 덕과 실천적 지혜는 행복에 어떻게 기여하는가?"
+    },
+    {
+     "n": 323,
+     "ko": "고대 윤리학",
+     "en": "Ancient Ethical Theory",
+     "url": "https://plato.stanford.edu/entries/ethics-ancient/",
+     "q": "고대 윤리학은 좋은 삶과 덕에 대해 무엇을 물었으며, 현대 윤리학과 어떻게 다른가?"
+    },
+    {
+     "n": 324,
+     "ko": "아퀴나스의 도덕·정치·법철학",
+     "en": "Aquinas’ Moral, Political, and Legal Philosophy",
+     "url": "https://plato.stanford.edu/entries/aquinas-moral-political/",
+     "q": "인간의 선을 지향하는 실천이성은 도덕·정치·법의 원리를 어떻게 정초하는가?"
+    },
+    {
+     "n": 325,
+     "ko": "칸트 도덕철학",
+     "en": "Kant’s Moral Philosophy",
+     "url": "https://plato.stanford.edu/entries/kant-moral/",
+     "q": "도덕의 최고 원리는 이성 자체가 요구하는 무조건적 명령인가?"
+    },
+    {
+     "n": 326,
+     "ko": "칸트와 흄의 도덕철학",
+     "en": "Kant and Hume on Morality",
+     "url": "https://plato.stanford.edu/entries/kant-hume-morality/",
+     "q": "도덕은 이성에 근거하는가, 감정에 근거하는가?"
+    },
+    {
+     "n": 327,
+     "ko": "홉스의 도덕·정치철학",
+     "en": "Hobbes’s Moral and Political Philosophy",
+     "url": "https://plato.stanford.edu/entries/hobbes-moral/",
+     "q": "자연 상태의 공포에서 벗어나기 위해 사람들은 어떤 정치적 권위에 복종해야 하는가?"
+    },
+    {
+     "n": 328,
+     "ko": "로크 도덕철학",
+     "en": "Locke’s Moral Philosophy",
+     "url": "https://plato.stanford.edu/entries/locke-moral/",
+     "q": "경험론의 틀 안에서 도덕적 지식과 의무는 어떻게 설명될 수 있는가?"
+    },
+    {
+     "n": 329,
+     "ko": "흄 도덕철학",
+     "en": "Hume’s Moral Philosophy",
+     "url": "https://plato.stanford.edu/entries/hume-moral/",
+     "q": "이성은 정념의 노예이며, 도덕적 구별은 이성이 아니라 감정에서 나오는가?"
+    },
+    {
+     "n": 330,
+     "ko": "애덤 스미스의 도덕·정치철학",
+     "en": "Adam Smith’s Moral and Political Philosophy",
+     "url": "https://plato.stanford.edu/entries/smith-moral-political/",
+     "q": "공정한 관찰자의 공감이 도덕 판단의 기준이 될 수 있으며, 그것은 상업 사회의 정치와 어떻게 이어지는가?"
+    },
+    {
+     "n": 331,
+     "ko": "버틀러 도덕철학",
+     "en": "Joseph Butler’s Moral Philosophy",
+     "url": "https://plato.stanford.edu/entries/butler-moral/",
+     "q": "자기애와 양심은 서로 충돌하는가, 아니면 제대로 이해하면 같은 방향을 가리키는가?"
+    },
+    {
+     "n": 332,
+     "ko": "리드 윤리학",
+     "en": "Reid’s Ethics",
+     "url": "https://plato.stanford.edu/entries/reid-ethics/",
+     "q": "도덕적 구별은 이성의 직관에서 오는가 감정에서 오는가, 그리고 상식은 이 논쟁에서 어떤 권위를 가지는가?"
+    },
+    {
+     "n": 333,
+     "ko": "샤프츠베리",
+     "en": "Lord Shaftesbury [Anthony Ashley Cooper, 3rd Earl of Shaftesbury]",
+     "url": "https://plato.stanford.edu/entries/shaftesbury/",
+     "q": "인간에게는 미와 덕을 알아보는 타고난 도덕감이 있으며, 덕은 이기심이 아닌 조화에서 나오는가?"
+    },
+    {
+     "n": 334,
+     "ko": "프랜시스 허치슨",
+     "en": "Francis Hutcheson",
+     "url": "https://plato.stanford.edu/entries/hutcheson/",
+     "q": "우리는 이익과 무관하게 덕을 승인하는 도덕감을 가지며, 최대 다수의 최대 행복이 선의 척도인가?"
+    },
+    {
+     "n": 335,
+     "ko": "리처드 프라이스",
+     "en": "Richard Price",
+     "url": "https://plato.stanford.edu/entries/richard-price/",
+     "q": "옳고 그름은 감정이 아니라 지성이 직접 파악하는 객관적 성질인가?"
+    },
+    {
+     "n": 336,
+     "ko": "새뮤얼 클라크",
+     "en": "Samuel Clarke",
+     "url": "https://plato.stanford.edu/entries/clarke/",
+     "q": "도덕적 의무는 사물의 영원한 적합성처럼 수학적 진리만큼 필연적인가?"
+    },
+    {
+     "n": 337,
+     "ko": "버나드 맨더빌",
+     "en": "Bernard Mandeville",
+     "url": "https://plato.stanford.edu/entries/mandeville/",
+     "q": "사적인 악덕이 공적인 이익을 낳는다면, 덕은 사회 번영에 정말 필요한가?"
+    },
+    {
+     "n": 338,
+     "ko": "제러미 벤담",
+     "en": "Jeremy Bentham",
+     "url": "https://plato.stanford.edu/entries/bentham/",
+     "q": "쾌락과 고통의 계산이 법과 도덕을 개혁하는 유일한 원리가 될 수 있는가?"
+    },
+    {
+     "n": 339,
+     "ko": "밀의 도덕·정치철학",
+     "en": "Mill’s Moral and Political Philosophy",
+     "url": "https://plato.stanford.edu/entries/mill-moral-political/",
+     "q": "행복의 원리는 자유·개인성·쾌락의 질적 차이를 존중하면서도 도덕의 기초가 될 수 있는가?"
+    },
+    {
+     "n": 340,
+     "ko": "공리주의의 역사",
+     "en": "The History of Utilitarianism",
+     "url": "https://plato.stanford.edu/entries/utilitarianism-history/",
+     "q": "행위의 도덕적 성질은 오직 그 결과가 낳는 행복에 달려 있다는 생각은 어떻게 형성되고 다듬어졌는가?"
+    },
+    {
+     "n": 341,
+     "ko": "헨리 시지윅",
+     "en": "Henry Sidgwick",
+     "url": "https://plato.stanford.edu/entries/sidgwick/",
+     "q": "상식 도덕, 이기주의, 공리주의를 체계적으로 비교하면 실천이성의 이원성은 해소될 수 있는가?"
+    },
+    {
+     "n": 342,
+     "ko": "T. H. 그린",
+     "en": "Thomas Hill Green",
+     "url": "https://plato.stanford.edu/entries/green/",
+     "q": "자기실현과 공동선의 이념은 자유주의적 개인주의를 어떻게 넘어서는가?"
+    },
+    {
+     "n": 343,
+     "ko": "브래들리 도덕철학",
+     "en": "Bradley’s Moral Philosophy",
+     "url": "https://plato.stanford.edu/entries/bradley-moral/",
+     "q": "'나의 자리와 그 의무'를 넘어 도덕은 자기실현이라는 이상을 어떻게 추구하는가?"
+    },
+    {
+     "n": 344,
+     "ko": "메리 울스턴크래프트",
+     "en": "Mary Wollstonecraft",
+     "url": "https://plato.stanford.edu/entries/wollstonecraft/",
+     "q": "여성의 열등함은 본성이 아니라 교육과 사회가 만든 것이며, 덕과 이성은 성별을 가리지 않는가?"
+    },
+    {
+     "n": 345,
+     "ko": "해리엇 테일러 밀",
+     "en": "Harriet Taylor Mill",
+     "url": "https://plato.stanford.edu/entries/harriet-mill/",
+     "q": "여성의 평등과 자유에 대한 밀의 사상에서 해리엇 테일러의 몫은 무엇이었으며, 그녀 자신의 주장은 무엇인가?"
+    },
+    {
+     "n": 346,
+     "ko": "윌리엄 고드윈",
+     "en": "William Godwin",
+     "url": "https://plato.stanford.edu/entries/godwin/",
+     "q": "정부는 의존과 무지를 낳는 부패한 힘이며, 이성과 공평한 정의만으로 사회를 이끌 수 있는가?"
+    },
+    {
+     "n": 347,
+     "ko": "듀이 도덕철학",
+     "en": "Dewey’s Moral Philosophy",
+     "url": "https://plato.stanford.edu/entries/dewey-moral/",
+     "q": "도덕은 고정된 규칙이 아니라 상황 속 문제를 지성적으로 탐구하고 성장해 가는 과정인가?"
+    }
+   ],
+   "tier": "철학사"
+  },
+  {
+   "n": 19,
+   "title": "분석윤리학·도덕철학의 주요 사상가",
+   "desc": "분석윤리학·도덕심리학·정치철학에 관련된 주요 사상가의 공개 항목. 독립 인물 항목이 확인되지 않은 철학자는 임의의 링크를 만들지 않았다.",
+   "entries": [
+    {
+     "n": 348,
+     "ko": "G. E. 무어 도덕철학",
+     "en": "Moore’s Moral Philosophy",
+     "url": "https://plato.stanford.edu/entries/moore-moral/",
+     "q": "'좋음'은 정의할 수 없는 단순한 비자연적 성질이며, 그렇다면 우리는 무엇을 해야 하는가?"
+    },
+    {
+     "n": 349,
+     "ko": "H. A. 프리처드",
+     "en": "Harold Arthur Prichard",
+     "url": "https://plato.stanford.edu/entries/prichard/",
+     "q": "도덕적 의무는 다른 무엇으로부터 증명되는가, 아니면 직접 깨닫는 것인가?"
+    },
+    {
+     "n": 350,
+     "ko": "W. D. 로스",
+     "en": "William David Ross",
+     "url": "https://plato.stanford.edu/entries/william-david-ross/",
+     "q": "서로 충돌할 수 있는 일응의 의무들이 여럿 있다면, 실제 의무는 어떻게 결정되는가?"
+    },
+    {
+     "n": 351,
+     "ko": "C. D. 브로드",
+     "en": "Charlie Dunbar Broad",
+     "url": "https://plato.stanford.edu/entries/broad/",
+     "q": "도덕 이론들을 의무론과 목적론으로 나눌 수 있으며, 윤리적 개념은 자연적 성질로 환원되는가?"
+    },
+    {
+     "n": 352,
+     "ko": "A. J. 에이어",
+     "en": "Alfred Jules Ayer",
+     "url": "https://plato.stanford.edu/entries/ayer/",
+     "q": "도덕 판단은 검증할 수 없으므로 참도 거짓도 아니고 단지 감정의 표현일 뿐인가?"
+    },
+    {
+     "n": 353,
+     "ko": "찰스 레슬리 스티븐슨",
+     "en": "Charles Leslie Stevenson",
+     "url": "https://plato.stanford.edu/entries/stevenson/",
+     "q": "도덕 용어는 감정과 태도를 표현하고 타인의 태도에 영향을 주려는 말이라면, 도덕 논쟁은 어떻게 가능한가?"
+    },
+    {
+     "n": 354,
+     "ko": "R. M. 헤어",
+     "en": "Richard Mervyn Hare",
+     "url": "https://plato.stanford.edu/entries/hare/",
+     "q": "도덕 판단은 보편화 가능한 처방이며, 이 논리만으로 공리주의적 결론에 이를 수 있는가?"
+    },
+    {
+     "n": 355,
+     "ko": "G. E. M. 앤스콤",
+     "en": "Gertrude Elizabeth Margaret Anscombe",
+     "url": "https://plato.stanford.edu/entries/anscombe/",
+     "q": "'도덕적 의무' 개념은 그 근거가 사라졌는데도 쓰이고 있으며, 의도와 행위는 어떻게 이해되어야 하는가?"
+    },
+    {
+     "n": 356,
+     "ko": "필리파 풋",
+     "en": "Philippa Foot",
+     "url": "https://plato.stanford.edu/entries/philippa-foot/",
+     "q": "도덕적 선은 생물이 잘 사는 방식처럼 자연적 좋음의 일종일 수 있는가?"
+    },
+    {
+     "n": 357,
+     "ko": "아이리스 머독",
+     "en": "Iris Murdoch",
+     "url": "https://plato.stanford.edu/entries/murdoch/",
+     "q": "도덕의 핵심은 선택의 순간보다 타인을 사랑 어린 주의로 바라보는 일에 있는가?"
+    },
+    {
+     "n": 358,
+     "ko": "버나드 윌리엄스",
+     "en": "Bernard Williams",
+     "url": "https://plato.stanford.edu/entries/williams-bernard/",
+     "q": "윤리를 하나의 이론으로 체계화하는 것은 우리의 삶과 정체성을 왜곡하는가?"
+    },
+    {
+     "n": 359,
+     "ko": "존 롤스",
+     "en": "John Rawls",
+     "url": "https://plato.stanford.edu/entries/rawls/",
+     "q": "자유롭고 평등한 시민들이 공정하게 합의할 정의의 원칙은 무엇인가?"
+    },
+    {
+     "n": 360,
+     "ko": "노직 정치철학",
+     "en": "Robert Nozick’s Political Philosophy",
+     "url": "https://plato.stanford.edu/entries/nozick-political/",
+     "q": "정당하게 취득하고 이전한 것에 대한 권리가 있다면, 최소국가 이상의 국가는 정당화될 수 없는가?"
+    },
+    {
+     "n": 361,
+     "ko": "P. F. 스트로슨",
+     "en": "Peter Frederick Strawson",
+     "url": "https://plato.stanford.edu/entries/strawson/",
+     "q": "칭찬과 비난 같은 반응적 태도는 결정론이 참이더라도 정당할 수 있는가?"
+    },
+    {
+     "n": 362,
+     "ko": "러셀 도덕철학",
+     "en": "Russell’s Moral Philosophy",
+     "url": "https://plato.stanford.edu/entries/russell-moral/",
+     "q": "선은 객관적 성질인가 욕망의 문제인가, 그리고 윤리학은 정치적 실천과 어떻게 연결되는가?"
+    },
+    {
+     "n": 363,
+     "ko": "루스 바컨 마커스",
+     "en": "Ruth Barcan Marcus",
+     "url": "https://plato.stanford.edu/entries/ruth-barcan-marcus/",
+     "q": "도덕적 딜레마는 실재하며, 의무 간의 충돌은 도덕 체계의 비일관성을 뜻하는가?"
+    },
+    {
+     "n": 364,
+     "ko": "리처드 로티",
+     "en": "Richard Rorty",
+     "url": "https://plato.stanford.edu/entries/rorty/",
+     "q": "진리와 객관성의 토대를 찾는 철학을 버리고, 연대와 대화로 도덕을 이해할 수 있는가?"
+    }
+   ],
+   "tier": "철학사"
+  }
+ ],
+ "issues": [
+  {
+   "name": "에우튀프론 문제",
+   "url": "https://plato.stanford.edu/entries/metaethics/#EutPro",
+   "q": "신이 명령해서 옳은 것인가, 옳기 때문에 신이 명령하는 것인가?",
+   "loc": "메타윤리학 §2"
+  },
+  {
+   "name": "사실과 당위의 간극·열린 질문 논증",
+   "url": "https://plato.stanford.edu/entries/metaethics/#IsOOpeQueArg",
+   "q": "'이다'에서 '해야 한다'를 이끌어 낼 수 있으며, '좋음'을 자연적 성질로 정의하면 늘 열린 질문이 남는가?",
+   "loc": "메타윤리학 §4"
+  },
+  {
+   "name": "도덕적 오류이론·매키의 기이성 논증",
+   "url": "https://plato.stanford.edu/entries/moral-anti-realism/#ErroTheo",
+   "q": "도덕 판단은 객관적 사실을 주장하지만 그런 기이한 사실은 없으므로 모두 거짓인가?",
+   "loc": "도덕적 반실재론 §3.2"
+  },
+  {
+   "name": "도덕적 주관주의",
+   "url": "https://plato.stanford.edu/entries/moral-cognitivism/#ContCognSubj",
+   "q": "도덕 판단은 말하는 사람의 태도에 대한 참이나 거짓인 보고에 불과한가?",
+   "loc": "도덕적 인지주의와 비인지주의 §1.3"
+  },
+  {
+   "name": "정서주의",
+   "url": "https://plato.stanford.edu/entries/moral-cognitivism/#Emot",
+   "q": "\"도둑질은 나쁘다\"는 말은 사실을 진술하는 것이 아니라 혐오의 감정을 표현하는 것인가?",
+   "loc": "도덕적 인지주의와 비인지주의 §2.1"
+  },
+  {
+   "name": "보편적 처방주의",
+   "url": "https://plato.stanford.edu/entries/moral-cognitivism/#PresUnivPres",
+   "q": "도덕 판단은 명령문처럼 행위를 처방하며, 그 처방은 모든 비슷한 경우에 보편적으로 적용되어야 하는가?",
+   "loc": "도덕적 인지주의와 비인지주의 §2.2"
+  },
+  {
+   "name": "준실재론",
+   "url": "https://plato.stanford.edu/entries/moral-cognitivism/#QuasReal",
+   "q": "비실재론자도 도덕적 참, 객관성, 믿음에 대해 실재론자처럼 말할 권리를 얻을 수 있는가?",
+   "loc": "도덕적 인지주의와 비인지주의 §2.3"
+  },
+  {
+   "name": "표현주의",
+   "url": "https://plato.stanford.edu/entries/moral-cognitivism/#Expr",
+   "q": "도덕적 문장은 찬성하거나 반대하는 태도를 표현하는 관습적 장치인가?",
+   "loc": "도덕적 인지주의와 비인지주의 §2.4"
+  },
+  {
+   "name": "규범 표현주의·계획 표현주의",
+   "url": "https://plato.stanford.edu/entries/moral-cognitivism/#NormExprPlanExpr",
+   "q": "합리성과 도덕에 관한 판단은 규범을 받아들이거나 계획을 세우는 태도의 표현인가?",
+   "loc": "도덕적 인지주의와 비인지주의 §2.5"
+  },
+  {
+   "name": "도덕적 허구주의와 혼합 이론",
+   "url": "https://plato.stanford.edu/entries/moral-cognitivism/#BordCaseHybrTheo",
+   "q": "도덕 판단은 믿음과 욕구의 성격을 함께 지닌 혼합적 상태일 수 있는가?",
+   "loc": "도덕적 인지주의와 비인지주의 §2.6"
+  },
+  {
+   "name": "동기 내재주의",
+   "url": "https://plato.stanford.edu/entries/moral-cognitivism/#MotiInteActiGuidCharMoraJudg",
+   "q": "진심으로 무언가를 옳다고 판단하면 반드시 그렇게 행동할 동기가 생기는가?",
+   "loc": "도덕적 인지주의와 비인지주의 §3.3"
+  },
+  {
+   "name": "프레게–기치 문제",
+   "url": "https://plato.stanford.edu/entries/moral-cognitivism/#EmbeProb",
+   "q": "\"거짓말이 나쁘다면 동생에게 거짓말을 시키는 것도 나쁘다\" 같은 조건문 속에서 표현주의는 도덕어의 의미를 설명할 수 있는가?",
+   "loc": "도덕적 인지주의와 비인지주의 §4.1"
+  },
+  {
+   "name": "고전적 공리주의",
+   "url": "https://plato.stanford.edu/entries/consequentialism/#ClasUtil",
+   "q": "옳은 행위는 모든 사람의 쾌락 총량을 가장 크게 만드는 행위인가?",
+   "loc": "결과주의 §1"
+  },
+  {
+   "name": "실제 결과와 기대 결과",
+   "url": "https://plato.stanford.edu/entries/consequentialism/#WhicConsActuVsExpeCons",
+   "q": "행위의 옳음은 실제로 일어난 결과에 달려 있는가, 행위자가 예상할 수 있었던 결과에 달려 있는가?",
+   "loc": "결과주의 §4"
+  },
+  {
+   "name": "도덕의 과도한 요구 문제",
+   "url": "https://plato.stanford.edu/entries/consequentialism/#ConsForWhomLimiDemaMora",
+   "q": "결과주의는 언제나 최선을 요구함으로써 개인의 삶과 선택의 자유를 지나치게 빼앗는가?",
+   "loc": "결과주의 §6"
+  },
+  {
+   "name": "돌봄윤리·관계적 윤리",
+   "url": "https://plato.stanford.edu/entries/feminism-ethics/#EthiCareFemiGendApprMora",
+   "q": "돌봄 관계와 의존성을 도덕의 중심에 두면 정의 중심 윤리가 놓친 무엇이 드러나는가?",
+   "loc": "페미니스트 윤리학 §2.2"
+  },
+  {
+   "name": "실천적 지혜",
+   "url": "https://plato.stanford.edu/entries/ethics-virtue/#PracWisd",
+   "q": "실천적 지혜 없이도 진정한 덕을 가질 수 있는가?",
+   "loc": "덕 윤리학 §1.2"
+  },
+  {
+   "name": "행복주의적 덕 윤리",
+   "url": "https://plato.stanford.edu/entries/ethics-virtue/#EudaVirtEthi",
+   "q": "덕이란 잘 사는 삶(에우다이모니아)을 이루거나 그 일부가 되는 성품인가?",
+   "loc": "덕 윤리학 §2.1"
+  },
+  {
+   "name": "모범 중심의 덕 윤리",
+   "url": "https://plato.stanford.edu/entries/ethics-virtue/#AgenBaseExemVirtEthi",
+   "q": "덕의 규범성은 행복이 아니라 훌륭한 사람의 동기나 모범에서 직접 나오는가?",
+   "loc": "덕 윤리학 §2.2"
+  },
+  {
+   "name": "정언명령·가언명령",
+   "url": "https://plato.stanford.edu/entries/kant-moral/#CatHypImp",
+   "q": "도덕 법칙은 원하는 목적과 무관하게 무조건 명령하는가?",
+   "loc": "칸트 도덕철학 §4"
+  },
+  {
+   "name": "보편법칙 정식",
+   "url": "https://plato.stanford.edu/entries/kant-moral/#ForUniLawNat",
+   "q": "내 행위 준칙이 모두가 따르는 보편 법칙이 되기를 일관되게 의지할 수 있는가?",
+   "loc": "칸트 도덕철학 §5"
+  },
+  {
+   "name": "인간성 정식",
+   "url": "https://plato.stanford.edu/entries/kant-moral/#HumFor",
+   "q": "인간을 결코 단지 수단으로만 대하지 말고 언제나 목적으로 대하라는 것은 무엇을 요구하는가?",
+   "loc": "칸트 도덕철학 §6"
+  },
+  {
+   "name": "목적의 왕국 정식",
+   "url": "https://plato.stanford.edu/entries/kant-moral/#KinEndFor",
+   "q": "이성적 존재들이 서로를 목적으로 대하는 공동체의 입법자로서 행위한다는 것은 무엇을 뜻하는가?",
+   "loc": "칸트 도덕철학 §8"
+  },
+  {
+   "name": "로스의 일응의 의무",
+   "url": "https://plato.stanford.edu/entries/william-david-ross/#Rig",
+   "q": "신의, 보상, 감사, 정의, 선행 등의 의무가 충돌할 때 무엇이 우선하는지 어떻게 아는가?",
+   "loc": "W. D. 로스 §4.1"
+  },
+  {
+   "name": "스캔런의 합당한 거부 기준",
+   "url": "https://plato.stanford.edu/entries/contractualism/#ReaRej",
+   "q": "어떤 원칙이 옳지 않다는 것은, 누군가 그것을 합당하게 거부할 수 있다는 뜻인가?",
+   "loc": "계약주의 §3.1"
+  },
+  {
+   "name": "트롤리 문제",
+   "url": "https://plato.stanford.edu/entries/doing-allowing/#TrolProbDoinDist",
+   "q": "다섯 명을 구하려고 한 명을 죽이는 것과 죽게 내버려 두는 것은 도덕적으로 다른가?",
+   "loc": "해를 가함과 방치함 §3"
+  },
+  {
+   "name": "성품에 대한 상황주의 논쟁",
+   "url": "https://plato.stanford.edu/entries/moral-character-empirical/#SituPhil",
+   "q": "상황이 행동을 좌우한다는 심리학의 발견은 안정된 성품과 덕의 존재를 부정하는가?",
+   "loc": "도덕적 성품의 경험적 연구 §1"
+  },
+  {
+   "name": "도덕적 진보와 진화론",
+   "url": "https://plato.stanford.edu/entries/morality-biology/#QueMorPro",
+   "q": "진화가 만든 도덕적 성향을 넘어서 도덕이 실제로 진보할 수 있는가?",
+   "loc": "도덕과 진화생물학 §3.4"
+  },
+  {
+   "name": "진화적 폭로 논증",
+   "url": "https://plato.stanford.edu/entries/morality-biology/#GenEvoBioDebMor",
+   "q": "우리의 도덕적 믿음이 진리가 아닌 생존 적합성 때문에 형성되었다면, 그 믿음은 신뢰를 잃는가?",
+   "loc": "도덕과 진화생물학 §4.1"
+  },
+  {
+   "name": "효과적 이타주의",
+   "url": "https://plato.stanford.edu/entries/philanthropy/#EffAltOthConVie",
+   "q": "가장 많은 선을 행하려면 증거와 이성으로 가장 효과적인 기부처를 골라야 하는가?",
+   "loc": "자선·박애 §3.2"
+  },
+  {
+   "name": "정의와 자선의 관계",
+   "url": "https://plato.stanford.edu/entries/philanthropy/#JusVerCha",
+   "q": "가난한 이를 돕는 것은 자선(선택)인가 정의(의무)인가?",
+   "loc": "자선·박애 §2"
+  },
+  {
+   "name": "기업 기부와 사회적 책임",
+   "url": "https://plato.stanford.edu/entries/philanthropy/#CorGivCorSocRes",
+   "q": "이윤을 추구하는 기업의 기부와 사회적 책임 활동은 진정한 박애일 수 있는가?",
+   "loc": "자선·박애 §5.2"
+  },
+  {
+   "name": "인구윤리의 복지 총합·평균 기준",
+   "url": "https://plato.stanford.edu/entries/repugnant-conclusion/#IntNewWayAggWelMeaVal",
+   "q": "총합이 아닌 평균이나 다른 방식으로 복지를 합산하면 혐오스러운 결론을 피할 수 있는가?",
+   "loc": "혐오스러운 결론 §2.1"
+  },
+  {
+   "name": "인구윤리의 불가능성 문제",
+   "url": "https://plato.stanford.edu/entries/repugnant-conclusion/#AccImpSatPopEth",
+   "q": "모든 그럴듯한 조건을 만족하는 인구 윤리 이론이 불가능하다면, 우리는 무엇을 포기해야 하는가?",
+   "loc": "혐오스러운 결론 §2.7"
+  },
+  {
+   "name": "미래세대의 권리",
+   "url": "https://plato.stanford.edu/entries/justice-intergenerational/#RighFutuPeopVisVisPresLiviPeop",
+   "q": "아직 존재하지 않는 미래 사람들도 현재 세대에 대해 권리를 가질 수 있는가?",
+   "loc": "세대 간 정의 §2"
+  },
+  {
+   "name": "세대 간 정의와 충분주의",
+   "url": "https://plato.stanford.edu/entries/justice-intergenerational/#SpecThreSuffStan",
+   "q": "현재 세대는 미래 세대에게 '충분히 좋은 삶'의 문턱만큼을 남겨 줄 의무가 있는가?",
+   "loc": "세대 간 정의 §4.3"
+  },
+  {
+   "name": "롤스의 정의로운 저축 원칙",
+   "url": "https://plato.stanford.edu/entries/justice-intergenerational/#RawlJustSaviPrin",
+   "q": "각 세대는 정의로운 제도를 유지하기 위해 다음 세대를 위해 얼마나 저축해야 하는가?",
+   "loc": "세대 간 정의 §4.5"
+  },
+  {
+   "name": "AI의 설명가능성과 불투명성",
+   "url": "https://plato.stanford.edu/entries/ethics-ai/#EpiIssOpaExp",
+   "q": "AI가 내린 결정의 이유를 아무도 설명할 수 없다면, 그 결정을 정당하다고 받아들일 수 있는가?",
+   "loc": "인공지능과 로봇의 윤리 §2.3"
+  },
+  {
+   "name": "기계윤리·AI의 도덕적 지위와 책임",
+   "url": "https://plato.stanford.edu/entries/ethics-ai/#MorStaMacEthRes",
+   "q": "AI와 로봇은 도덕적 의무나 지위를 가질 수 있으며, 그들의 행동에 대한 책임은 누구에게 있는가?",
+   "loc": "인공지능과 로봇의 윤리 §2.7"
+  },
+  {
+   "name": "초지능과 실존적 위험",
+   "url": "https://plato.stanford.edu/entries/ethics-ai/#SupExiRis",
+   "q": "인간을 능가하는 초지능은 인류에게 실존적 위험이 되며, 우리는 지금 이에 대비해야 하는가?",
+   "loc": "인공지능과 로봇의 윤리 §2.8"
+  }
+ ],
+ "paths": []
+}

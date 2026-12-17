@@ -1,0 +1,37 @@
+---
+import '../styles/global.css';
+import { url } from '../data/posts.js';
+const { title = '철학 용사의 모험 일지', description = '형이상학, 인식론, 윤리학, 논리학, 미학을 공부하며 쓴 글과 창작물을 도트 JRPG 월드맵에 모아 둔 기록장.' } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <link rel="icon" href={url('favicon.svg')} type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap">
+</head>
+<body>
+  <header class="top band">
+    <div class="in">
+      <a class="logo" href={url('#map')}><canvas data-pc width="12" height="14" aria-hidden="true"></canvas>철학 용사</a>
+      <nav aria-label="주 메뉴">
+        <a href={url('#map')}>월드맵</a>
+        <a href={url('#domain')}>나의 영지</a>
+        <a href={url('#log')}>모험 일지</a>
+        <a href={url("#hero")}>용사 정보</a>
+        <a href={url("atlas/")}>SEP 지도</a>
+      </nav>
+    </div>
+  </header>
+  <main><slot /></main>
+  <footer class="band">철학 용사의 모험 일지 · 여행은 계속된다</footer>
+  <script>import '../scripts/sprite.js';</script>
+</body>
+</html>

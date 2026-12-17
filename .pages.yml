@@ -1,0 +1,117 @@
+# Pages CMS 글쓰기 화면 설정 (https://app.pagescms.org)
+content:
+  - name: domain
+    label: "🏰 나의 영지 (창작)"
+    type: collection
+    path: src/content/posts/domain
+    format: yaml-frontmatter
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: 제목, type: string, required: true }
+      - { name: date, label: 날짜, type: date, required: true }
+      - { name: summary, label: 한 줄 요약, type: string }
+      - { name: tags, label: 태그, type: string, list: true }
+      - { name: kind, label: "종류 (시·단편·에세이 등)", type: string }
+      - { name: draft, label: "임시저장 (체크하면 사이트에 안 보임)", type: boolean, default: false }
+      - { name: body, label: 본문, type: rich-text }
+  - name: metaphysics
+    label: "형이상학"
+    type: collection
+    path: src/content/posts/metaphysics
+    format: yaml-frontmatter
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: 제목, type: string, required: true }
+      - { name: date, label: 날짜, type: date, required: true }
+      - { name: summary, label: 한 줄 요약, type: string }
+      - { name: tags, label: 태그, type: string, list: true }
+      - { name: draft, label: "임시저장 (체크하면 사이트에 안 보임)", type: boolean, default: false }
+      - { name: body, label: 본문, type: rich-text }
+  - name: epistemology
+    label: "인식론"
+    type: collection
+    path: src/content/posts/epistemology
+    format: yaml-frontmatter
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: 제목, type: string, required: true }
+      - { name: date, label: 날짜, type: date, required: true }
+      - { name: summary, label: 한 줄 요약, type: string }
+      - { name: tags, label: 태그, type: string, list: true }
+      - { name: draft, label: "임시저장 (체크하면 사이트에 안 보임)", type: boolean, default: false }
+      - { name: body, label: 본문, type: rich-text }
+  - name: ethics
+    label: "윤리학"
+    type: collection
+    path: src/content/posts/ethics
+    format: yaml-frontmatter
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: 제목, type: string, required: true }
+      - { name: date, label: 날짜, type: date, required: true }
+      - { name: summary, label: 한 줄 요약, type: string }
+      - { name: tags, label: 태그, type: string, list: true }
+      - { name: draft, label: "임시저장 (체크하면 사이트에 안 보임)", type: boolean, default: false }
+      - { name: body, label: 본문, type: rich-text }
+  - name: logic
+    label: "논리학"
+    type: collection
+    path: src/content/posts/logic
+    format: yaml-frontmatter
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: 제목, type: string, required: true }
+      - { name: date, label: 날짜, type: date, required: true }
+      - { name: summary, label: 한 줄 요약, type: string }
+      - { name: tags, label: 태그, type: string, list: true }
+      - { name: draft, label: "임시저장 (체크하면 사이트에 안 보임)", type: boolean, default: false }
+      - { name: body, label: 본문, type: rich-text }
+  - name: aesthetics
+    label: "미학"
+    type: collection
+    path: src/content/posts/aesthetics
+    format: yaml-frontmatter
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: 제목, type: string, required: true }
+      - { name: date, label: 날짜, type: date, required: true }
+      - { name: summary, label: 한 줄 요약, type: string }
+      - { name: tags, label: 태그, type: string, list: true }
+      - { name: draft, label: "임시저장 (체크하면 사이트에 안 보임)", type: boolean, default: false }
+      - { name: body, label: 본문, type: rich-text }
