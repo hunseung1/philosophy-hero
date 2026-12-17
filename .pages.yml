@@ -19,7 +19,7 @@ content:
       - { name: tags, label: 태그, type: string, list: true }
       - { name: kind, label: "종류 (시·단편·에세이 등)", type: string }
       - { name: draft, label: "임시저장 (체크하면 사이트에 안 보임)", type: boolean, default: false }
-      - { name: body, label: 본문, type: rich-text }
+      - { name: body, label: "본문 (마크다운)", type: code, options: { language: markdown } }
   - name: metaphysics
     label: "형이상학"
     type: collection
@@ -38,7 +38,7 @@ content:
       - { name: summary, label: 한 줄 요약, type: string }
       - { name: tags, label: 태그, type: string, list: true }
       - { name: draft, label: "임시저장 (체크하면 사이트에 안 보임)", type: boolean, default: false }
-      - { name: body, label: 본문, type: rich-text }
+      - { name: body, label: "본문 (마크다운)", type: code, options: { language: markdown } }
   - name: epistemology
     label: "인식론"
     type: collection
@@ -57,7 +57,7 @@ content:
       - { name: summary, label: 한 줄 요약, type: string }
       - { name: tags, label: 태그, type: string, list: true }
       - { name: draft, label: "임시저장 (체크하면 사이트에 안 보임)", type: boolean, default: false }
-      - { name: body, label: 본문, type: rich-text }
+      - { name: body, label: "본문 (마크다운)", type: code, options: { language: markdown } }
   - name: ethics
     label: "윤리학"
     type: collection
@@ -76,7 +76,7 @@ content:
       - { name: summary, label: 한 줄 요약, type: string }
       - { name: tags, label: 태그, type: string, list: true }
       - { name: draft, label: "임시저장 (체크하면 사이트에 안 보임)", type: boolean, default: false }
-      - { name: body, label: 본문, type: rich-text }
+      - { name: body, label: "본문 (마크다운)", type: code, options: { language: markdown } }
   - name: logic
     label: "논리학"
     type: collection
@@ -95,7 +95,7 @@ content:
       - { name: summary, label: 한 줄 요약, type: string }
       - { name: tags, label: 태그, type: string, list: true }
       - { name: draft, label: "임시저장 (체크하면 사이트에 안 보임)", type: boolean, default: false }
-      - { name: body, label: 본문, type: rich-text }
+      - { name: body, label: "본문 (마크다운)", type: code, options: { language: markdown } }
   - name: aesthetics
     label: "미학"
     type: collection
@@ -114,4 +114,4 @@ content:
       - { name: summary, label: 한 줄 요약, type: string }
       - { name: tags, label: 태그, type: string, list: true }
       - { name: draft, label: "임시저장 (체크하면 사이트에 안 보임)", type: boolean, default: false }
-      - { name: body, label: 본문, type: rich-text }
+      - { name: body, label: "본문 (마크다운)", type: code, options: { language: markdown } }
