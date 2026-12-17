@@ -1,0 +1,156 @@
+---
+import Base from '../layouts/Base.astro';
+import { SHELVES, SETS } from '../data/library.js';
+
+const count = (id) => SETS[id].categories.reduce((t, c) => t + c.entries.length, 0);
+const total = SHELVES.reduce((s, a) => s + count(a.id), 0);
+const tierClass = (t) => (t === '핵심' ? 'core' : t.startsWith('철학사') ? 'hist' : 'near');
+
+// 책장 그림: 분류 하나 = 책 한 권. 문서가 많을수록 두꺼운 책.
+const rowsOf = (cats) => {
+  const per = Math.ceil(cats.length / 3);
+  return [0, 1, 2].map((i) => cats.slice(i * per, i * per + per));
+};
+const spine = (id, c, i) => {
+  const w = Math.min(16, Math.max(8, Math.round(6 + c.entries.length * 0.4)));
+  const h = 62 + ((c.n * 37 + i * 11) % 34);
+  const tone = [1, 0.82, 1.12, 0.92, 1.05][(c.n + i) % 5];
+  return `width:${w}px;height:${h}%;background-color:${SHELVES.find((s) => s.id === id).color};filter:brightness(${tone})`;
+};
+const intro = `SEP 도서관에 온 걸 환영한다. 책 ${total.toLocaleString()}권이 다섯 서가에 꽂혀 있다. 어느 서가부터 볼까?`;
+---
+<Base title="SEP 도서관 · 철학 용사의 모험 일지" description="스탠퍼드 철학 백과사전(SEP) 문서 1,326개를 형이상학·인식론·윤리학·언어철학·심리철학 다섯 서가로 나눈 도서관.">
+<section id="hall" class="band">
+  <div class="in">
+    <div class="lead">
+      <h1>SEP 도서관</h1>
+      <p>스탠퍼드 철학 백과사전의 문서 {total.toLocaleString()}권을 다섯 서가에 꽂아 두었습니다. 서가를 고르면 분류별 책장과 문서 목록이 열리고, 읽은 책에 표시하면 독서율이 올라갑니다.</p>
+    </div>
+    <div class="grid">
+      <div>
+        <div class="win libwin">
+          <div class="cases">
+            {SHELVES.map((s) => (
+              <button class="case" type="button" data-r={s.id} aria-label={`${s.name} 서가 열기`}>
+                <span class="crown" style={`background:${s.color}`}></span>
+                {rowsOf(SETS[s.id].categories).map((row, ri) => (
+                  <span class="shelf">
+                    {row.map((c, i) => <i class="bk" data-spine={`${s.id}:${c.n}`} data-size={c.entries.length} title={c.title} style={spine(s.id, c, i + ri)}></i>)}
+                  </span>
+                ))}
+                <span class="plaque"><b>{s.name}</b><small><span data-read={s.id}>0</span>/{count(s.id)}</small></span>
+              </button>
+            ))}
+          </div>
+          <div class="floor" aria-hidden="true"></div>
+        </div>
+        <div class="win msg" aria-live="polite"><p id="msg" data-intro={intro}>{intro}</p><span class="more blink" aria-hidden="true">▼</span></div>
+      </div>
+      <aside class="win cmd" aria-label="서가 선택">
+        <div class="stat">
+          <canvas data-pc width="12" height="14" aria-hidden="true"></canvas>
+          <div><b>독서율 <span data-prog="all" data-total={total}>0%</span></b><span><span data-read="all">0</span> / {total.toLocaleString()}권 읽음</span></div>
+          <div class="exp"><i data-bar="all" style="width:0%"></i></div>
+        </div>
+        <ul class="menu" id="menu">
+          {SHELVES.map((s) => (
+            <li><button type="button" data-r={s.id} data-arrive={s.arrive}>
+              <span><i class="pip" style={`background:${s.color}`}></i>{s.name}</span>
+              <small>{s.place}</small>
+              <em><span data-read={s.id}>0</span>/{count(s.id)}</em>
+            </button></li>
+          ))}
+        </ul>
+        <label class="search" for="q">책 찾기
+          <input id="q" type="search" placeholder="예: 게티어, Gettier, 의식" autocomplete="off">
+        </label>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="shelf" class="band">
+  <div class="in win big" data-panel="home">
+    <header>
+      <p class="where"><i class="pip" style="background:#ff6b8b"></i>도서관 안내 · 서가 5개 · 책 {total.toLocaleString()}권</p>
+      <h2>서가별 독서 현황</h2>
+      <p>서가 이름을 누르면 그 서가의 책장이 열립니다.</p>
+    </header>
+    <div class="atlas-stats">
+      {SHELVES.map((s) => (
+        <a class="bar" href={`#${s.id}`} data-go={s.id}><span>{s.name}</span><div class="track"><i data-bar={s.id} style={`width:0%;background-color:${s.color}`}></i></div><em><span data-prog={s.id} data-total={count(s.id)}>0%</span></em></a>
+      ))}
+    </div>
+    <p class="note">읽음 표시는 이 브라우저에만 저장됩니다. 분류와 한국어 주제명은 독서를 위한 편집이며 SEP의 공식 분류가 아닙니다.</p>
+  </div>
+
+  <div class="in win big" data-panel="search" hidden>
+    <header>
+      <p class="where"><i class="pip" style="background:#9fe3ff"></i>책 찾기</p>
+      <h2>검색 결과</h2>
+    </header>
+    <ol id="results" class="entries" aria-live="polite"></ol>
+  </div>
+
+  {SHELVES.map((s) => {
+    const d = SETS[s.id];
+    return (
+      <div class="in win big" data-panel={s.id} hidden>
+        <header>
+          <p class="where"><i class="pip" style={`background:${s.color}`}></i>{s.place} · 책 {count(s.id)}권 · 책장 {d.categories.length}칸{d.issues.length > 0 && ` · 각주 ${d.issues.length}개`} · 확인일 {d.checked}</p>
+          <h2>{s.name}</h2>
+          <p>{s.desc}</p>
+        </header>
+        <div class="landprog"><span>독서율</span><div class="track"><i data-bar={s.id} style={`width:0%;background-color:${s.color}`}></i></div><em><span data-read={s.id}>0</span>/{count(s.id)}</em></div>
+        {d.paths.length > 0 && (
+          <div class="paths">
+            <h3>추천 독서 순서</h3>
+            <ul>{d.paths.map((p) => <li><b>{p.name}</b> {p.route}</li>)}</ul>
+          </div>
+        )}
+        <div class="towns">
+          {d.categories.map((c) => (
+            <details class="town" data-town={`${s.id}:${c.n}`}>
+              <summary>
+                <span class={`tier ${tierClass(c.tier)}`}>{c.tier}</span>
+                <strong>{c.n}. {c.title}</strong>
+                <em><span data-read={`${s.id}:${c.n}`}>0</span>/{c.entries.length}</em>
+              </summary>
+              <p class="tdesc">{c.desc}</p>
+              <ol class="entries">
+                {c.entries.map((e) => (
+                  <li data-e={`${s.id}:${e.n}`}>
+                    <input type="checkbox" id={`r-${s.id}-${e.n}`} aria-label={`${e.ko} 읽음`}>
+                    <div>
+                      <label for={`r-${s.id}-${e.n}`}><span class="no">{e.n}</span>{e.ko}</label>
+                      <a href={e.url} target="_blank" rel="noopener">{e.en}</a>
+                      {e.q && <p>{e.q}</p>}
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </details>
+          ))}
+          {d.issues.length > 0 && (
+            <details class="town hidden-place">
+              <summary><span class="tier hist">각주</span><strong>세부 쟁점 {d.issues.length}개</strong><em>문서 속 절</em></summary>
+              <p class="tdesc">독립 문서 제목만으로는 찾기 어려운 논쟁·사례를 해당 문서의 절로 바로 연결합니다.</p>
+              <ol class="entries issues">
+                {d.issues.map((x) => (
+                  <li><div>
+                    <a href={x.url} target="_blank" rel="noopener"><b>{x.name}</b></a>
+                    <small>{x.loc}</small>
+                    {x.q && <p>{x.q}</p>}
+                  </div></li>
+                ))}
+              </ol>
+            </details>
+          )}
+        </div>
+      </div>
+    );
+  })}
+</section>
+
+<script>import '../scripts/library.js';</script>
+</Base>
