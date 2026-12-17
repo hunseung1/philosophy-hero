@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import 'katex/dist/katex.min.css';
 import { render } from 'astro:content';
 import { R } from '../../data/regions.js';
 import { getPosts, fmt, url, ro } from '../../data/posts.js';
@@ -35,4 +36,21 @@ const meta = [fmt(post.data.date), post.data.kind, ...post.data.tags.map((t) => 
       )}
     </div>
   </section>
+  <script>
+    // ```mermaid 로 쓴 도표가 있으면 그림으로 바꿉니다.
+    const blocks = document.querySelectorAll('.prose pre > code.language-mermaid');
+    if (blocks.length) {
+      import('mermaid').then(({ default: mermaid }) => {
+        mermaid.initialize({ startOnLoad: false, theme: 'dark', fontFamily: 'Noto Sans KR, sans-serif' });
+        const nodes = [...blocks].map((code) => {
+          const div = document.createElement('div');
+          div.className = 'mermaid';
+          div.textContent = code.textContent;
+          code.parentElement.replaceWith(div);
+          return div;
+        });
+        mermaid.run({ nodes });
+      });
+    }
+  </script>
 </Base>

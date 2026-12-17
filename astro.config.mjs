@@ -2,6 +2,8 @@
 import { defineConfig } from 'astro/config';
 import { unified } from '@astrojs/markdown-remark';
 import remarkBreaks from 'remark-breaks';
+import remarkMath from 'remark-math';
+import rehypeKatex from 'rehype-katex';
 
 // GitHub Pages에 올릴 때는 배포 설정(.github/workflows/deploy.yml)이
 // SITE와 BASE를 알아서 채워 줍니다. 내 컴퓨터에서는 둘 다 비워 둬도 됩니다.
@@ -11,6 +13,9 @@ export default defineConfig({
   trailingSlash: 'ignore',
   markdown: {
     // 엔터 한 번도 줄바꿈으로 보이게 합니다(시를 붙여 넣을 때 편해요).
-    processor: unified({ remarkPlugins: [remarkBreaks] }),
+    // $...$ 수식은 KaTeX로 그립니다.
+    processor: unified({ remarkPlugins: [remarkBreaks, remarkMath], rehypePlugins: [rehypeKatex] }),
+    // ```mermaid 블록은 글 페이지에서 그림(도표)으로 바꿉니다.
+    syntaxHighlight: { type: 'shiki', excludeLangs: ['mermaid', 'math'] },
   },
 });

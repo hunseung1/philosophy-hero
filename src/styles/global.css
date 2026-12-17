@@ -182,3 +182,8 @@ footer.band{text-align:center;color:var(--dim);font-size:14px;border-top:3px sol
 .floor{height:18px;margin:0 -14px;background:repeating-linear-gradient(90deg,#5a3418 0 30px,#4a2a12 30px 32px);border-top:3px solid #2a1406}
 @media(max-width:700px){.cases{grid-template-columns:repeat(3,minmax(0,1fr))}.case{grid-template-rows:auto repeat(3,52px) auto}}
 @media(max-width:420px){.cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prose .katex-display{overflow-x:auto;overflow-y:hidden;padding:4px 0}
+.prose .katex{font-size:1.05em}
+.prose div.mermaid{overflow-x:auto;background:#0d0f33;padding:14px;border-radius:4px;margin:0 0 1.1em;max-width:none}
+.prose div.mermaid svg{max-width:100%;height:auto}
+.prose pre code{background:none;padding:0;font-size:.9em;overflow-wrap:normal}
