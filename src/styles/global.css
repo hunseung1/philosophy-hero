@@ -187,3 +187,7 @@ footer.band{text-align:center;color:var(--dim);font-size:14px;border-top:3px sol
 .prose div.mermaid{overflow-x:auto;background:#0d0f33;padding:14px;border-radius:4px;margin:0 0 1.1em;max-width:none}
 .prose div.mermaid svg{max-width:100%;height:auto}
 .prose pre code{background:none;padding:0;font-size:.9em;overflow-wrap:normal}
+.prose .footnotes{margin-top:2.4em;border-top:2px dashed #ffffff30;font-size:15px;color:var(--dim)}
+.prose .footnotes h2.sr-only{font-size:20px}
+.prose sup a{text-decoration:none}
+.prose del{color:var(--dim)}

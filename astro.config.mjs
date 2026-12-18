@@ -15,7 +15,7 @@ export default defineConfig({
   markdown: {
     // 엔터 한 번도 줄바꿈으로 보이게 합니다(시를 붙여 넣을 때 편해요).
     // $...$ 수식은 KaTeX로 그립니다. **굵게** 바로 뒤에 한글 조사가 붙어도 굵게 보이게 합니다.
-    processor: unified({ remarkPlugins: [remarkBreaks, remarkMath, remarkCjkFriendly], rehypePlugins: [rehypeKatex] }),
+    processor: unified({ remarkPlugins: [remarkBreaks, remarkMath, remarkCjkFriendly], rehypePlugins: [rehypeKatex], remarkRehype: { footnoteLabel: '각주', footnoteBackLabel: '본문으로 돌아가기' } }),
     // ```mermaid 블록은 글 페이지에서 그림(도표)으로 바꿉니다.
     syntaxHighlight: { type: 'shiki', excludeLangs: ['mermaid', 'math'] },
   },
