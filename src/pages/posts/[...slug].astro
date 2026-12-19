@@ -37,6 +37,18 @@ const meta = [fmt(post.data.date), post.data.kind, ...post.data.tags.map((t) => 
     </div>
   </section>
   <script>
+    // 각주 번호나 ↩를 누르면 스르륵 내려가지 않고 바로 순간이동하고, 도착한 곳이 잠깐 반짝입니다.
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-footnote-ref], a[data-footnote-backref]');
+      if (!a) return;
+      const el = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+      if (!el) return;
+      e.preventDefault();
+      el.scrollIntoView({ behavior: 'instant', block: 'center' });
+      history.pushState(null, '', a.hash);
+      const spot = el.closest('li') || el;
+      spot.classList.remove('warp'); void spot.offsetWidth; spot.classList.add('warp');
+    });
     // ```mermaid 로 쓴 도표가 있으면 그림으로 바꿉니다.
     const blocks = document.querySelectorAll('.prose pre > code.language-mermaid');
     if (blocks.length) {

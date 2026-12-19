@@ -191,3 +191,6 @@ footer.band{text-align:center;color:var(--dim);font-size:14px;border-top:3px sol
 .prose .footnotes h2.sr-only{font-size:20px}
 .prose sup a{text-decoration:none}
 .prose del{color:var(--dim)}
+.prose .warp{animation:warp .9s steps(6)}
+@keyframes warp{0%,40%{background:#9fe3ff40;outline:2px solid var(--sub)}100%{background:transparent;outline:2px solid transparent}}
+@media(prefers-reduced-motion:reduce){.prose .warp{animation:none}}
